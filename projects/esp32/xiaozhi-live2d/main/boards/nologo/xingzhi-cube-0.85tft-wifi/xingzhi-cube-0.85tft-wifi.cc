@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/nologo/xingzhi-cube-0.85tft-wifi/xingzhi-cube-0.85tft-wifi.cc

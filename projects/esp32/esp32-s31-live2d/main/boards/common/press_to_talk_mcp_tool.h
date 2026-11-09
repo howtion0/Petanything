@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/common/press_to_talk_mcp_tool.h

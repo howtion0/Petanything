@@ -1,0 +1,9 @@
+# ESP-IDF Partition Table — V1 ATRI + XiaoZhi, 16 MiB
+# Keep the original Live2D firmware's complete 24 KiB NVS region.
+# Name,   Type, SubType, Offset,  Size, Flags
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+otadata,  data, ota,     0x10000,  0x2000,
+ota_0,    app,  ota_0,   0x20000,  0x4f0000,
+ota_1,    app,  ota_1,   ,         0x4f0000,
+assets,   data, spiffs,  0xa00000, 0x600000,

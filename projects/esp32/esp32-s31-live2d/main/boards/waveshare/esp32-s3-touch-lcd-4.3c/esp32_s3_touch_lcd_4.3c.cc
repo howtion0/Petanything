@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-s3-touch-lcd-4.3c/esp32_s3_touch_lcd_4.3c.cc

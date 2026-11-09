@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-s3-cam/README.md

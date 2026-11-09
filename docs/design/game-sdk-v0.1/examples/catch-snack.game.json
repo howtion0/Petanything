@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "community.example.catch-snack",
+  "name": "接零食（规格示例）",
+  "version": "0.1.0",
+  "sdk": "0.1",
+  "display": {
+    "width": 224,
+    "height": 184,
+    "mode": "fullscreen"
+  },
+  "timing": {
+    "tick_ms": 20,
+    "render_ms": 40
+  },
+  "budget": {
+    "state_bytes": 65536,
+    "asset_bytes": 0,
+    "draw_commands": 128,
+    "save_bytes": 4096
+  },
+  "capabilities": {
+    "required": [
+      "input.actions",
+      "graphics.basic",
+      "storage.checkpoint"
+    ],
+    "optional": [
+      "input.pointer",
+      "input.accelerometer",
+      "pet.feedback"
+    ]
+  },
+  "targets": [
+    {
+      "profile": "portable-c-v1",
+      "target": "desktop-native",
+      "sources": [
+        "src/game.c"
+      ],
+      "symbol": "pa_catch_snack"
+    },
+    {
+      "profile": "portable-c-v1",
+      "target": "esp-idf-builtin",
+      "sources": [
+        "src/game.c"
+      ],
+      "symbol": "pa_catch_snack"
+    }
+  ],
+  "assets": [],
+  "save_version": 1,
+  "companion": {
+    "roles": [
+      "controller",
+      "pet-feedback"
+    ]
+  },
+  "handoff": false,
+  "license_files": [
+    "LICENSE",
+    "ASSETS.md"
+  ]
+}

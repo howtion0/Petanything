@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/alientek/atk-dnesp32s3-box2-wifi/power_manager.h

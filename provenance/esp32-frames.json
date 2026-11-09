@@ -1,0 +1,1495 @@
+{
+  "id": "esp32-frames",
+  "files": [
+    {
+      "source_path": ".gitignore",
+      "path": "projects/esp32/frames/.gitignore",
+      "sha256": "8e837a15c96ba87cba817fdbd9f13f897fdc45efcbe0259948229a4818b64ea6"
+    },
+    {
+      "source_path": "AI_HANDOFF.md",
+      "path": "projects/esp32/frames/AI_HANDOFF.md",
+      "sha256": "ee3d02b742c0f4331745e4f6f1708dfead02175a0d47c0ebb128e03e2206bdbe"
+    },
+    {
+      "source_path": "CMakeLists.txt",
+      "path": "projects/esp32/frames/CMakeLists.txt",
+      "sha256": "65f311ed77055e4f25adf403b5197714476604493b6237ae8978c44007becde3"
+    },
+    {
+      "source_path": "dependencies.lock",
+      "path": "projects/esp32/frames/dependencies.source.lock",
+      "sha256": "fe481fea9f6132936bbf69fa534c527441c528e18a58c8a3a7ae8868b610e708"
+    },
+    {
+      "source_path": "idf.sh",
+      "path": "projects/esp32/frames/idf.sh",
+      "sha256": "d18f7a9240bb8197bb509d49d442106ef60ed66916a182054a6275ba498bb59e"
+    },
+    {
+      "source_path": "partitions.csv",
+      "path": "projects/esp32/frames/partitions.csv",
+      "sha256": "700257f3177006457ecdc55241cdd6e1c5fb282ca8ee07cf720148973df181d5"
+    },
+    {
+      "source_path": "sdkconfig.defaults",
+      "path": "projects/esp32/frames/sdkconfig.defaults",
+      "sha256": "034cbe3c4db260f3644544595fa26a7256aac80ac9f15a53c5b0aaef19365aea"
+    },
+    {
+      "source_path": "tools/build_eaf.py",
+      "path": "projects/esp32/frames/tools/build_eaf.py",
+      "sha256": "9ea6d0835854c4f5c7040bf56305408a0252b2367d56b3362b6db887a638613c"
+    },
+    {
+      "source_path": "tools/validate_project.py",
+      "path": "projects/esp32/frames/tools/validate_project.py",
+      "sha256": "3ac5684c9901e6911ce9a03c1f88e35b35139eb13d233ac72fbccbb32a50e9b8"
+    },
+    {
+      "source_path": "qa/eaf-roundtrip-contact-sheet.png",
+      "path": ".local/esp32/frames/qa/eaf-roundtrip-contact-sheet.png",
+      "sha256": "7bb53f5311f5eca6aa5284cea97f6f2fe298a34c912f52a08c704c3c750e188e"
+    },
+    {
+      "source_path": "main/CMakeLists.txt",
+      "path": "projects/esp32/frames/main/CMakeLists.txt",
+      "sha256": "e0adc861359d5acffa28bce76503fbed28e3b7c5ffd1ccb23ce225064bfb4f1b"
+    },
+    {
+      "source_path": "main/idf_component.yml",
+      "path": "projects/esp32/frames/main/idf_component.yml",
+      "sha256": "7a204b5bcb83287ab4bddfea04be331cfef9b056091000fe531158c4aa550d07"
+    },
+    {
+      "source_path": "main/main.c",
+      "path": "projects/esp32/frames/main/main.c",
+      "sha256": "95fa90710af03348ba676bf98e004c97a969703b716107305b727434403f1067"
+    },
+    {
+      "source_path": "main/pet_board.c",
+      "path": "projects/esp32/frames/main/pet_board.c",
+      "sha256": "b40c87f197081f6257f13aa23068256ed592470678ad8580f2a0d1742eacc7c6"
+    },
+    {
+      "source_path": "main/pet_board.h",
+      "path": "projects/esp32/frames/main/pet_board.h",
+      "sha256": "f8839970d62f22182f69763a969af1d958ec8d9b27519cdd8b4f672af625bb28"
+    },
+    {
+      "source_path": "main/pet_controller.c",
+      "path": "projects/esp32/frames/main/pet_controller.c",
+      "sha256": "5e297576d0ace8d3c1f21681190dcdad5cdd48e257dfab32f47b8dccbeba6d39"
+    },
+    {
+      "source_path": "main/pet_controller.h",
+      "path": "projects/esp32/frames/main/pet_controller.h",
+      "sha256": "9baceefe7979292b42964062b7d9235165beed06eed10c3406649663f609605d"
+    },
+    {
+      "source_path": "main/pet_model.c",
+      "path": "projects/esp32/frames/main/pet_model.c",
+      "sha256": "e0e67ea1ea2715fb95f0b4542098b8dd63920f900fa5419fb206da6160049e02"
+    },
+    {
+      "source_path": "main/pet_model.h",
+      "path": "projects/esp32/frames/main/pet_model.h",
+      "sha256": "c5e72917931632fa35d544f666c9879f658607ac2817ac6d854f93a378c57d36"
+    },
+    {
+      "source_path": "main/pet_motion.c",
+      "path": "projects/esp32/frames/main/pet_motion.c",
+      "sha256": "f8376233349243ffbc959ac86f9bc46dc0b0b5bbff59b0fd5bf966c958deb7c0"
+    },
+    {
+      "source_path": "main/pet_motion.h",
+      "path": "projects/esp32/frames/main/pet_motion.h",
+      "sha256": "744f2b83127cdf40e4c204f9bec02b95ffcc544f4f4f147e3795eb7cf4b7c1cb"
+    },
+    {
+      "source_path": "assets/bigeduodong-eaf.json",
+      "path": ".local/esp32/frames/assets/bigeduodong-eaf.json",
+      "sha256": "5c37d072df8b13ef32ca06f4bde1717e4332f4bcc85d2554430e0ebb00ac353d"
+    },
+    {
+      "source_path": "assets/bigeduodong.eaf",
+      "path": ".local/esp32/frames/assets/bigeduodong.eaf",
+      "sha256": "bff7be4bc77f4e6f370d487c680919bc470d415f97164144ea2ab1937ab10575"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/CHECKSUMS.sha256",
+      "path": ".local/esp32/frames/source-package/CHECKSUMS.sha256",
+      "sha256": "35476c63766bee558665b6758d807bf3d9e945a7b9a12ae984a76218eb716625"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/PACKAGE_MANIFEST.json",
+      "path": ".local/esp32/frames/source-package/PACKAGE_MANIFEST.json",
+      "sha256": "3d46e46e1456b384e8ed0e3ea705aa408b32b6ca8d1608b8ac43b2c988f57793"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/README_先看.md",
+      "path": ".local/esp32/frames/source-package/README_先看.md",
+      "sha256": "c539badf37cb04f89fe518afcbbccda033f12f072eba01fb5ecfa36d7d98d7be"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/atlas-validation.json",
+      "path": ".local/esp32/frames/source-package/qa/atlas-validation.json",
+      "sha256": "6b62bfddaa5bc3fd6ddfba78b2f7efddc81b98f1b4278276fecc977535d89f18"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/contact-sheet.png",
+      "path": ".local/esp32/frames/source-package/qa/contact-sheet.png",
+      "sha256": "0b443b19d3dfe33c4869636dd8ae4446dd65b7c76a4a693118e580aff54716d0"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/final-visual-qa.json",
+      "path": ".local/esp32/frames/source-package/qa/final-visual-qa.json",
+      "sha256": "726853447f4dd882c041845a55b64bf7f33568dbd53d515056f3069be04bd1c5"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/look-directions.png",
+      "path": ".local/esp32/frames/source-package/qa/look-directions.png",
+      "sha256": "191a5ef44d010531f177879bffb19774b4d7d6f9fbeb0b32341a3d05d1403d3a"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/package-validation.json",
+      "path": ".local/esp32/frames/source-package/qa/package-validation.json",
+      "sha256": "1b024aa902453ceb99c45af0f400400d64dd739335c63474106121d1a3d84322"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/failed.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/failed.gif",
+      "sha256": "a6aa974700a178d1a26bc1e1985fa470d927ce971289e3ff760540cef6cc53fc"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/idle.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/idle.gif",
+      "sha256": "2b2695cf9800031cbe2ffa6e03ce22348d073046ed0f5bfc62a5db4d41960d66"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/jumping.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/jumping.gif",
+      "sha256": "238bb1c16b16cffea8866adadf6bbd683280806aad344692e37d52fc2a5c35c3"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/review.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/review.gif",
+      "sha256": "d941fbbf153618041d4b0e97d5a6f4ed37168c487c175bea66154aa0a199650a"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/running-left.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/running-left.gif",
+      "sha256": "d9b42663ba32e17917f6536d998112dc130a378753d542dae76a020037ee4c48"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/running-right.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/running-right.gif",
+      "sha256": "26f252b27cb86950b927852fcb691db967d651fc9c0a2b753bd79fbf20404923"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/running.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/running.gif",
+      "sha256": "4597e9f93a40f959289db1de48afc8b277b4c6f6c0bcd124c8d8874113740617"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/waiting.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/waiting.gif",
+      "sha256": "d20fc445a8effa2e146cdede1c469e60620efffab75498cc29c5a1ee918f3093"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/qa/codex-previews/waving.gif",
+      "path": ".local/esp32/frames/source-package/qa/codex-previews/waving.gif",
+      "sha256": "836316e92bfca5c36c5d3fd6c5656a36f0b265c15d7dc47be078b1056d589260"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/docs/AI_HANDOFF.md",
+      "path": ".local/esp32/frames/source-package/docs/AI_HANDOFF.md",
+      "sha256": "235cbee0d53f7eb73a75d2df2c5eb70074542adcb895427617df89e1c68c43e2"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/docs/比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植方案.md",
+      "path": ".local/esp32/frames/source-package/docs/比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植方案.md",
+      "sha256": "9cb56f1049b009d3dacc4756750b27763da4405da687f38866ddc8a51f8060a2"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/codex/pet.json",
+      "path": ".local/esp32/frames/source-package/pet/codex/pet.json",
+      "sha256": "f2caa61cb8faca13892e7c80f2d141cab959ba3d4417fcabf1894f8023181a20"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/codex/spritesheet.webp",
+      "path": ".local/esp32/frames/source-package/pet/codex/spritesheet.webp",
+      "sha256": "d9c55c947d9f70b575836cf9c0b5b73baf988d9c1666719a02ae546725a049de"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/source/spritesheet-master.webp",
+      "path": ".local/esp32/frames/source-package/pet/esp32/source/spritesheet-master.webp",
+      "sha256": "d9c55c947d9f70b575836cf9c0b5b73baf988d9c1666719a02ae546725a049de"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-00.png",
+      "sha256": "50c6779e2ac8c2cee61988c3806a7d1ae5e062012036386c3a9fe20f886f1431"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-01.png",
+      "sha256": "0ccd822e6f0af54480282b01cadc36f9bedbea6ebb438671b2bbe16585a73a41"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-02.png",
+      "sha256": "e91b9cda52e0c2febabd0eb9722fe04c977d26f8d5c37003b53d137f666c4ed9"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-03.png",
+      "sha256": "94c84b60369ce350917c27ecf0f11f12f22f8c39ad8d226497a58c17d420db38"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-04.png",
+      "sha256": "7b8dc4d57f589d7219faebe2bf15693eed039b264e0dcbf96a3b52e161a4b036"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-05.png",
+      "sha256": "0f5ba52bc724456e4e77be32f7f1ecf04fdec209f55a06eeddd8b1f8a8a4e29d"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-06.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-06.png",
+      "sha256": "11a35b7f28f907e98ec56cb00292528595c662a81eddc87dfac07a0dba8e1cab"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row02_drag-left/frame-07.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row02_drag-left/frame-07.png",
+      "sha256": "0c1bd2d6b7c6972c44488861cf70f4e4dd9a62151a780b23789fabcfbb6208a1"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-00.png",
+      "sha256": "e7af7ba1e7a432d5e6d958a4a0961880089a3e7e662ca1112d0adeb72f54e557"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-01.png",
+      "sha256": "7fcd1fbf5f51c89d5663b2a51e95d69063eb20479676e2b4abd7e32b4ae91d19"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-02.png",
+      "sha256": "23b96df486be6d87c0b1e3aaeace079bb6f351c0a2d563df8915e85e229acf9a"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-03.png",
+      "sha256": "5111f716eb40fd5c951c68eda5d49c7c749e7768cf50dc8b1a2d6b2d4d98c593"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-04.png",
+      "sha256": "1830effbc4311e8c781d72a46131d9698abec17ff833689eac908e4398515ce0"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-05.png",
+      "sha256": "25b95b704da8e9645434b6ec7ad08e4edf69b6c336e159b4c3ec05c5a1a990a2"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-06.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-06.png",
+      "sha256": "82db38516303afd94937f897130d6746c2445d80bd08ad05113cd3232bc6bc0e"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row05_tap-failed/frame-07.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row05_tap-failed/frame-07.png",
+      "sha256": "3e9fe9022dad0f97f7178c1922ca21d6f9c0b0b54d2b53246a0cac7c1b4fd762"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row03_boot-welcome/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row03_boot-welcome/frame-00.png",
+      "sha256": "a9d652da3b98340e89503d98b2fc55bcb8a04e5cc3d80f3c2b0f85137a8aea27"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row03_boot-welcome/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row03_boot-welcome/frame-01.png",
+      "sha256": "829cac079ae48f7f69b4dedccafc79351316cbf215bf677158c3bcb6a14b1f9e"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row03_boot-welcome/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row03_boot-welcome/frame-02.png",
+      "sha256": "67c1bd4c10948a12b4cd022e0a440af36111b257c804ede49cc05dcf9d84de76"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row03_boot-welcome/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row03_boot-welcome/frame-03.png",
+      "sha256": "973c280bbf66f030476955913fcb83590493dc6671a2393224ec51a391a8d7e9"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row08_tap-review/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row08_tap-review/frame-00.png",
+      "sha256": "e2041c9e8b8687cbb1bfeb8e89ecf5032f983d10fb5a5f2f28add22159158851"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row08_tap-review/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row08_tap-review/frame-01.png",
+      "sha256": "323914b2401ba1d1a05f5849eacff254063448e31590a2edc024a1198fc64191"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row08_tap-review/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row08_tap-review/frame-02.png",
+      "sha256": "636230716b37f4cce6bfe68f7883be04fd25eb5407fdfe7b7127fad40ff42bd8"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row08_tap-review/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row08_tap-review/frame-03.png",
+      "sha256": "31d122a98fa18a8a503c5600e96333922af40b8cb73a109fcc913dfb385daaad"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row08_tap-review/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row08_tap-review/frame-04.png",
+      "sha256": "b0dde2ac2f5d53c3c2fec9ecde66e9e30891f1a3b259d77c4517a837635f5cfd"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row08_tap-review/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row08_tap-review/frame-05.png",
+      "sha256": "1980b615e5992f7cc2df0dc1277401f5cfdf3b5b73c5e2714f689995e3dc5014"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-00.png",
+      "sha256": "db856fce396db41ddce0877bc4dbd1e08a75015b7b589d0711a048ee60f2da78"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-01.png",
+      "sha256": "8c75fbea7a6d69d06a8914271ae949cf12f7a7bc5ee0a6ba78c582c1165cfcd7"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-02.png",
+      "sha256": "40e2e2dc71dd7d66658f2b251611001bb962823e83a9176ebca47995ef8c537c"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-03.png",
+      "sha256": "60215df46a3f0a8ec34b93e832063c75f7650f4a2e9171c1f3d65c1e0f8cd694"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-04.png",
+      "sha256": "0686aa7b9129c0e436559c8e8636589db290813b09cc11ceb94e6608a534e7f8"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-05.png",
+      "sha256": "c9f283a59bd0401b544644af728a06d1b13fb2cb4e3e16dec5ceab0267819dab"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-06.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-06.png",
+      "sha256": "bbb86c10a33a0b970f3595b98d8a5d76adb65ccbee6e4a919847895c031a0d55"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row01_drag-right/frame-07.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row01_drag-right/frame-07.png",
+      "sha256": "75a5c2f2262067dfe82b82161fda1b7642641efa115fcc21bcc3a60c918eb0b6"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-00.png",
+      "sha256": "00387abb44eff5a0b2fd6427ef2e124cecd157ffbd5090014b5eb7fa27bfe346"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-01.png",
+      "sha256": "3fe71d32d2d78228503b3b1b3851a8bea2c9aae26cd08ab0b1c634e5b53fa895"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-02.png",
+      "sha256": "9c606fe72209bb2275d28a8fd0a0f8a2b044c0dca215e481f6aea1aaa9d3837d"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-03.png",
+      "sha256": "299f91bf2db673d0f40d6e38c66e9e6b72366c291d7bb689544150299345aa1a"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-04.png",
+      "sha256": "a0466aecf8486eb64ea478eacd365b17e5a9c3e829f6176af35ada7befb12bbd"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-05.png",
+      "sha256": "b27ee2219057af2fed35d9cc92b0be90ccc96686498ac8770151d7ace950edd0"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-06.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-06.png",
+      "sha256": "f6741cd36e7d14bc5dce0747017764935c9983ad0b43b7f8295025d572a67b05"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row09_gaze-upper-half/frame-07.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row09_gaze-upper-half/frame-07.png",
+      "sha256": "e1cb41cf08093394e9bc123aa501259334932bbea33a3e280ee0269aad9a1faa"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row07_reserved-running/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row07_reserved-running/frame-00.png",
+      "sha256": "0f8b16230455d20bb96cce36fc64e6ca01a6bda78a4a76d97106df69450a8f3b"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row07_reserved-running/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row07_reserved-running/frame-01.png",
+      "sha256": "83821a3929ca64b4ba4a23ea711f8a5d1a4ffa74f815e11063528ede372cd46f"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row07_reserved-running/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row07_reserved-running/frame-02.png",
+      "sha256": "240ea74467b6d5d6331f5a48094b743b9a1c3070596a41aaafed779c2c25e228"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row07_reserved-running/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row07_reserved-running/frame-03.png",
+      "sha256": "6067220e55605ce4b6477345a74b23581655e8d8c1a32ac88d12d4203681aedf"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row07_reserved-running/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row07_reserved-running/frame-04.png",
+      "sha256": "3c229238fd3c1d43dd73ea7f3f67e11352567c1c6a3155808b37ba4f3ab4c0c7"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row07_reserved-running/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row07_reserved-running/frame-05.png",
+      "sha256": "46d2de39ffb634fdb3d79c05b6ee83ab1ec95aca2d92b29e4d4e626998be6b7c"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-00.png",
+      "sha256": "7a4c1a013a25aa25500e9b9bee79a0fd662958422e91df8a6393a9d74287a762"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-01.png",
+      "sha256": "9270df28c3b9e55e999aab40a34b2538afd7c8eaf6807d8eef8dfbd1b6bd4df2"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-02.png",
+      "sha256": "7db75f47c5a1e6996ef128502f2ecbf839ad83857b5f2c7fa9eb2aa8c2ad91eb"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-03.png",
+      "sha256": "2bc88569a11aa202e0d759521fde76ffbeafa4a866776c2b3ef9533c10191a7f"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-04.png",
+      "sha256": "54c4e14c30e91e68b4d28b6b4b8a2bb093498de9644f9fc4e9c1cded38574ff7"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-05.png",
+      "sha256": "5c5f62c57bd24a5df3ef385474e3cd1b88b60cf1e5561abc4b1b5e074d8d981d"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-06.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-06.png",
+      "sha256": "3b01181f9a6089d153af02dc6fa4817a762bdf104fbc4d907f8e0785c09664d0"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row10_gaze-lower-half/frame-07.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row10_gaze-lower-half/frame-07.png",
+      "sha256": "bb680993c1fba2f2be3984cb48486fb275c6784ff0da366a8124d9b4582a26f2"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row00_idle/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row00_idle/frame-00.png",
+      "sha256": "0548c5985e2f68285faaffd2011c4d2341b7f209cc6077d350f32d7932fd4e4d"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row00_idle/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row00_idle/frame-01.png",
+      "sha256": "5252ef966c7d32fc4a54465b1b533362951aa8efc87c5d8f22f14cf4a5390aa3"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row00_idle/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row00_idle/frame-02.png",
+      "sha256": "71d39382f78dfa2bfb54e20e1812f21e20dc75619acbc42ea278b88e99a24f95"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row00_idle/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row00_idle/frame-03.png",
+      "sha256": "e8642e01128b187ec23e05fe03e6fb9cff32f771bff071e1a84b6170f6b5a879"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row00_idle/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row00_idle/frame-04.png",
+      "sha256": "7f0fb1690bcb8000bb26b4f425534a56cd729f594876e95e533c2358e8838a90"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row00_idle/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row00_idle/frame-05.png",
+      "sha256": "7505038a47bd1a7e2acd139e52874dbc5a15136bab5295187c422f176341ce91"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row06_tap-waiting/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row06_tap-waiting/frame-00.png",
+      "sha256": "4fc5a5e9dcc28656c42ed25ed27ef64246caeaf2f63250708e5db8eb38f8f419"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row06_tap-waiting/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row06_tap-waiting/frame-01.png",
+      "sha256": "2649aa240d96d0bc20f6ba759ce92e607aaa974dfac0bf0371fef5d04bc0c87f"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row06_tap-waiting/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row06_tap-waiting/frame-02.png",
+      "sha256": "16e210668a5563a1c99a629dceb4aa4384ede417a682c77f84a5953de2a4b2b1"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row06_tap-waiting/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row06_tap-waiting/frame-03.png",
+      "sha256": "93aa42bfff2c898dae555bc29220f280a59b68bba9aa8371e57878715f2892c8"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row06_tap-waiting/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row06_tap-waiting/frame-04.png",
+      "sha256": "88304fed1e6926f21ff8f6a8cfb3e17037a3f916bb4289e40f9ae822ed1ac9b6"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row06_tap-waiting/frame-05.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row06_tap-waiting/frame-05.png",
+      "sha256": "89f89200188fe29952ee73d6531b5035edcf4a37e85a6c62f608efd5f5290ab7"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row04_long-press-jump/frame-00.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row04_long-press-jump/frame-00.png",
+      "sha256": "cbd9fd10ff8cd09c8f72d489a200bcab7794202342180bf726eb55dbf340bcc0"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row04_long-press-jump/frame-01.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row04_long-press-jump/frame-01.png",
+      "sha256": "57488db9d92351ad879c00873d8e7af2656b3fb154a5a4b39e170a973daff6b6"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row04_long-press-jump/frame-02.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row04_long-press-jump/frame-02.png",
+      "sha256": "e3416da21e23603a165b3034d4338780a76aa65fdcf585898b769097268ae50a"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row04_long-press-jump/frame-03.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row04_long-press-jump/frame-03.png",
+      "sha256": "878483d662812c6605a4b618dfce6579396c5caeaab7a808519f0712c810c59c"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/frames/row04_long-press-jump/frame-04.png",
+      "path": ".local/esp32/frames/source-package/pet/esp32/frames/row04_long-press-jump/frame-04.png",
+      "sha256": "635070c36cb0cca88969f058bb836bcc1e3d9af076b0eff83f7082aa42ae7370"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/look-16-directions.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/look-16-directions.gif",
+      "sha256": "856c3fc5efab1f2df7d5fbe93b421e631f31c2d1a8326c331688bdef0ad06cb3"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row00_idle.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row00_idle.gif",
+      "sha256": "b27890a8c467084a442229c59c848a20d1871d34c4f20dea7966fd8315b9e40b"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row01_drag-right.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row01_drag-right.gif",
+      "sha256": "daf314eb086973719e7f4fb36f34fb713052152de3c7d886d56d5f2f35bc14bf"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row02_drag-left.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row02_drag-left.gif",
+      "sha256": "839d127891147456f622dc027f9dd80ddfc95f792683a2881a456c4314474f31"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row03_boot-welcome.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row03_boot-welcome.gif",
+      "sha256": "7fd7c7950a137135bd7a2f563cfc50fa5a52adac013f045ed0d320f001ee0cf4"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row04_long-press-jump.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row04_long-press-jump.gif",
+      "sha256": "e935e7193309105d79fa1b090f10db9eaf68aa85b634dfaff406fb4ab73dc7f9"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row05_tap-failed.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row05_tap-failed.gif",
+      "sha256": "95384b06c2689dbb098ff819f6d4506094c23a13bb0e47dc97367ea69b59e363"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row06_tap-waiting.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row06_tap-waiting.gif",
+      "sha256": "ae6504089b5c249302c29cae58f7fecaa44ce6084db86cf4588b1274aa159d77"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row07_reserved-running.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row07_reserved-running.gif",
+      "sha256": "86596c12d2429c61339512de2df1e1c3a6f45ab493ea82194326688ad3442585"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row08_tap-review.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row08_tap-review.gif",
+      "sha256": "cf5b9fe59f176ccfbb1b44fb85b41837818664f2cc66f8fef3399b28c7b27681"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row09_gaze-upper-half.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row09_gaze-upper-half.gif",
+      "sha256": "da9a63ba70d151523e11097aea4bcb0d98e74e62f2ffc800d75910abc1d0c13c"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/gif-inputs/row10_gaze-lower-half.gif",
+      "path": ".local/esp32/frames/source-package/pet/esp32/gif-inputs/row10_gaze-lower-half.gif",
+      "sha256": "3a43f4d6bbdae373dccd6230de2cb80534f876369da6dfd7cedb36c8adb9e7d2"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/manifests/animation-manifest.json",
+      "path": ".local/esp32/frames/source-package/pet/esp32/manifests/animation-manifest.json",
+      "sha256": "776c40b775fbfd1ae638d18bbc890df399ccdbf394d733d7f1bd9f16d71c49b9"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/manifests/eaf-conversion-spec.json",
+      "path": ".local/esp32/frames/source-package/pet/esp32/manifests/eaf-conversion-spec.json",
+      "sha256": "f19019a52651693ae2ebf822d049c159b3108bdd99b1231e3155d1b4bca6af4f"
+    },
+    {
+      "source_path": "../比格多栋_ESP32-S3_AMOLED-1.8_V2_EAF_移植包/pet/esp32/manifests/platform-baseline.json",
+      "path": ".local/esp32/frames/source-package/pet/esp32/manifests/platform-baseline.json",
+      "sha256": "e6455019ddfad8af485b0fa463688a83cea52662aafb7b70ea8642e4241a25cc"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/.component_hash",
+      "path": ".local/esp32/frames/esp_emote_gfx/.component_hash",
+      "sha256": "9d8fbc475572ff331acf849ac8cea4eded3c7097b4912504fc200ceebe03224a"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/.gitignore",
+      "path": ".local/esp32/frames/esp_emote_gfx/.gitignore",
+      "sha256": "3046eec0621381b5dbdef580d5aa5a24facb4deb395d67d4f69ed30bf1246af0"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/.pre-commit-config.yaml",
+      "path": ".local/esp32/frames/esp_emote_gfx/.pre-commit-config.yaml",
+      "sha256": "5fa1d216cd818e28ca14aea53ba5b83c5b072fc2dede0a0497a4b64b8a48b8e6"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/CHANGELOG.md",
+      "path": ".local/esp32/frames/esp_emote_gfx/CHANGELOG.md",
+      "sha256": "145efe0963be8fea2e63f6d78fecfdfdc9951b42fefbf6fabb767de88673d9cb"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/CHECKSUMS.json",
+      "path": ".local/esp32/frames/esp_emote_gfx/CHECKSUMS.json",
+      "sha256": "8556495308d414c1a95eed4bc16a95943883659dba19b4da506b841f3cbe6352"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/CMakeLists.txt",
+      "path": ".local/esp32/frames/esp_emote_gfx/CMakeLists.txt",
+      "sha256": "df38592774a94bf50fe911f262ecb0d0a967a15479f9033576e13f298efcc7e3"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/Kconfig",
+      "path": ".local/esp32/frames/esp_emote_gfx/Kconfig",
+      "sha256": "afc4104a893ffa141b67bedbc8d5d82c7a2263b78c5ff1d5b80176acda87da4f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/LICENSE",
+      "path": ".local/esp32/frames/esp_emote_gfx/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/README.md",
+      "path": ".local/esp32/frames/esp_emote_gfx/README.md",
+      "sha256": "b4b951a512390539c90f68fd85f69cc4e8e5547539e82c7ca4f10b819db6cdd1"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/check_copyright_config.yaml",
+      "path": ".local/esp32/frames/esp_emote_gfx/check_copyright_config.yaml",
+      "sha256": "1945bd93c5c752aad33fef36a7ad84781a9cc20b6466587ee00a68ee359c56ef"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/idf_component.yml",
+      "path": ".local/esp32/frames/esp_emote_gfx/idf_component.yml",
+      "sha256": "084122e93c8ee399a3d28258fd4b13e2da763ec56ae26cb1f7b0c07a06068e0e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/gfx.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/gfx.h",
+      "sha256": "5c4c3e795c197688dbf90eeac1ea2468d8c840e3143d10b106cef0be98788d8a"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_core.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_core.h",
+      "sha256": "773e093a98537ba84218cfb2ef30ba2bb3fb7f8e9b08e250f8fd9c061720691e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_disp.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_disp.h",
+      "sha256": "5fd8e8081b4897e7068a28da015ea0292723f6746e76cbd2cf248b5dbf65ba85"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_log.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_log.h",
+      "sha256": "0ac9813d871ac7fb623942fe8ca57db1d7c6deb98f5e994777d4d9637b654676"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_obj.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_obj.h",
+      "sha256": "d470ebc4d92ace0e7463a4376bccf1e242e4984f50418e8117c67518c1590e40"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_timer.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_timer.h",
+      "sha256": "893d0db929c1877074910c77f6cf11265847387228e3fb906b8e201e3ff5e438"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_touch.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_touch.h",
+      "sha256": "26c33016b54811878fdc44294267c5c96c18954bc39471adce4619ad77d26aa5"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/core/gfx_types.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/core/gfx_types.h",
+      "sha256": "3394eafb1ab0607fbfc746911a09373b54c38abf70824490415d71dbedecda26"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_anim.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_anim.h",
+      "sha256": "c302fc3e30a0ffa1175c0e330e0ac7c39cd2fd00e2e1da62ccc1d93a7f25f563"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_button.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_button.h",
+      "sha256": "ac19de8899868e3def103ef7c5505a70f6f4d504428cfecdaf2a0a0b6af3b6f4"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_font_lvgl.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_font_lvgl.h",
+      "sha256": "0f794c35f9888e5adae8f08c87212b994c2b34a5fa3b111b6c65a1040c43bebe"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_img.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_img.h",
+      "sha256": "2d9ad3a59181fd39525b50c08f2b971eac94dd78d7e46425519fdeb7db67e7c7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_label.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_label.h",
+      "sha256": "31fa2d773d72b993f309d63fec097f8c5caaf091279447d8b505b4a4a4f97ae1"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_mesh_img.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_mesh_img.h",
+      "sha256": "bd5d1e3a2937560da4484fc395a0dc88720b1ca784e293d886d7fcf3d288158d"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_motion.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_motion.h",
+      "sha256": "30cbe52f4d280cefc4650716a9f774f20a1fd64b3b7a1f7a780a686cd4d8c139"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_motion_scene.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_motion_scene.h",
+      "sha256": "b2e6364910b255d34686609255a519cde4674d99a0d488fb21b2ae3fc896ddaf"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/widget/gfx_qrcode.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/widget/gfx_qrcode.h",
+      "sha256": "4470d733e58a4accfd0e6ae5206003172e1377471cfc67e17879beb2ae87feb5"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/include/common/gfx_mesh_frac.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/include/common/gfx_mesh_frac.h",
+      "sha256": "df0166536bb35d55b9f4a9a863dc892e89ad70d893c7ffc7f9029163f3955fc3"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/CMakeLists.txt",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/CMakeLists.txt",
+      "sha256": "1869ef90e710b17b51045a56032928ee876593e59dbc94546d83fc20df5fbd13"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/claw_motion.scene.json",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/claw_motion.scene.json",
+      "sha256": "112389a30bbf588aee8d317bb743061909094889e59060edc8e0837d6765ccda"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/partitions.csv",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/partitions.csv",
+      "sha256": "ecca28857ac720621d533dd2be9d9eee4d7b164423bf3ef499efa16f6c855cba"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/sdkconfig.bsp.esp-box",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/sdkconfig.bsp.esp-box",
+      "sha256": "cbbae56675c42aa2632f88608e79753c979db3c0cf9a8c1f470b3a816fb0766f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/sdkconfig.bsp.esp32_p4_function_ev_board",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/sdkconfig.bsp.esp32_p4_function_ev_board",
+      "sha256": "ba70e0b2104cc306105fe13fcac875dbe6d4c2a1aa166a3bf017c14eb9f4f469"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/sdkconfig.defaults",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/sdkconfig.defaults",
+      "sha256": "0ad2bebb3487cbbb4cb120f0246f29ea330d84203f2b18fe36706641b7351cef"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/DejaVuSans.ttf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/DejaVuSans.ttf",
+      "sha256": "4a2438171a9144a2c698a36a64b10116c4c9db9112cd12361296f9eb0bd8cbed"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/icon_rgb565.bin",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/icon_rgb565.bin",
+      "sha256": "c04c16bcebab2aae0586495deed92c17a39893e7fcedc331541425fc6ee81b28"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/icon_rgb565A8.bin",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/icon_rgb565A8.bin",
+      "sha256": "5ff88bacea7ec7f79231aec1c6d06c67607fdedbcf6d3da72e2d5a41d8f0c646"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_1_eye_24bit.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_1_eye_24bit.aaf",
+      "sha256": "75ed3a7f4f7f8e72f969ed2435af6de6b23bb7586d3fc07d35bc34b14dde61cb"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_1_eye_4bit.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_1_eye_4bit.aaf",
+      "sha256": "824c1cc3757294e12af9c91cfdee34711a57440b6a0e31e2ab3682375a086536"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_1_eye_8bit.eaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_1_eye_8bit.eaf",
+      "sha256": "3b2a30d838905bbf3af83e627c5dd725cf3d12325fee2244878ac7c1db5ece18"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_1_eye_8bit_huff.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_1_eye_8bit_huff.aaf",
+      "sha256": "bb811dc079d3da96b05401d403268995ea06bd558fce23cb186caf25db93c382"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_1_eye_8bit_huff.eaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_1_eye_8bit_huff.eaf",
+      "sha256": "8b138196e1782685713fa84fccfcff4449cb8351e72c4e289c0f6f1bbbb59337"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_2_eye_24bit.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_2_eye_24bit.aaf",
+      "sha256": "2d4eb0f4e6d6dc9d19089f249c7b63d92f7d149e00569cd085e5e8cecd820ecf"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_2_eye_4bit.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_2_eye_4bit.aaf",
+      "sha256": "3984271c7e64a2391d431a6a34bc3e4c83e26e70c68d157dee06ea194c8ae4ad"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_2_eye_8bit.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_2_eye_8bit.aaf",
+      "sha256": "eed953f8966625c0ad85768a5ae815ce936ddbc33f0e22a8425a8827abd3228a"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_2_eye_8bit_huff.aaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_2_eye_8bit_huff.aaf",
+      "sha256": "8d575c379204f065e70c126846ec8fa7932f9e4157738dd7b6e7212cabb78e8c"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/mi_2_eye_8bit_huff.eaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/mi_2_eye_8bit_huff.eaf",
+      "sha256": "47c0d38e3bdf799c763c4c101de6a2019e7fc3ab13232b4539f0d9a2b285fdef"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/only_heatshrink_4bit.eaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/only_heatshrink_4bit.eaf",
+      "sha256": "a654c3f133ae20a2e35a8ffc3fcd0ba593eb83c7e0d9869a7380db55b612e31c"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/assets_test/transparent.eaf",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/assets_test/transparent.eaf",
+      "sha256": "0c7b2787d41bc70a5c434199348abd9ab4a034a32afc94b87c479d4fef62c658"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/CMakeLists.txt",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/CMakeLists.txt",
+      "sha256": "ef68ae313d51b16642733b3cf50c12a5453a774b0931397abb36ec0dbc82a828"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/app_main.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/app_main.c",
+      "sha256": "a5117940f8c8bdd7aaee407aff81f30dc6983faa74037b4a6a5994cf271b18d6"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/claw_motion.inc",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/claw_motion.inc",
+      "sha256": "567f7e42e52f81c552a0806da15ec0a31d52212aa2fe1731257f2a9713ca8a4d"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/common.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/common.c",
+      "sha256": "d2161615c754e7c48013dede8ec48fd9eda7174736b79f5e4d9fcf9b2576cec4"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/common.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/common.h",
+      "sha256": "d7489448af7eb89048a89001f32983087b4d735fc5b90ec9586765ab54aaf0c9"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/idf_component.yml",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/idf_component.yml",
+      "sha256": "1bb8af5c7d43fb0a33c3e4162c3aaeddceb11800c9906e00641896604d0fa12b"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/mmap_generate_assets_test.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/mmap_generate_assets_test.h",
+      "sha256": "51bd599b5c0505256e99975e3cbc15fe0491f407cdd3b2bce062ae5e742b94a1"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_anim.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_anim.c",
+      "sha256": "1b61abd259e605a210e94da02d81491cadb057d511f258abacd96d8546c0af7e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_anim_emote_gen.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_anim_emote_gen.c",
+      "sha256": "e1bda8eba04f0fd5b9e5c9e6331f79a0a93fc425bc0efb295546b7610dd500f4"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_button.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_button.c",
+      "sha256": "5ea069c157139357379a9ccb3b9c5023e64501de72cc333ba6309e94891044b8"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_image.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_image.c",
+      "sha256": "d65fe7426b91e80d93fcaac2b5b54a9270e875990e0990368612e25140164728"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_label.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_label.c",
+      "sha256": "7c7f983c162d26e39e22905fe47c9237df94263a9ee45f0e84874b303e93f132"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_motion.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_motion.c",
+      "sha256": "3921bae1515621b71180a174c374f24ee4c3b12bb113ffd068081d6cd2692b8f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_multi_disp.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_multi_disp.c",
+      "sha256": "39ad55d17b1668d5b2a3c7eafb8d3e15924bf7262bd3710f6598e6170190ae0b"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_multi_obj.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_multi_obj.c",
+      "sha256": "81a2d39485f9fab5938d0fed4e70adfdb219d9a37c38e9ba632feacf083c841d"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_qrcode.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_qrcode.c",
+      "sha256": "ab1f38efafc6067d26ecd2bc4096491212200956bf7e45f888c01b6b99e698e8"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/test_timer.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/test_timer.c",
+      "sha256": "da1b058c203d04651bcbbfa680c383a8e94015b0e95aa3932aaff7b7c969774e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/assets/font_puhui_16_4.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/assets/font_puhui_16_4.c",
+      "sha256": "7d0f80841c39b020db07d20cd691a80c3d473a2ccdec2c1c4bbc221f0b46a6bc"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/assets/icon_rgb565.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/assets/icon_rgb565.c",
+      "sha256": "54004e7cf0bd86d9faab87d6f90fc8dd92da5b017d64b026cc890d955f206fa8"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/test_apps/main/assets/icon_rgbd565A8.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/test_apps/main/assets/icon_rgbd565A8.c",
+      "sha256": "5634191bcf893f3affd2e527c175689102b51885f3c70d1756707a2a4b9cff38"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/.gitignore",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/.gitignore",
+      "sha256": "f8776bfab6b37a8af74d8c118208c11fbcd03435531b8b1e9fba7a2683686a08"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/Makefile",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/Makefile",
+      "sha256": "9c24899ee1997e8fc9022a09872d2cb1d2f80712d50ec0aa359ae9575493ae3e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/changelog.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/changelog.rst",
+      "sha256": "d82a8f9ad6fdd196f22c964f933537eab57e138929a15133bf74285cfdd9d311"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/conf.py",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/conf.py",
+      "sha256": "5eac37cd68f451a7cf2114a0689e08a2236fd9dd9c7bbefc80004407eafc3208"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/examples.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/examples.rst",
+      "sha256": "285420805d3d319f26e3fae530a05bb3d92b9c0ffea82bed3d679e7b53899ff2"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/index.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/index.rst",
+      "sha256": "faadc4f1cfb80be28a278272807b752cbe60bdac42ac2910e2034b6973bf77d7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/motion_mesh_rendering_architecture.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/motion_mesh_rendering_architecture.rst",
+      "sha256": "4fc2a2c1e2afd08faed050572e87f0327eae17c6d4f29631712e891b2a4bc204"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/motion_mesh_rendering_architecture_zh.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/motion_mesh_rendering_architecture_zh.rst",
+      "sha256": "6986c801730f50a3078acc33502d2b4a872dd12c2121f942360f0f501035d008"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/motion_widget.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/motion_widget.rst",
+      "sha256": "95d5de4e5307bde3d605333689441f7208116c69b0acf692982c55a16f9e1896"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/overview.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/overview.rst",
+      "sha256": "4ef53de1035087caa815fbc3cc847ee5115a3cd253382f25ff4c9d6da8a128b1"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/preview.sh",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/preview.sh",
+      "sha256": "658a69f7a2fd227235f01bd6b297a06806d009507d871c70baac8fbaa790a725"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/quickstart.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/quickstart.rst",
+      "sha256": "f79d446e40a7480115dcb7f66fa9eacb2f4629d573101be3b3f50b9d899f2684"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/requirements.txt",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/requirements.txt",
+      "sha256": "6bb6127391646efd8c1714ad3dd698a5e9e23415a3648d09a47bc4b48d5c3754"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/locale/zh_CN/translation_data.py",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/locale/zh_CN/translation_data.py",
+      "sha256": "39f06b561bff52a61735f9ecc8b06d39b90f4c5b9fac3c524bfec35574f82c3a"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/_templates/layout.html",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/_templates/layout.html",
+      "sha256": "147d50ba832e4606a66fb11e9d69d64337f0f457444fb8b5fa153a2336234599"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/_static/esp_emote_gfx.css",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/_static/esp_emote_gfx.css",
+      "sha256": "d10628ff24a6f5c44c12cad7f6676a97112e532d913a34e295441e97a41f852c"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/_static/esp_emote_gfx_framework.svg",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/_static/esp_emote_gfx_framework.svg",
+      "sha256": "67f13ce561db22fce70c6299827936f2a8492c75bcc3f2faee6ac6f97d6373e0"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/_static/lang_switch.js",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/_static/lang_switch.js",
+      "sha256": "cd8b7827f3e41805886795f2e9fc6c83ac37be6212077c0cecddef99f47a7da2"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/scripts/generate_api_docs.py",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/scripts/generate_api_docs.py",
+      "sha256": "d9f977dcf9b5f9c22ccd484e648d1f4f5af693ede3e727623c188e73c4675850"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/scripts/postprocess_docs.sh",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/scripts/postprocess_docs.sh",
+      "sha256": "bf1df146ce281b6ec8b1cc5cae2bdde47d3a36f83af1cfb1551397f15c13af7e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/scripts/sync_locale_zh.py",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/scripts/sync_locale_zh.py",
+      "sha256": "58eb848faa31f62fce6a461c04a54309923f47b2a404e2fe72753c6527764358"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_core.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_core.rst",
+      "sha256": "f33ce7b4247d57944224e8cc6b90319a5ccfab887a0d7a8d34b45862e2241be7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_disp.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_disp.rst",
+      "sha256": "3ba45be6f8f7428aa73683064981861bd38509979a58e24edb18c531ada5d515"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_log.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_log.rst",
+      "sha256": "61148aee5475fddec1eb64ad2e5d3ab24e4c62609bc99d014d4cc6fe8dc5fb3c"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_obj.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_obj.rst",
+      "sha256": "7940b321dd72dda883cd5efadb3cced27ea7fa914366435a98d85dc6ef27309f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_timer.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_timer.rst",
+      "sha256": "744e10a52652466cf5c1682ba9241596a1c4b6b1d6cb4e86ac4b9feb3e595089"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_touch.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_touch.rst",
+      "sha256": "bac1899cc6ba427c9c6e56aa5351b9a46c78e222a9b91e2580723c223a68ea10"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/gfx_types.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/gfx_types.rst",
+      "sha256": "5ef512d8fab31ef729ab40c2d6291c4ffc9ec515bbb9fb4c22b29766458a6cd9"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/core/index.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/core/index.rst",
+      "sha256": "d9a4d0f29eaa65ac686ccaa83e0e7ba5c53dc390c6aa69e807215bcfffedb711"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_anim.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_anim.rst",
+      "sha256": "defca616ca9a2519b98484e2a282ee317c0d44eb13adcb96e7a3bccfb1daa5da"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_button.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_button.rst",
+      "sha256": "a372fbc5ae0f1d9c3fc3fd13b519d756c190bc1ae94494a21057924a7b1d12db"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_font_lvgl.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_font_lvgl.rst",
+      "sha256": "b5db71a4f00ca624c3351bb38650c2c0ce17a36f3bf341c6dc7358a25c8a3352"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_img.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_img.rst",
+      "sha256": "5dd1232d9027e11b034efe97fcfc65946b92c4e68723250e30b62156424498d1"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_label.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_label.rst",
+      "sha256": "c54a9e4e823371606ecc118f1e899da5b5adb13e59ea8bd8daf95387f76e073b"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_motion.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_motion.rst",
+      "sha256": "f93f8734c2a430afcce3455d08bd52a18015e841aff05e41edac5ce793066de3"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_motion_scene.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_motion_scene.rst",
+      "sha256": "6a83c97ec394e3f2cc7880f009819db9cf19ce402b45b6c82cb3c345821a6f55"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/gfx_qrcode.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/gfx_qrcode.rst",
+      "sha256": "c2449a3fd01662bcafd6cca9ccf67726cf4ff40bfca128263cabf87f87a6a77d"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/docs/api/widgets/index.rst",
+      "path": ".local/esp32/frames/esp_emote_gfx/docs/api/widgets/index.rst",
+      "sha256": "1f67c5b6719e3f8b7997f57eb144a601eb2670cbe8ead7945612557616450fbd"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/scripts/README.md",
+      "path": ".local/esp32/frames/esp_emote_gfx/scripts/README.md",
+      "sha256": "a665a6e9697d07c3654f3d92b393a4d752b2566842dfbc24ec786935bfd15320"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/scripts/image_converter.py",
+      "path": ".local/esp32/frames/esp_emote_gfx/scripts/image_converter.py",
+      "sha256": "a51274fa6fa10c1e63751adbb98c4e3a2a45af507a7c951678e92a5c1bb95b5f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/runtime/gfx_core.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/runtime/gfx_core.c",
+      "sha256": "adc963887b0cc11731e25ae31df5e17d111fb4ea1c899bd4602a0a1583f7813e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/runtime/gfx_core_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/runtime/gfx_core_priv.h",
+      "sha256": "0fafb7a6e215b507c114eee080a0555e5692908d3afbb40bf18f5bc299702b11"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/runtime/gfx_timer.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/runtime/gfx_timer.c",
+      "sha256": "0668023c6fd3da540e17861a9c626decdc053597bfd9122d68fb9d8370efe9fe"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/runtime/gfx_timer_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/runtime/gfx_timer_priv.h",
+      "sha256": "7fe37a84c2886dce667d28b128f23022badc04e0d7f1df43f59e59f9da99b134"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/runtime/gfx_touch.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/runtime/gfx_touch.c",
+      "sha256": "5c0d18f906805a0e1616c1fd832c020d11c3d9169a2574d1715395b058fc7f74"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/runtime/gfx_touch_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/runtime/gfx_touch_priv.h",
+      "sha256": "f34ddd74c6dd8963b21f81cc6a4bbae546e41e2400a2c11b1dcb79572097831c"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/object/gfx_obj.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/object/gfx_obj.c",
+      "sha256": "c387bd026e8a414d7961ef84e9ef48af5515a2af0526ec1e11f8a685ec570ca7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/object/gfx_obj_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/object/gfx_obj_priv.h",
+      "sha256": "2a8bb62a4107d17d7d29ba67229109c73452c41df12037029031b69f5da1bd0e"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/object/gfx_widget_class.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/object/gfx_widget_class.c",
+      "sha256": "0b3690a21d83ebb344375ac22e8cf3574951023ed313661f7a6929c6276293fe"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/display/gfx_disp.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/display/gfx_disp.c",
+      "sha256": "9439639b463dc0d0ce81ca3b182ed113bc2393cacada3fe1fe885812c6162f47"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/display/gfx_disp_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/display/gfx_disp_priv.h",
+      "sha256": "7c7a9838cc5e46bc0e2ee47716ddf51b933c59b91051da53e9385cfe5f9189ad"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/display/gfx_refr.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/display/gfx_refr.c",
+      "sha256": "206f9cbea379786522f1902f7608af006435335a3455124fbcae15807e65a094"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/display/gfx_refr_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/display/gfx_refr_priv.h",
+      "sha256": "b05a87e98ddbc5a86d6d163ba1d9aeed2d6ee92c520db8e97b7e2148c090abe3"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/display/gfx_render.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/display/gfx_render.c",
+      "sha256": "091b2fc78ba11dd0c37e215c01f4f7b478a1f6637cc202594999c553262d8444"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/display/gfx_render_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/display/gfx_render_priv.h",
+      "sha256": "0bae1534683bffddd15f94b77433412cb09a430124573c21fec8d0f9f2de59c6"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/draw/gfx_blend.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/draw/gfx_blend.c",
+      "sha256": "62c98a123a2d4a1116150126bab298dffeae56bbe60567dc617c939a38fb6b6f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/draw/gfx_blend_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/draw/gfx_blend_priv.h",
+      "sha256": "0a2fb1dd1d966382057d976ee05ed580d52e1d9190e6f0cbe1d0721d1468b1b5"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/draw/gfx_sw_draw.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/draw/gfx_sw_draw.c",
+      "sha256": "e9c5bef62f6327481e8f821f92614f2b07c1097b6640ec40fdddb69b15c2bd93"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/draw/gfx_sw_draw_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/draw/gfx_sw_draw_priv.h",
+      "sha256": "aef7e283e2449b04fba0025cd0542c7709f9b7db1e4a3e6a4da3bf58682e2c7c"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/base/gfx_color.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/base/gfx_color.c",
+      "sha256": "bbb6c32bdc4348f4c048b3333a5838b4a41236954c752c1483c278831d986e11"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/core/base/gfx_log.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/core/base/gfx_log.c",
+      "sha256": "0493430098c259c8278f5f4ecff25ea5113d18b99ce628726316968cea4741f7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/anim/gfx_anim.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/anim/gfx_anim.c",
+      "sha256": "9bcbbf9c06493a5ff65a7ece3b94256857cf53415c13ad3084816916731d8617"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/anim/gfx_anim_decoder.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/anim/gfx_anim_decoder.c",
+      "sha256": "c980edcfce6dc0d404df704c64a95a8f17ba0c2cab51b3d6558dfdb228297613"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/anim/gfx_anim_decoder_eaf.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/anim/gfx_anim_decoder_eaf.c",
+      "sha256": "0026a2a0479108ea154b2b69a87fca00db9cea57bf1b2e655ae09278853b4128"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/anim/gfx_anim_decoder_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/anim/gfx_anim_decoder_priv.h",
+      "sha256": "ee768e0a672812879131e5d34f0a39948255dc07860dc28d3fe021ee4f058594"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/basic/gfx_button.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/basic/gfx_button.c",
+      "sha256": "be32d832e2c581b237382470ba79afc96732834db3b8f11a4cb0d09c8ccd7ce1"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/basic/gfx_qrcode.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/basic/gfx_qrcode.c",
+      "sha256": "31858a0e619c8f4aace0dffc8af3bcab24ca7da454fe1a43a08c8f08ccd9eebd"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/label/gfx_draw_label.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/label/gfx_draw_label.c",
+      "sha256": "277141f850c4b3f5115d12b04ed5affac8a3a938969acfa2d387a87755382cce"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/label/gfx_draw_label_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/label/gfx_draw_label_priv.h",
+      "sha256": "30c8786549a51369fabd56a503cfcd6ab6abd2c0a89584e671e959d6574e7c8f"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/label/gfx_label.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/label/gfx_label.c",
+      "sha256": "95c6458f9c42f337300cdc8493c0c2c3a9b8fbb25cffc670f2dbd488f3593fa8"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/label/gfx_label_obj.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/label/gfx_label_obj.c",
+      "sha256": "d8291af112a385f35ce7e6e012bdb9f459b0200e504f3a5ad445de45cf2f8d66"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/label/gfx_label_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/label/gfx_label_priv.h",
+      "sha256": "2dd78929053e054da3813dd252e157df0c2c78f06473cfc64974d192546671ee"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/motion/gfx_motion.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/motion/gfx_motion.c",
+      "sha256": "e1472174e3685fac0d8737c4db1322be2913c76841b7ae922c82c87da6a11cd7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/motion/gfx_motion_player.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/motion/gfx_motion_player.c",
+      "sha256": "eb915e9127f2118548c292994b8a2a850054538fb4ba98d2d14714492f8b5513"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/motion/gfx_motion_player_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/motion/gfx_motion_player_priv.h",
+      "sha256": "f315a73815aaea9d864eab8785f71a8e8e21a119edaa02786f05a3f5e2f712ec"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/motion/gfx_motion_primitives.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/motion/gfx_motion_primitives.c",
+      "sha256": "bbe632605255fc9a8cb6a5ada200ba276d44837ffd69c2edf909e01fa5409da7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/motion/gfx_motion_scene.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/motion/gfx_motion_scene.c",
+      "sha256": "81bc7dce4331385e5dfe7cf7a5bcbf9c5bff56c716795aef921e0786ac905af3"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/motion/gfx_motion_style.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/motion/gfx_motion_style.c",
+      "sha256": "39e29b35b8a5474636b035302f7829b1c39c3b4cb59acca9daca3d09dcb3bfb3"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/img/gfx_img.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/img/gfx_img.c",
+      "sha256": "8887697498bccab58779ea0b839d9553bd93dccaf3537fa96b169c878c3864a4"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/img/gfx_img_dec.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/img/gfx_img_dec.c",
+      "sha256": "27087d7f80e4cde1b5682be0dbac6980a2e0b26b7562a380adc0cb81fe3824dc"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/img/gfx_img_dec_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/img/gfx_img_dec_priv.h",
+      "sha256": "c0e97b88dd143de9252fdfd8f27d2a6321c75f0a8144d5510bdbd5e93734f714"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/img/gfx_mesh_img.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/img/gfx_mesh_img.c",
+      "sha256": "e64a1f288733b14602ffd2bd17df7e67397139b0ab6f69a2310d56a01b017ef7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/font/gfx_font_ft.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/font/gfx_font_ft.c",
+      "sha256": "f8dfc47f882b0048d4b18164b4937c14f96975dcd3d242b158b316b7c75cf3ff"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/font/gfx_font_lv.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/font/gfx_font_lv.c",
+      "sha256": "2d86be5cce8cc678aaef6a64921b4e27cbb3b1cb20c07bf2d6fb6c6bd91a5eed"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/widget/font/gfx_font_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/widget/font/gfx_font_priv.h",
+      "sha256": "4d6277d746ec001a6270e0ad82d2e64d80a4b379e374c1948be29abc7754815a"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/common/gfx_comm.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/common/gfx_comm.h",
+      "sha256": "519daac7e9d2b61812681145dff43121dbbb2fb0c5d255687f6aefd8dc0ea357"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/common/gfx_config_internal.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/common/gfx_config_internal.h",
+      "sha256": "ea3d60f4edb5fccf2e1e80944c0cee6beb0e99b4475d520c9ff29712c1b02127"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/common/gfx_log_priv.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/common/gfx_log_priv.h",
+      "sha256": "574f298a0eaecc7afe153e099007806ea58c62177d1e39036cdb696ac0ab7f3d"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/qrcode/README.md",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/qrcode/README.md",
+      "sha256": "eb5a7185d6aad31f4d4b32993cea3ac61751ab936877494d08570f65033b5e98"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/qrcode/qrcode_wrapper.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/qrcode/qrcode_wrapper.c",
+      "sha256": "d05597eee07aba9f19db48a5d4a874ba4277df424004e92b4bb413a159a61435"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/qrcode/qrcode_wrapper.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/qrcode/qrcode_wrapper.h",
+      "sha256": "699dc1a151d9b6a2d84f160c3453ea884d2a5135a5e6c6ca1cdf746fb1551968"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/qrcode/qrcodegen.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/qrcode/qrcodegen.c",
+      "sha256": "971c86229591b7b857afc76c0d66c89c8e27dd0d721f78d3e9763446658e18d4"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/qrcode/qrcodegen.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/qrcode/qrcodegen.h",
+      "sha256": "6837b86c2fb07e5d46e2a5ad49c06d92f28eb1b79a785b3a6d842ec37500a2c7"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/eaf/gfx_eaf_dec.c",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/eaf/gfx_eaf_dec.c",
+      "sha256": "0ddf5f4b89957791d4f94f37ae7f34a01f54794f1a4266f9634b9926599c3f23"
+    },
+    {
+      "source_path": "managed_components/espressif2022__esp_emote_gfx/src/lib/eaf/gfx_eaf_dec.h",
+      "path": ".local/esp32/frames/esp_emote_gfx/src/lib/eaf/gfx_eaf_dec.h",
+      "sha256": "5cd75760deb0b36ec764f2ecf6254addfcef13e8930ce314c446c5f93ebbd9e4"
+    }
+  ]
+}

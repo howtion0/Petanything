@@ -1,0 +1,25 @@
+id,group,coordinate_frame,x_mm,y_mm,z_mm,description,source,status,notes
+B00,reference_board,BOARD_LL,0.000000,0.000000,,STEP板框包络左下点,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_bbox,"BOARD_LL: X=X_STEP+0.4025392, Y=Y_STEP+0.1125347"
+B01,reference_board,BOARD_LL,33.010539,0.000000,,STEP板框包络右下点,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_bbox,包络点不等同圆角板框的实体角点
+B02,reference_board,BOARD_LL,33.010539,40.624610,,STEP板框包络右上点,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_bbox,包络点不等同圆角板框的实体角点
+B03,reference_board,BOARD_LL,0.000000,40.624610,,STEP板框包络左上点,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_bbox,包络点不等同圆角板框的实体角点
+B04,reference_board,BOARD_LL,16.505269,20.312305,,STEP板框包络中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,calculated,由包络范围计算
+M05,reference_board,BOARD_LL,16.928247,20.556596,0.100000,U5/QMI8658C模型中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_model,由U5内部装配变换换算
+M06,reference_board,BOARD_LL,20.269358,6.019792,0.050000,U6/PCF85063ATL模型中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_model,由U6内部装配变换换算
+M07,reference_board,BOARD_LL,11.367334,18.550127,-3.848436,U7/TCA9554模型中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_model,Z值受STEP装配层级影响只用于识别面别
+M10,reference_board,BOARD_LL,16.252054,25.319414,-2.098438,U10/NS4150B模型中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_model,Z值受STEP装配层级影响只用于识别面别
+MH1,reference_board,BOARD_LL,2.640497,20.337984,-1.198438,H1/USB-C模型中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_model,靠板框左侧
+MM1,reference_board,BOARD_LL,30.245005,6.726686,0.101999,MIC1模型中心,ESP32-S3-Touch-AMOLED-1.8-3D.stp,verified_model,靠板框右下侧
+P00,panel,PANEL_LL,0.000000,0.000000,,屏模组外形左下点,KD017HVOSN005-C000 SPEC V1.1 p6,verified_dimension,"PANEL_LL: 正视图外形左下为原点，X向右，Y向上"
+P01,panel,PANEL_LL,33.500000,0.000000,,屏模组外形右下点,KD017HVOSN005-C000 SPEC V1.1 p6,verified_dimension,外形宽33.50 mm
+P02,panel,PANEL_LL,33.500000,40.890000,,屏模组外形右上点,KD017HVOSN005-C000 SPEC V1.1 p6,verified_dimension,外形高40.89 mm
+P03,panel,PANEL_LL,0.000000,40.890000,,屏模组外形左上点,KD017HVOSN005-C000 SPEC V1.1 p6,verified_dimension,外形高40.89 mm
+P04,panel,PANEL_LL,16.750000,20.445000,,屏模组外形中心,KD017HVOSN005-C000 SPEC V1.1 p6,calculated,由33.50 x 40.89外形计算
+PA0,panel,PANEL_LL,16.750000,,,显示有效区X中心线,KD017HVOSN005-C000 SPEC V1.1 p6,partially_verified,"有效区宽28.70且左右边距各2.40；有效区Y偏置需屏厂CAD确认"
+PF0,panel,PANEL_LL,,,,FPC弯折/出线定位基准,KD017HVOSN005-C000 SPEC V1.1 p6,pending_cad,必须用屏厂2D或3D CAD确定板端座全局坐标
+C00,board_connector,CONN_CTR,0.000000,0.000000,,OK-14F024-04焊盘阵列中心,OCN OK-14F drawing p3,verified_dimension,"CONN_CTR: 两排信号焊盘中心为原点"
+C_LL,board_connector,CONN_CTR,-2.200000,-1.450000,,左下信号焊盘中心,OCN OK-14F drawing p3,verified_dimension,"12点/排，0.40 mm间距；针号需按实际对插视图确认"
+C_LR,board_connector,CONN_CTR,2.200000,-1.450000,,右下信号焊盘中心,OCN OK-14F drawing p3,verified_dimension,"12点/排，0.40 mm间距；针号需按实际对插视图确认"
+C_UR,board_connector,CONN_CTR,2.200000,1.450000,,右上信号焊盘中心,OCN OK-14F drawing p3,verified_dimension,"两排中心距2.90 mm；针号需按实际对插视图确认"
+C_UL,board_connector,CONN_CTR,-2.200000,1.450000,,左上信号焊盘中心,OCN OK-14F drawing p3,verified_dimension,"两排中心距2.90 mm；针号需按实际对插视图确认"
+JC0,new_board,BOARD_LL,,,,新板24Pin母座中心,待屏厂CAD与结构堆叠,pending_placement,最终坐标必须由FPC自然弯折和结构装配共同确定

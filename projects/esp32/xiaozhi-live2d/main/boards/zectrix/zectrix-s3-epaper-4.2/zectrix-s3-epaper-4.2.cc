@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/zectrix/zectrix-s3-epaper-4.2/zectrix-s3-epaper-4.2.cc

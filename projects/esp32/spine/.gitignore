@@ -1,0 +1,9 @@
+build*/
+.tools/
+logs/
+dist/
+stage-sdk/
+sdkconfig
+sdkconfig.old
+managed_components/
+__pycache__/

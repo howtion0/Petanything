@@ -1,0 +1,67 @@
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+__pycache__/
+
+# Generated/debug artifacts.
+*.log
+*.tmp
+*.xwd
+
+# Heavy source art and editor files. Keep runtime .moc3/.model3.json/textures.
+*.psd
+*.cmo3
+
+# LVGL is vendored for the MVP build, but its tests/docs/demos are too large
+# for the first SDK snapshot and are not required by current presets.
+lib/vendor/lvgl/lvgl/.git/
+lib/vendor/lvgl/lvgl/.github/
+lib/vendor/lvgl/lvgl/.devcontainer/
+lib/vendor/lvgl/lvgl/docs/
+lib/vendor/lvgl/lvgl/demos/
+lib/vendor/lvgl/lvgl/examples/
+lib/vendor/lvgl/lvgl/tests/
+lib/vendor/lvgl/lvgl/scripts/
+lib/vendor/lvgl/lvgl/xmls/
+lib/vendor/lvgl/lvgl/env_support/*
+!lib/vendor/lvgl/lvgl/env_support/cmake/
+!lib/vendor/lvgl/lvgl/env_support/cmake/**
+lib/vendor/lvgl/lvgl/*.pack
+
+# Trim vendored OpenGL helper packages to build-required files.
+third_party/opengl/glfw/docs/
+third_party/opengl/glfw/examples/
+third_party/opengl/glfw/tests/
+third_party/opengl/glfw/deps/
+third_party/opengl/glew/auto/
+third_party/opengl/glew/bin/
+!third_party/opengl/glew/build/
+third_party/opengl/glew/build/*
+!third_party/opengl/glew/build/cmake/
+!third_party/opengl/glew/build/cmake/**
+third_party/opengl/glew/config/*
+!third_party/opengl/glew/config/
+!third_party/opengl/glew/config/version
+third_party/opengl/glew/doc/
+third_party/opengl/glew/lib/
+
+# Local ESP-IDF source checkout/copy for handoff builds. Keep the version and
+# setup script tracked, not the 500MB+ framework tree.
+third_party/esp-idf/
+
+# ESP-IDF per-project generated output. Keep sdkconfig.defaults,
+# partitions.csv, and dependencies.lock tracked for reproducible builds.
+managed_components/
+sdkconfig
+sdkconfig.old
+**/.component_hash
+boards/esp32s3-touch-amoled-1-8/esp-idf/components/esp_lcd_sh8601/test_apps/

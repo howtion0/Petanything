@@ -1,0 +1,1 @@
+../../../../link/xiaozhi/application/device_state.h

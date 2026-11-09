@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/nologo/xingzhi-abs-2.0/xingzhi-abs-2.0.cc

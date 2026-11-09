@@ -1,0 +1,1 @@
+../../../../../../core/live2d/renderers/xiaozhi-lvgl/src/lvgl_renderer.c

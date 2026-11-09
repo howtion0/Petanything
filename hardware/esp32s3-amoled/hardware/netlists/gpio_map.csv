@@ -1,0 +1,41 @@
+owner_pin,net,function,retained_from_reference
+GPIO0,BOOT,Download-mode button,yes
+GPIO1,SD_CMD,microSD CMD/MOSI,yes
+GPIO2,SD_CLK,microSD clock,yes
+GPIO3,SD_DATA0,microSD DAT0/MISO,yes
+GPIO4,QSPI_SIO0,Display QSPI data 0,yes
+GPIO5,QSPI_SIO1,Display QSPI data 1,yes
+GPIO6,QSPI_SIO2,Display QSPI data 2,yes
+GPIO7,QSPI_SIO3,Display QSPI data 3,yes
+GPIO8,I2S_DOUT,ESP32 to ES8311 DSDIN,yes
+GPIO9,I2S_BCLK,ES8311 serial clock,yes
+GPIO10,I2S_DIN,ES8311 ASDOUT to ESP32,yes
+GPIO11,QSPI_SCLK,Display QSPI clock,yes
+GPIO12,LCD_CS,Display chip select,yes
+GPIO13,SPARE_GPIO13,Former LCD_TE; KD017 P_TE must be NC,no
+GPIO14,ESP32_SCL,Shared I2C SCL,yes
+GPIO15,ESP32_SDA,Shared I2C SDA,yes
+GPIO16,I2S_MCLK,ES8311 master clock,yes
+GPIO17,GPIO17_OUT,Expansion pad,yes
+GPIO18,GPIO18_OUT,Expansion pad,yes
+GPIO19,USB_N,Native USB D-,yes
+GPIO20,USB_P,Native USB D+,yes
+GPIO21,TP_INT,FT3168 interrupt,yes
+GPIO38,GPIO38_OUT,Expansion/test pad,yes
+GPIO39,GPIO39_OUT,Expansion/test pad,yes
+GPIO40,GPIO40_OUT,Expansion/test pad,yes
+GPIO41,GPIO41_OUT,Expansion/test pad,yes
+GPIO42,GPIO42_OUT,Expansion/test pad,yes
+GPIO43,U0TXD,UART TX,yes
+GPIO44,U0RXD,UART RX,yes
+GPIO45,I2S_LRCK,ES8311 word select,yes
+GPIO46,PA_CTRL,NS4150B enable,yes
+EXIO0,LCD_RESET,CO5300 reset,yes
+EXIO1,LCD_VCI_EN,KD017 power IC enable,repurposed from DSI_PWR_EN
+EXIO2,TP_RESET,FT3168 reset,yes
+EXIO3,RTC_INT,PCF85063 interrupt,yes
+EXIO4,SYS_OUT,System power/control output,yes
+EXIO5,AXP_IRQ,AXP2101 interrupt,yes
+EXIO6,QMI_INT1,QMI8658C interrupt,yes
+EXIO7,SDCS,microSD DAT3/CS control,yes
+

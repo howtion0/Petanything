@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp32-s3-lcd-ev-board/pin_config.h

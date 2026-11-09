@@ -1,0 +1,26 @@
+pin,panel_symbol,board_net,controller_or_source,implementation_note
+1,CSX,LCD_CS,ESP32-S3 GPIO12,QSPI chip select active low
+2,SDI,QSPI_SIO0,ESP32-S3 GPIO4,QSPI D0
+3,DCX,QSPI_SIO1,ESP32-S3 GPIO5,QSPI D1
+4,SCL,QSPI_SCLK,ESP32-S3 GPIO11,QSPI clock
+5,D1,QSPI_SIO3,ESP32-S3 GPIO7,QSPI D3
+6,D0,QSPI_SIO2,ESP32-S3 GPIO6,QSPI D2
+7,GND,GND,Ground,Signal return beside QSPI group
+8,VCI_EN,LCD_VCI_EN,TCA9554 EXIO1,Add 100 kohm pulldown
+9,RST,LCD_RESET,TCA9554 EXIO0,Add 100 kohm pulldown
+10,MTP,LCD_MTP_ISOLATED,No normal connection,8.25 V OTP programming only; isolated DNP test pad
+11,IM1,GND,Mode strap,Fit 0 ohm or 10 kohm low
+12,IM0,LCD_IOVCC,Mode strap,Fit 0 ohm or 10 kohm high to selected I/O rail
+13,GND,GND,Ground,Power return
+14,P_TE,NC,No connection,Panel specification explicitly marks NC
+15,IOVCC,LCD_IOVCC,VCC3V3,0 ohm/ferrite option plus 4.7 uF and 100 nF
+16,VBAT,LCD_VBAT,VCC3V3,Wide trace; shared bulk capacitance with pin 17
+17,VBAT,LCD_VBAT,VCC3V3,Wide trace; at least 2 x 22 uF plus 100 nF
+18,GND,GND,Ground,Power return
+19,TP_SCL,ESP32_SCL,ESP32-S3 GPIO14,Shared I2C; existing 2.2 kohm pullup
+20,TP_SDA,ESP32_SDA,ESP32-S3 GPIO15,Shared I2C; existing 2.2 kohm pullup
+21,TP_RST,TP_RESET,TCA9554 EXIO2,Add 100 kohm pulldown; active low
+22,TP_INT,TP_INT,ESP32-S3 GPIO21,10 kohm pullup; verify interrupt polarity
+23,TP_VCC_3V3,TP_VCC_3V3,VCC3V3,1 uF plus 100 nF near connector
+24,GND,GND,Ground,Touch return
+

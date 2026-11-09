@@ -1,0 +1,307 @@
+{
+  "date": "2026-10-23",
+  "scope": [
+    "open-source companion ecosystems",
+    "mini-games and extension mechanisms",
+    "community repository organization",
+    "agent-friendly onboarding follow-up"
+  ],
+  "method": {
+    "search_provider": "Exa",
+    "search_queries": 14,
+    "requested_result_count": 95,
+    "returned_url_entries": 95,
+    "unique_search_urls": 92,
+    "note": "Search results are discovery leads, not individually validated projects. Claims are linked in reports. API samples: latest 30 default-branch commits, 3 releases, 10 updated issues including PRs; no complete response-time or 90-day contribution census. Some API requests rate-limited and source fetches timed out."
+  },
+  "queries": [
+    {
+      "id": "pets-cn",
+      "query": "寻找中国开源陪伴型桌面硬件宠物的官方项目仓库，尤其是喵伴、妙伴、MiaoBan、Miao Companion、小智ESP32衍生宠物、桌面机器人；需要明确仓库地址、芯片和开源范围",
+      "numResults": 8,
+      "returned_url_entries": 8,
+      "urls": [
+        "https://docs.espressif.com/projects/esp-adf/zh_CN/latest/solution-center/ai-companion.html",
+        "https://github.com/aihwmakers/xiaozhi-esp32-echoear",
+        "https://github.com/han0519/esp32-s31-vocat",
+        "https://github.com/hpy666666/xiaozhi-esp32-pet",
+        "https://oshwhub.com/esp-college/echoear",
+        "https://oshwhub.com/t-jupiter/miao-ban-gai-ban-_-yi-ge-ban",
+        "https://xiaozhi.me/home/zh/",
+        "https://github.com/wilderjett250-art/002-xiaozhi-ai-pet/blob/main/README_zh.md"
+      ]
+    },
+    {
+      "id": "pets-global",
+      "query": "Official open source companion desktop pet robot projects ESP32 Raspberry Pi Stack Chan Reachy Mini OpenCat Bittle desktop robot firmware hardware repositories",
+      "numResults": 8,
+      "returned_url_entries": 8,
+      "urls": [
+        "https://github.com/m5stack/StackChan/",
+        "https://github.com/pollen-robotics/reachy_mini/",
+        "https://github.com/stack-chan/stack-chan/",
+        "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+        "https://pollen-robotics.com/reachy-mini/",
+        "https://github.com/hpy666666/xiaozhi-esp32-pet",
+        "https://github.com/TaraTheStar/familiar",
+        "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot/releases"
+      ]
+    },
+    {
+      "id": "games",
+      "query": "Open source embedded virtual pet firmware minigames Tamagotchi ESP32 EMO Vector robot games extensions source code",
+      "numResults": 8,
+      "returned_url_entries": 8,
+      "urls": [
+        "https://github.com/acpayers-alt/raising-hell-cardputer",
+        "https://github.com/jcrona/tamalib/",
+        "https://github.com/moonbench/catode32",
+        "https://github.com/derdacavga/Esp32-Tamagotchi",
+        "https://github.com/CyberXcyborg/ESP32-TamaPetchi",
+        "https://github.com/jovinull/bixim",
+        "https://github.com/benda95280/TamaBouchi",
+        "https://github.com/RBEGamer/TamagotchiESP32"
+      ]
+    },
+    {
+      "id": "community",
+      "query": "Official Linux kernel maintainer development process Zephyr modules west manifest Home Assistant integrations ESPHome external components repository contribution structure",
+      "numResults": 8,
+      "returned_url_entries": 8,
+      "urls": [
+        "https://kernel.org/doc/html/latest/process/development-process.html",
+        "https://docs.zephyrproject.org/latest/contribute/external.html",
+        "https://docs.zephyrproject.org/latest/develop/modules.html",
+        "https://docs.kernel.org/next/process/2.Process.html",
+        "https://developers.home-assistant.io/docs/core/integration/contributing_to_core/",
+        "https://kernel.org/doc/html/v6.5/process/howto.html",
+        "https://developers.home-assistant.io/docs/creating_integration_manifest/",
+        "https://developers.esphome.io/contributing/development-environment/"
+      ]
+    },
+    {
+      "id": "vocat",
+      "query": "乐鑫 ESP-VoCat EchoEar 喵伴 官方 固件 源码 esp-brookesia esp-gmf esp_coze GitHub 游戏",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://docs.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32s3/esp-vocat/index.html",
+        "https://github.com/espressif/esp-brookesia",
+        "https://documentation.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32s3/echoear/user_guide_v1.2.html?title=EchoEar+v1.0+%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97",
+        "https://github.com/espressif/esp-brookesia/blob/b3711583/products/speaker/README_CN.md",
+        "https://github.com/espressif/esp-bsp/tree/master/bsp/esp_vocat",
+        "https://www.espressif.com.cn/zh-hans/dev-board/echoear-cn"
+      ]
+    },
+    {
+      "id": "games-plugin",
+      "query": "M5Stack StackChan official app download M5Stack Apps Lua mini game firmware source app manager Reachy Mini SDK app lifecycle create publish game",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://huggingface.co/docs/reachy_mini/SDK/apps",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.m5stack.stackchan",
+        "https://apps.apple.com/us/app/stackchan-world/id6756086326",
+        "https://github.com/m5stack/StackChan",
+        "https://stack-chan.github.io/stack-chan/web/mod-gallery/",
+        "https://github.com/stack-chan/stack-chan/blob/develop/firmware/mods/README.md"
+      ]
+    },
+    {
+      "id": "pet-more",
+      "query": "Open source desktop companion robot Mini Pupper Doly robot Cozmo Vector SDK firmware open source official github",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://github.com/robotdoly/DOLY-DIY/",
+        "https://github.com/digital-dream-labs/vector/",
+        "https://github.com/anki/vector-python-sdk",
+        "https://github.com/mangdangroboticsclub/QuadrupedRobot",
+        "https://github.com/mangdangroboticsclub/StanfordQuadruped",
+        "https://github.com/HandsOnRobotics/pupper-v3-documentation/blob/master/docs/index.rst"
+      ]
+    },
+    {
+      "id": "community-extra",
+      "query": "Official ESPHome external_components Git ref refresh Home Assistant quality scale Linux MAINTAINERS CODEOWNERS Flipper application manifest FAP app catalog",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://esphome.io/components/external_components/",
+        "https://github.com/esphome/esphome/blob/dev/esphome/components/external_components/__init__.py",
+        "https://www.home-assistant.io/docs/quality_scale/",
+        "https://github.com/flipperdevices/flipper-application-catalog/blob/main/documentation/Contributing.md",
+        "https://github.com/esphome/esphome/blob/dev/CODEOWNERS",
+        "https://developers.home-assistant.io/docs/core/integration-quality-scale/rules/integration-owner/"
+      ]
+    },
+    {
+      "id": "game-code",
+      "query": "Official Cozmo SDK examples quick_tap game open source memory game reaction game robot source code and Reachy Mini rock paper scissors application",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://github.com/anki/cozmo-python-sdk/blob/master/examples/apps/quick_tap.py",
+        "https://github.com/cozplay/cozplay-demos",
+        "https://github.com/polagoni-m/cozmo-hri-rps",
+        "https://pollen-robotics.com/reachy-mini/apps/",
+        "https://huggingface.co/spaces/trtd56/rock_paper_scissors/blob/main/README.md",
+        "https://github.com/pollen-robotics/reachy_mini"
+      ]
+    },
+    {
+      "id": "community-files",
+      "query": "GitHub official documentation community health files issue forms CODEOWNERS SECURITY CONTRIBUTING REUSE specification SPDX license files",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file",
+        "http://help.github.com/en/communities/setting-up-your-project-for-healthy-contributions/about-community-profiles-for-public-repositories",
+        "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository",
+        "https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository",
+        "https://reuse.software/spec-3.3/",
+        "https://docs.github.com/en/rest/metrics/community"
+      ]
+    },
+    {
+      "id": "desktop-ai",
+      "numResults": 7,
+      "returned_url_entries": 7,
+      "urls": [
+        "https://github.com/Project-N-E-K-O/N.E.K.O/blob/main/docs/README_en.md",
+        "https://project-neko.cn/en/",
+        "https://github.com/Project-N-E-K-O/N.E.K.O/blob/main/README.MD",
+        "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber-Docs/blob/main/blog/2025-02-04-v1-0-1-release.md",
+        "https://nekoai.dev/",
+        "https://open-llm-vtuber.github.io/en/docs/intro/",
+        "https://airi.build/en/docs/overview/"
+      ]
+    },
+    {
+      "id": "desktop-pet",
+      "numResults": 7,
+      "returned_url_entries": 7,
+      "urls": [
+        "https://github.com/LorisYounger/VPet/blob/main/README_en.md",
+        "https://github.com/zenghongtu/PPet/",
+        "https://github.com/ayangweb/BongoCat/",
+        "https://github.com/alvinunreal/openpets/tree/main",
+        "https://github.com/DalekCraft2/Shimeji-Desktop",
+        "https://github.com/zenghongtu/PPet/releases",
+        "https://github.com/ayangweb/BongoCat/releases/tag/v1.1.0"
+      ]
+    },
+    {
+      "id": "esp-pets",
+      "numResults": 7,
+      "returned_url_entries": 7,
+      "urls": [
+        "https://github.com/m5stack/StackChan/",
+        "https://github.com/stack-chan/stack-chan",
+        "https://github.com/78/xiaozhi-esp32/",
+        "https://github.com/hpy666666/xiaozhi-esp32-pet",
+        "https://github.com/Happy-Frel/xiaozhi-esp32-with-mouth",
+        "https://github.com/xusenfeng/electronic_pet_mcp/",
+        "https://github.com/kisaragi-mochi/stackchan-mcp"
+      ]
+    },
+    {
+      "id": "agentic",
+      "numResults": 6,
+      "returned_url_entries": 6,
+      "urls": [
+        "https://agents.md/",
+        "https://github.com/agentsmd/agents.md",
+        "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex",
+        "https://github.com/openai/agents.md/blob/main/AGENTS.md",
+        "https://github.com/openai/agents.md",
+        "https://github.com/indisoluble/AGENTS-spec/blob/master/AGENTS.md"
+      ]
+    }
+  ],
+  "fetch_batches": [
+    {
+      "id": "primary-pets",
+      "urls": [
+        "https://docs.espressif.com/projects/esp-dev-kits/zh_CN/latest/esp32s3/esp-vocat/index.html",
+        "https://github.com/espressif/esp-brookesia",
+        "https://github.com/stack-chan/stack-chan",
+        "https://github.com/m5stack/StackChan",
+        "https://github.com/pollen-robotics/reachy_mini"
+      ]
+    },
+    {
+      "id": "primary-games",
+      "urls": [
+        "https://github.com/moonbench/catode32",
+        "https://github.com/benda95280/TamaBouchi",
+        "https://github.com/stack-chan/stack-chan/blob/develop/firmware/mods/README.md",
+        "https://huggingface.co/docs/reachy_mini/SDK/apps",
+        "https://github.com/jcrona/tamalib"
+      ]
+    },
+    {
+      "id": "primary-community",
+      "urls": [
+        "https://docs.kernel.org/process/maintainers.html",
+        "https://docs.zephyrproject.org/latest/develop/west/manifest.html",
+        "https://developers.home-assistant.io/docs/creating_integration_manifest/",
+        "https://github.com/flipperdevices/flipper-application-catalog/blob/main/documentation/Contributing.md"
+      ]
+    },
+    {
+      "id": "mechanisms",
+      "urls": [
+        "https://github.com/anki/cozmo-python-sdk/blob/master/examples/apps/quick_tap.py",
+        "https://github.com/stack-chan/stack-chan/blob/develop/firmware/mods/README.md",
+        "https://huggingface.co/docs/reachy_mini/SDK/apps",
+        "https://github.com/moonbench/catode32/blob/master/LICENSE"
+      ]
+    },
+    {
+      "id": "desktop-primary",
+      "urls": [
+        "https://github.com/moeru-ai/airi",
+        "https://github.com/LorisYounger/VPet",
+        "https://github.com/ayangweb/BongoCat",
+        "https://github.com/zenghongtu/PPet",
+        "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+        "https://github.com/Project-N-E-K-O/N.E.K.O"
+      ]
+    },
+    {
+      "id": "extras-primary",
+      "urls": [
+        "https://github.com/alvinunreal/openpets",
+        "https://github.com/LorisYounger/VPet/blob/main/README_en.md",
+        "https://github.com/moonbench/catode32",
+        "https://github.com/stack-chan/stack-chan/blob/develop/firmware/mods/README.md",
+        "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot"
+      ]
+    },
+    {
+      "id": "final-mechanisms",
+      "urls": [
+        "https://github.com/OpenPetsHQ/openpets",
+        "https://github.com/moeru-ai/airi/tree/main/services",
+        "https://docs.kernel.org/process/maintainers.html",
+        "https://github.com/flipperdevices/flipper-application-catalog/blob/main/documentation/Contributing.md"
+      ]
+    },
+    {
+      "id": "agentic-environments",
+      "urls": [
+        "https://containers.dev/implementors/json_reference/",
+        "https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html"
+      ]
+    }
+  ],
+  "local_evidence": ".local/research/pet-ecosystem-2026-10-23/",
+  "limitations": [
+    "No external project build or hardware execution",
+    "API license detection does not determine asset or subtree licenses",
+    "Some source pages are moving default branches; downloaded files have SHA-256 records",
+    "Search indexes can lag live repository structure"
+  ],
+  "report_sources": "Individual claims cite their official sources in the Markdown reports."
+}

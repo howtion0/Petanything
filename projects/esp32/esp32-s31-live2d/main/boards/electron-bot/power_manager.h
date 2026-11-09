@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/electron-bot/power_manager.h

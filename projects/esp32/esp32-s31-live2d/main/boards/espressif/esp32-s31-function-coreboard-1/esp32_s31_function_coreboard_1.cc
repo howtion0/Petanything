@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp32-s31-function-coreboard-1/esp32_s31_function_coreboard_1.cc

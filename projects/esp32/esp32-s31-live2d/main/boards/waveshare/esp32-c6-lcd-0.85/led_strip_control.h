@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-c6-lcd-0.85/led_strip_control.h

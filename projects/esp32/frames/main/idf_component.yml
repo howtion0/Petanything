@@ -1,0 +1,33 @@
+version: "1.0.0"
+
+dependencies:
+  idf: ">=5.5,<5.6"
+  waveshare/esp32_s3_touch_amoled_1_8:
+    version: "2.0.3"
+    public: true
+  waveshare/qmi8658:
+    version: "2.0.0"
+    public: true
+  espressif2022/esp_emote_gfx:
+    version: "3.0.5"
+    override_path: "../components/espressif2022__esp_emote_gfx"
+    public: true
+  espressif/esp_mmap_assets:
+    version: "2.0.0"
+    public: true
+
+  # Keep the source project dependency versions during path migration.
+  espressif/cmake_utilities: "0.5.3"
+  espressif/esp_codec_dev: "1.5.11"
+  espressif/esp_io_expander: "1.2.1"
+  espressif/esp_io_expander_tca9554: "2.0.3"
+  espressif/esp_lcd_co5300: "2.1.0"
+  espressif/esp_lcd_panel_io_additions: "1.0.1~1"
+  espressif/esp_lcd_touch: "1.2.1"
+  espressif/esp_lcd_touch_cst816s: "1.1.1~2"
+  espressif/esp_lcd_touch_ft5x06: "1.1.0~2"
+  espressif/esp_lvgl_port: "2.8.0~1"
+  espressif/esp_new_jpeg: "1.0.2"
+  espressif/freetype: "2.14.2"
+  laride/heatshrink: "0.4.1"
+  lvgl/lvgl: "9.5.0"

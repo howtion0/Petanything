@@ -1,0 +1,75 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(OpenLive2DSDK LANGUAGES C CXX)
+
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5 CACHE STRING "Minimum CMake policy version for vendored dependencies")
+
+set(CMAKE_C_STANDARD 99)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+option(OPENLIVE2D_BUILD_EXAMPLES "Build SDK examples" ON)
+option(OPENLIVE2D_BUILD_LINUX_OPENGL "Build the Linux OpenGL reference example" ON)
+option(OPENLIVE2D_BUILD_LINUX_LVGL_HEADLESS "Build the Linux LVGL headless validation example" OFF)
+option(OPENLIVE2D_BUILD_LINUX_LVGL_X11 "Build the Linux LVGL X11 visible validation example" OFF)
+option(OPENLIVE2D_BUILD_LINUX_LVGL_X11_ESP32_SIM "Build the Linux X11 LVGL ESP32 simulation example" OFF)
+option(OPENLIVE2D_BUILD_TOOLS "Build host-side SDK tools" ON)
+option(OPENLIVE2D_BUILD_LVGL_BACKENDS "Build LVGL display and renderer backend interfaces" ON)
+option(OPENLIVE2D_PURISM_ABI_V5 "Build PurismCore with Cubism 5 compatibility ABI" OFF)
+option(CSM_MINIMUM_DEMO "Build the smaller Live2D sample application" ON)
+
+set(OPENLIVE2D_BOARD linux-x86_64 CACHE STRING "Target board profile")
+set(OPENLIVE2D_BOARD_VARIANT opengl_sdl CACHE STRING "Target board variant")
+set(OPENLIVE2D_CORE purism CACHE STRING "Core backend")
+set(OPENLIVE2D_RENDERER opengl CACHE STRING "Renderer backend")
+set(OPENLIVE2D_DISPLAY sdl CACHE STRING "Display backend")
+set(OPENLIVE2D_PORT linux CACHE STRING "Platform port")
+
+set(OPENLIVE2D_ROOT_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+set(OPENLIVE2D_COMMON_DIR ${OPENLIVE2D_ROOT_DIR}/common)
+set(OPENLIVE2D_CORE_INCLUDE_DIR ${OPENLIVE2D_COMMON_DIR}/core/include CACHE PATH "Core compatibility include directory")
+
+if (NOT OPENLIVE2D_CORE STREQUAL "purism")
+  message(FATAL_ERROR "Only OPENLIVE2D_CORE=purism is implemented currently")
+endif()
+
+add_subdirectory(common/core/${OPENLIVE2D_CORE})
+
+if (OPENLIVE2D_BUILD_LVGL_BACKENDS)
+  add_subdirectory(common/display/lvgl)
+  add_subdirectory(common/renderers/lvgl)
+endif()
+
+if (OPENLIVE2D_BUILD_EXAMPLES AND OPENLIVE2D_BUILD_LINUX_OPENGL)
+  if (NOT OPENLIVE2D_RENDERER STREQUAL "opengl")
+    message(FATAL_ERROR "linux_opengl example requires OPENLIVE2D_RENDERER=opengl")
+  endif()
+  add_subdirectory(examples/linux_opengl)
+endif()
+
+if (OPENLIVE2D_BUILD_EXAMPLES AND OPENLIVE2D_BUILD_LINUX_LVGL_HEADLESS)
+  if (NOT OPENLIVE2D_BUILD_LVGL_BACKENDS)
+    message(FATAL_ERROR "linux_lvgl_headless requires OPENLIVE2D_BUILD_LVGL_BACKENDS=ON")
+  endif()
+  add_subdirectory(examples/linux_lvgl_headless)
+endif()
+
+if (OPENLIVE2D_BUILD_EXAMPLES AND OPENLIVE2D_BUILD_LINUX_LVGL_X11)
+  if (NOT OPENLIVE2D_BUILD_LVGL_BACKENDS)
+    message(FATAL_ERROR "linux_lvgl_x11 requires OPENLIVE2D_BUILD_LVGL_BACKENDS=ON")
+  endif()
+  add_subdirectory(examples/linux_lvgl_x11)
+endif()
+
+if (OPENLIVE2D_BUILD_EXAMPLES AND OPENLIVE2D_BUILD_LINUX_LVGL_X11_ESP32_SIM)
+  if (NOT OPENLIVE2D_BUILD_LVGL_BACKENDS)
+    message(FATAL_ERROR "linux_lvgl_x11_esp32_sim requires OPENLIVE2D_BUILD_LVGL_BACKENDS=ON")
+  endif()
+  add_subdirectory(examples/linux_lvgl_x11_esp32_sim)
+endif()
+
+if (OPENLIVE2D_BUILD_TOOLS)
+  add_subdirectory(tools/core_probe)
+endif()

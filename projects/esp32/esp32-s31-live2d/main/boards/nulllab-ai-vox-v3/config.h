@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/nulllab-ai-vox-v3/config.h

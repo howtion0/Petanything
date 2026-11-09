@@ -1,0 +1,14 @@
+{
+  "archive_files": 2142,
+  "identical_to_existing": 2136,
+  "archive_only": 0,
+  "different": [
+    ".gitignore",
+    "common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h",
+    "common/renderers/lvgl/src/lvgl_renderer.c",
+    "examples/linux_lvgl_x11/src/main.c",
+    "scripts/esp-idf/README.md",
+    "scripts/esp-idf/export.sh"
+  ],
+  "existing_project": "projects/linux/rk3506-live2d"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "live2dagenttools",
+  "version": "1.4.2-v2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc -p tsconfig.json",
+    "typecheck": "node node_modules/typescript/bin/tsc -p tsconfig.json --noEmit",
+    "cli": "npm run build && node --enable-source-maps dist/apps/cli/src/index.js",
+    "audio:send": "python3 scripts/ble_audio_stream.py",
+    "audio:mqtt": "python3 scripts/mqtt_audio_stream.py",
+    "audio:batch": "python3 scripts/audio_batch_stream.py",
+    "audio:plot": "python3 scripts/plot_audio_metrics.py",
+    "mcp:test": "node MCP/test-client.js",
+    "mcp:selftest": "node MCP/test-client.js",
+    "mcp:smoke": "node MCP/smoke-client.js",
+    "mcp:claude-smoke": "node MCP/claude-smoke.js",
+    "mcp:profiles": "node MCP/profile-client.js",
+    "mcp:call": "node MCP/call-tool.js",
+    "android:install": "cd apps/android && npm install --no-bin-links",
+    "android:init": "cd apps/android && npm install --no-bin-links && node node_modules/@capacitor/cli/bin/capacitor add android",
+    "android:open": "cd apps/android && node node_modules/@capacitor/cli/bin/capacitor open android",
+    "android:sync": "cd apps/android && node node_modules/@capacitor/cli/bin/capacitor sync android",
+    "desktop:install": "cd apps/desktop-electron && npm install --no-bin-links",
+    "desktop:dev": "cd apps/desktop-electron && npm install --no-bin-links && npm run dev",
+    "web:dev": "npm run build && node --enable-source-maps dist/apps/web/src/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.11",
+    "typescript": "^5.5.4"
+  }
+}

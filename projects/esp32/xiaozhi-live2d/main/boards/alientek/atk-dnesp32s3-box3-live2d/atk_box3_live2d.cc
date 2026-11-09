@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/alientek/atk-dnesp32s3-box3-live2d/atk_box3_live2d.cc

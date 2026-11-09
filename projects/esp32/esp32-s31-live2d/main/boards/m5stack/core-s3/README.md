@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/core-s3/README.md

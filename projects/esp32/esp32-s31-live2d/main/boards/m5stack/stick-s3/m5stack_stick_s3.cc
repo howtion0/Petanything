@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/stick-s3/m5stack_stick_s3.cc

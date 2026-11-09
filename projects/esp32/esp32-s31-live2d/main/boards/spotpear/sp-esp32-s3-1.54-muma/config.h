@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/spotpear/sp-esp32-s3-1.54-muma/config.h

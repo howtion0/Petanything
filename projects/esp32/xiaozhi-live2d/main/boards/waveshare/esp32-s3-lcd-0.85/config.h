@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-s3-lcd-0.85/config.h

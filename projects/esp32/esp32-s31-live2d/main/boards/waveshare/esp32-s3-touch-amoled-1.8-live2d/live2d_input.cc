@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-s3-touch-amoled-1.8-live2d/live2d_input.cc

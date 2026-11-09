@@ -1,0 +1,8 @@
+#pragma once
+#define MODEL_NAME "@MODEL_NAME@"
+#define MODEL_WIDTH @MODEL_WIDTH@
+#define MODEL_HEIGHT @MODEL_HEIGHT@
+#define MODEL_SKEL_START "_binary_@MODEL_SYMBOL@_start"
+#define MODEL_SKEL_END "_binary_@MODEL_SYMBOL@_end"
+#define MODEL_ATLAS_START "_binary_@OPENSPINE_CHARACTER@_atlas_start"
+#define MODEL_ATLAS_END "_binary_@OPENSPINE_CHARACTER@_atlas_end"

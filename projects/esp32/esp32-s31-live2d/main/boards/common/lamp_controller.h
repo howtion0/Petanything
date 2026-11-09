@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/common/lamp_controller.h

@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/bread-compact-wifi-s3cam/compact_wifi_board_s3cam.cc

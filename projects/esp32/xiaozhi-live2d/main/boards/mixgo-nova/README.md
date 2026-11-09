@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/mixgo-nova/README.md

@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/c3/kevin_c3_board.cc

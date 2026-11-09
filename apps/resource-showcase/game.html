@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#eef1e6">
+  <title>ATRI 接金币 · PetAnything</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <header class="game-header">
+    <a class="brand" href="./" aria-label="返回 PetAnything 首页"><span class="brand-icon">p<span>✳</span></span>PetAnything</a>
+    <nav><a href="./">资源橱窗</a><a class="nav-active" href="./game.html">小游戏</a></nav>
+    <span class="local-pill"><i></i>浏览器本地运行</span>
+  </header>
+
+  <main class="game-main">
+    <section class="game-intro">
+      <div>
+        <p class="eyebrow">PET ANYTHING · MINI GAME 01</p>
+        <h1>和 ATRI 一起<br><span>接住掉下来的星星。</span></h1>
+        <p class="lede">移动鼠标或按方向键控制 ATRI。接到一颗星星得 10 分，漏掉 3 颗游戏结束。</p>
+      </div>
+    <a class="back-link" href="./jump.html">玩六花跳一跳 →</a>
+    </section>
+
+    <section class="game-shell" aria-label="ATRI 接金币小游戏">
+      <div class="game-topbar">
+        <div class="game-stat"><span>分数</span><strong id="score">0</strong></div>
+        <div class="game-status" id="status" role="status" aria-live="polite">正在准备 ATRI…</div>
+        <div class="game-stat missed"><span>漏掉</span><strong id="missed">0 / 3</strong></div>
+      </div>
+      <div class="stage-wrap">
+        <canvas id="game-canvas" width="960" height="600" aria-label="游戏区域"></canvas>
+        <div class="pet-glow" aria-hidden="true"></div>
+        <canvas id="pet-canvas" width="640" height="580" aria-label="ATRI 宠物"></canvas>
+        <div class="catch-line" aria-hidden="true"></div>
+        <div class="ready-card" id="ready-card">
+          <span class="ready-mark">✦</span>
+          <h2>ATRI 已经准备好了</h2>
+          <p>接住星星，让她开心起来。</p>
+          <button id="start-button" type="button" disabled>加载中…</button>
+        </div>
+      </div>
+      <div class="game-controls">
+        <span>← → / A D 移动</span>
+        <span>鼠标移动也可以控制</span>
+        <button id="restart-button" type="button">重新开始</button>
+      </div>
+    </section>
+
+    <section class="game-note">
+      <span class="note-symbol">✳</span>
+      <div><strong>这是浏览器端游戏。</strong><p>ATRI 的 Live2D 在你的浏览器里渲染，服务器只提供页面和模型文件；后面可以继续添加比格、六花和多人排行榜。</p></div>
+    </section>
+    <p class="game-switch"><a href="./">← 回到资源橱窗</a><a href="./jump.html">六花跳一跳 →</a></p>
+  </main>
+
+  <script src="./vendor/pixi.min.js"></script>
+  <script src="./vendor/live2dcubismcore.min.js"></script>
+  <script src="./vendor/cubism4.min.js"></script>
+  <script type="module" src="./game.js?v=atri-coin-2"></script>
+</body>
+</html>

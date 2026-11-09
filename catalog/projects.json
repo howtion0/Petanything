@@ -1,0 +1,811 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "core",
+      "name": "可移植核心 / 无模型入门",
+      "path": "core",
+      "backend": "core",
+      "status": "三后端源码分层；默认无模型构建帧模型和Live2D核心",
+      "tools": [
+        "cmake",
+        "ctest"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "../build/core"
+        ],
+        [
+          "cmake",
+          "--build",
+          "../build/core",
+          "-j",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "ctest",
+          "--test-dir",
+          "../build/core",
+          "--output-on-failure"
+        ]
+      ],
+      "required_paths": []
+    },
+    {
+      "id": "esp32-frames",
+      "name": "ESP32-S3 V2 EAF 帧动画",
+      "path": "projects/esp32/frames",
+      "backend": "frames",
+      "status": "固件构建及73帧资源检查通过；保留既有实板基线",
+      "tools": [
+        "python3"
+      ],
+      "build": [
+        [
+          "./idf.sh",
+          "build"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "tools/apply_eaf_patch.py",
+          "--check"
+        ],
+        [
+          "python3",
+          "tools/validate_project.py"
+        ]
+      ],
+      "required_paths": [
+        "projects/esp32/frames/assets",
+        "projects/esp32/frames/components/espressif2022__esp_emote_gfx"
+      ],
+      "idf_version": "5.5.5",
+      "toolchain": "idf-5.5.5"
+    },
+    {
+      "id": "esp32-live2d",
+      "name": "ESP32-S3 V1 小智 Live2D",
+      "path": "projects/esp32/xiaozhi-live2d",
+      "backend": "live2d",
+      "status": "当前Klee；固件构建、64项主机测试和模型sanitizer通过",
+      "tools": [
+        "python3",
+        "clang"
+      ],
+      "build": [
+        [
+          "./build-live2d.sh"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "scripts/tests",
+          "-v"
+        ],
+        [
+          "python3",
+          "live2d_components/atri_runtime/tests/run_smoke.py"
+        ]
+      ],
+      "required_paths": [
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/assets",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/klee_motions.h"
+      ],
+      "idf_version": "5.5.5",
+      "toolchain": "idf-5.5.5"
+    },
+    {
+      "id": "esp32-box3-live2d",
+      "name": "正点原子 BOX3 / 小智 Live2D",
+      "path": "projects/esp32/xiaozhi-live2d",
+      "backend": "live2d",
+      "status": "Live2D已烧录；主机/V1回归与300秒板端检查通过；用户确认画面/触摸，后续明确小智对话音频尚未测",
+      "tools": [
+        "python3",
+        "clang"
+      ],
+      "build": [
+        [
+          "./build-box3.sh"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "scripts/tests",
+          "-v"
+        ],
+        [
+          "python3",
+          "live2d_components/atri_runtime/tests/run_smoke.py"
+        ]
+      ],
+      "required_paths": [
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/assets",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/klee_motions.h"
+      ],
+      "idf_version": "5.5.5",
+      "toolchain": "idf-5.5.5",
+      "notes": [
+        "与V1共用应用及模型，build-box3和sdkconfig.box3独立；请勿并行构建共享工程。",
+        "ST7789V2 / CHSC5432 / AW9523B；本入口不烧录。"
+      ]
+    },
+    {
+      "id": "esp32-s31-live2d",
+      "name": "ESP32-S31 小智 Live2D",
+      "path": "projects/esp32/esp32-s31-live2d",
+      "backend": "live2d",
+      "status": "ST7796U实验分支；固件及主机测试通过；触摸/音频暂缓",
+      "tools": [
+        "python3",
+        "clang"
+      ],
+      "build": [
+        [
+          "./build-live2d.sh"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "scripts/tests",
+          "-v"
+        ],
+        [
+          "python3",
+          "live2d_components/atri_runtime/tests/run_smoke.py"
+        ]
+      ],
+      "required_paths": [
+        "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/assets",
+        "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/klee_motions.h"
+      ],
+      "idf_version": "6.1 preview",
+      "toolchain": "idf-6.1-preview"
+    },
+    {
+      "id": "esp32-spine",
+      "name": "OpenSpineSDK / ESP32-S3 V2",
+      "path": "projects/esp32/spine",
+      "backend": "spine",
+      "status": "主机32动作、sanitizer及Xtensa库编译通过；默认build为主机SDK",
+      "tools": [
+        "python3",
+        "cmake"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "build-host",
+          "-DOPENSPINE_DESKTOP=ON",
+          "-DCMAKE_BUILD_TYPE=Release"
+        ],
+        [
+          "cmake",
+          "--build",
+          "build-host",
+          "-j",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "scripts/verify_host.py"
+        ]
+      ],
+      "required_paths": [
+        ".local/dependencies/esp32-spine/spine21",
+        ".local/assets/esp32-spine"
+      ],
+      "notes": [
+        "ESP-IDF固件构建方式见INTEGRATION；先build再test。"
+      ]
+    },
+    {
+      "id": "rk3506-live2d",
+      "name": "OpenLive2D / RK3506",
+      "path": "projects/linux/rk3506-live2d",
+      "backend": "live2d",
+      "status": "主机模型探针与ARMv7库已验证；用户确认的板级基线另见rk3506-st7796",
+      "tools": [
+        "cmake"
+      ],
+      "build": [
+        [
+          "cmake",
+          "--preset",
+          "linux-x86_64-lvgl_headless"
+        ],
+        [
+          "cmake",
+          "--build",
+          "--preset",
+          "linux-x86_64-lvgl_headless",
+          "-j",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "./build/linux-x86_64/lvgl_headless/examples/linux_lvgl_headless/OpenLive2DLinuxLVGLHeadless"
+        ],
+        [
+          "./build/linux-x86_64/lvgl_headless/tools/core_probe/openlive2d_core_probe",
+          "assets/resources/Yachiyo_2048/yachiyo.moc3"
+        ]
+      ],
+      "required_paths": [
+        "projects/linux/rk3506-live2d/assets/resources/Yachiyo_2048/yachiyo.moc3"
+      ],
+      "notes": [
+        "默认build为本机无窗口构建；ARMv7交叉构建见INTEGRATION。",
+        "本轮未连接设备，不把主机探针等同于实板宠物画面。"
+      ]
+    },
+    {
+      "id": "desktop-spine-lvgl",
+      "name": "Spine 4.2/2.1 LVGL 桌面对照",
+      "path": "experiments/desktop-spine-lvgl",
+      "backend": "spine",
+      "status": "无窗口构建、raster及两种模型渲染通过",
+      "tools": [
+        "python3",
+        "cmake",
+        "ctest"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "build-headless",
+          "-DCMAKE_BUILD_TYPE=Release",
+          "-DSL_USE_SDL=OFF"
+        ],
+        [
+          "cmake",
+          "--build",
+          "build-headless",
+          "-j",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "scripts/verify_host.py"
+        ]
+      ],
+      "required_paths": [
+        ".local/dependencies/desktop-spine-lvgl",
+        ".local/assets/desktop-spine-lvgl"
+      ],
+      "notes": [
+        "先build再test；默认不打开SDL窗口。"
+      ]
+    },
+    {
+      "id": "rk3506-st7796",
+      "name": "RK3506 ST7796 + FT6336U 板级基线",
+      "path": "boards/rk3506-st7796",
+      "backend": "display",
+      "status": "用户确认已跑通；本轮核验资料包和本机静态检查",
+      "tools": [
+        "python3"
+      ],
+      "build": [],
+      "test": [
+        [
+          "python3",
+          "-c",
+          "import ast,pathlib; paths=list(pathlib.Path('.').glob('*.py')); assert len(paths)==3; [ast.parse(p.read_text(),filename=str(p)) for p in paths]; print('3 board scripts: syntax OK (no devices opened)')"
+        ]
+      ],
+      "required_paths": [],
+      "notes": [
+        "test只做语法检查；屏幕/触摸/启动脚本需人工在正确硬件上运行。"
+      ]
+    },
+    {
+      "id": "esp32-live2d-agent",
+      "name": "独立Live2D Agent / 用户注明获奖基线",
+      "path": "projects/esp32/live2d-agent",
+      "backend": "live2d",
+      "status": "独立BLE/Wi-Fi/MQTT/PCM应用；保留原版，验证见INTEGRATION",
+      "tools": [
+        "python3"
+      ],
+      "idf_version": "原5.5.4；本轮5.5.5兼容构建",
+      "toolchain": "idf-5.5.5",
+      "build": [
+        [
+          "bash",
+          "-c",
+          "source \"$IDF_PATH/export.sh\" >/dev/null && idf.py -B build build"
+        ]
+      ],
+      "test": [],
+      "required_paths": [
+        "projects/esp32/live2d-agent/main/assets"
+      ],
+      "notes": [
+        "未配置无设备运行测试；默认build不烧录。"
+      ]
+    },
+    {
+      "id": "live2d-agent-tools",
+      "name": "Live2D Agent控制端 / MCP与TALKMCP",
+      "path": "apps/live2d-agent-tools",
+      "backend": "live2d",
+      "status": "原TS核心、CLI/Web、MCP、BLE/MQTT音频工具；平台壳分别保留",
+      "tools": [
+        "node",
+        "npm"
+      ],
+      "build": [
+        [
+          "npm",
+          "run",
+          "build"
+        ]
+      ],
+      "test": [
+        [
+          "npm",
+          "run",
+          "typecheck"
+        ],
+        [
+          "node",
+          "--check",
+          "MCP/server.js"
+        ],
+        [
+          "node",
+          "--check",
+          "TALKMCP/MCP/server.js"
+        ]
+      ],
+      "required_paths": [
+        "apps/live2d-agent-tools/node_modules/typescript"
+      ],
+      "notes": [
+        "先npm ci --ignore-scripts；默认不运行会连接设备的mcp:test。"
+      ]
+    },
+    {
+      "id": "desktop-live2d",
+      "name": "桌面Live2D / Linux x86方案与主机验证",
+      "path": "projects/desktop/live2d",
+      "backend": "live2d",
+      "status": "已有OpenGL、LVGL/X11、headless与圆屏模拟器；当前电脑验证headless",
+      "tools": [
+        "cmake"
+      ],
+      "build": [
+        [
+          "cmake",
+          "--preset",
+          "linux-x86_64-lvgl_headless"
+        ],
+        [
+          "cmake",
+          "--build",
+          "--preset",
+          "linux-x86_64-lvgl_headless",
+          "-j",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "./build/linux-x86_64/lvgl_headless/examples/linux_lvgl_headless/OpenLive2DLinuxLVGLHeadless"
+        ],
+        [
+          "./build/linux-x86_64/lvgl_headless/tools/core_probe/openlive2d_core_probe",
+          "assets/resources/Yachiyo_2048/yachiyo.moc3"
+        ]
+      ],
+      "required_paths": [
+        "projects/linux/rk3506-live2d/assets/resources/Yachiyo_2048/yachiyo.moc3"
+      ],
+      "notes": [
+        "与rk3506-live2d共用同一SDK与build目录，不能同时构建。",
+        "当前macOS宿主验证不等于Linux x86实测；Linux可视化入口见docs/desktop-live2d.md。"
+      ]
+    },
+    {
+      "id": "openmv-minimal",
+      "name": "OpenMV剥离 / 宿主图像算法与Python接口",
+      "path": "vision/openmv",
+      "backend": "vision",
+      "status": "macOS x86_64 C目标构建运行通过；ARM64原生编译失败；RV1106未验证",
+      "tools": [
+        "cmake",
+        "python3"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "build"
+        ],
+        [
+          "cmake",
+          "--build",
+          "build",
+          "-j",
+          "4"
+        ]
+      ],
+      "test": [],
+      "required_paths": [
+        "vision/openmv/test.jpg",
+        "vision/openmv/pythondemo/test.jpg"
+      ],
+      "notes": [
+        "默认保留原CMake完整构建；本机ARM64汇编兼容问题见INTEGRATION。",
+        "macOS x86_64仅C目标已验证；没有新增sensor、摄像头或宠物接入。"
+      ]
+    },
+    {
+      "id": "esp32-box3-pets",
+      "name": "正点原子 BOX3 / 三后端资源 OTA",
+      "path": "projects/esp32/xiaozhi-live2d",
+      "backend": "live2d/spine/picture",
+      "status": "三类双击切换及背景保留获实板日志和用户确认；用户指定的百合铃替换版已烧录启动；重复语音仍待验",
+      "tools": [
+        "python3",
+        "clang"
+      ],
+      "build": [
+        [
+          "./build-box3-pets.sh"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "scripts/tests",
+          "-v"
+        ],
+        [
+          "python3",
+          "live2d_components/atri_runtime/tests/run_smoke.py"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_pet_asset_pack.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_picture_tilt.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_picture_drag.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_pet_switching.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_yurine_runtime.py",
+          "-v"
+        ]
+      ],
+      "required_paths": [
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/assets",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/klee_motions.h",
+        ".local/dependencies/esp32-spine/spine21",
+        ".local/assets/esp32-spine/yurine"
+      ],
+      "idf_version": "5.5.5",
+      "toolchain": "idf-5.5.5",
+      "notes": [
+        "独立build-box3-pets/sdkconfig.box3-pets；4 MiB双应用槽、3 MiB双模型槽、独立双背景槽。",
+        "build/test不烧录；首次安装必须核对新分区；凭证和资源包均在.local。",
+        "双击BOOT离线切换：内置花园百合铃＋pet1 Klee＋pet0比格；百合铃固件应用余量20,496字节，最新实物状态见BOX3_RESOURCES。"
+      ]
+    },
+    {
+      "id": "port-linux",
+      "name": "Linux 平台 / 既有 SDK headless 接入",
+      "path": "ports/linux",
+      "backend": "live2d",
+      "status": "已有源码构建接入；目标运行状态见 ports/validation-2026-11-03.md",
+      "tools": [
+        "cmake",
+        "ctest"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "../../build/ports-linux"
+        ],
+        [
+          "cmake",
+          "--build",
+          "../../build/ports-linux",
+          "--parallel",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "ctest",
+          "--test-dir",
+          "../../build/ports-linux",
+          "--output-on-failure"
+        ]
+      ],
+      "required_paths": [
+        "projects/linux/rk3506-live2d/lib/vendor/lvgl/lvgl/CMakeLists.txt"
+      ],
+      "notes": [
+        "独立构建目录；目标系统不匹配时明确报错，不伪装跨平台成功。",
+        "不包含完整宠物宿主或新设备后端。"
+      ]
+    },
+    {
+      "id": "port-macos",
+      "name": "macOS 平台 / 既有 SDK headless 接入",
+      "path": "ports/macos",
+      "backend": "live2d",
+      "status": "已有源码构建接入；目标运行状态见 ports/validation-2026-11-03.md",
+      "tools": [
+        "cmake",
+        "ctest"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "../../build/ports-macos"
+        ],
+        [
+          "cmake",
+          "--build",
+          "../../build/ports-macos",
+          "--parallel",
+          "4"
+        ]
+      ],
+      "test": [
+        [
+          "ctest",
+          "--test-dir",
+          "../../build/ports-macos",
+          "--output-on-failure"
+        ]
+      ],
+      "required_paths": [
+        "projects/linux/rk3506-live2d/lib/vendor/lvgl/lvgl/CMakeLists.txt"
+      ],
+      "notes": [
+        "独立构建目录；目标系统不匹配时明确报错，不伪装跨平台成功。",
+        "不包含完整宠物宿主或新设备后端。"
+      ]
+    },
+    {
+      "id": "port-windows-core",
+      "name": "Windows 平台 / 公共库接入（未验证）",
+      "path": "ports/windows",
+      "backend": "core",
+      "status": "已有源码构建接入；目标运行状态见 ports/validation-2026-11-03.md",
+      "tools": [
+        "cmake",
+        "ctest"
+      ],
+      "build": [
+        [
+          "cmake",
+          "-S",
+          ".",
+          "-B",
+          "../../build/ports-windows"
+        ],
+        [
+          "cmake",
+          "--build",
+          "../../build/ports-windows",
+          "--parallel",
+          "4",
+          "--config",
+          "Release"
+        ]
+      ],
+      "test": [
+        [
+          "ctest",
+          "--test-dir",
+          "../../build/ports-windows",
+          "--output-on-failure",
+          "-C",
+          "Release"
+        ]
+      ],
+      "required_paths": [
+        "core/CMakeLists.txt"
+      ],
+      "notes": [
+        "独立构建目录；目标系统不匹配时明确报错，不伪装跨平台成功。",
+        "不包含完整宠物宿主或新设备后端。"
+      ]
+    },
+    {
+      "id": "esp32-box3-trio",
+      "name": "正点原子 BOX3 / 鲸鱼娘、ATRI、六花轮换",
+      "path": "projects/esp32/xiaozhi-live2d",
+      "backend": "live2d/spine/picture",
+      "status": "BOX3 AirPods demo: button/start/stop verified; iPad popup failed at both -12dBm and 0dBm; voice coexistence unverified",
+      "tools": [
+        "python3",
+        "clang"
+      ],
+      "build": [
+        [
+          "./build-box3-trio.sh"
+        ]
+      ],
+      "test": [
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "scripts/tests",
+          "-v"
+        ],
+        [
+          "python3",
+          "live2d_components/atri_runtime/tests/run_smoke.py"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_pet_asset_pack.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_picture_tilt.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_picture_drag.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_pet_switching.py",
+          "-v"
+        ],
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "../../../tools/tests",
+          "-p",
+          "test_yurine_runtime.py",
+          "-v"
+        ]
+      ],
+      "required_paths": [
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/assets",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/klee_motions.h",
+        ".local/dependencies/esp32-spine/spine21",
+        ".local/assets/esp32-spine/rikka_yurine",
+        ".local/assets/live2d/ds-whale",
+        ".local/assets/rk3506-live2d/assets/resources/ATRI_lvgl_512"
+      ],
+      "idf_version": "5.5.5",
+      "toolchain": "idf-5.5.5",
+      "notes": [
+        "保留双 4 MiB 固件槽；模型槽分别 3 MiB、1.25 MiB、2.25 MiB，背景移至末尾。",
+        "从旧布局迁移必须备份、搬迁模型和背景，不能只刷应用；build/test 不烧录。",
+        "DS 鲸鱼娘、ATRI、六花，均保留当前包纹理规格；不嵌入百合铃。"
+      ]
+    }
+  ]
+}

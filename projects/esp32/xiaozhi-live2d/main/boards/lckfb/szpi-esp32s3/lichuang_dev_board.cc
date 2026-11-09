@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/lckfb/szpi-esp32s3/lichuang_dev_board.cc

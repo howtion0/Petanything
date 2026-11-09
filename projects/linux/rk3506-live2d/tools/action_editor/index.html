@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenLive2D Action Editor</title>
+  <link rel="stylesheet" href="./common/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="preview-pane">
+      <div class="brand-row">
+        <div>
+          <h1>Action Editor</h1>
+          <p>OpenLive2D 动作编排台</p>
+        </div>
+        <span class="leaf-badge">ATRI</span>
+      </div>
+      <section class="preview-stage" aria-label="动作预览">
+        <div class="avatar">
+          <div class="hair-back"></div>
+          <div class="body" id="avatarBody">
+            <div class="neck"></div>
+            <div class="torso"></div>
+            <div class="arm left-arm" id="leftArm"><span></span></div>
+            <div class="arm right-arm" id="rightArm"><span></span></div>
+          </div>
+          <div class="head" id="avatarHead">
+            <div class="bangs"></div>
+            <div class="brow left-brow" id="leftBrow"></div>
+            <div class="brow right-brow" id="rightBrow"></div>
+            <div class="eye left-eye" id="leftEye"></div>
+            <div class="eye right-eye" id="rightEye"></div>
+            <div class="mouth" id="mouth"></div>
+            <div class="cheek left-cheek" id="leftCheek"></div>
+            <div class="cheek right-cheek" id="rightCheek"></div>
+          </div>
+        </div>
+      </section>
+      <section class="control-card">
+        <div class="transport">
+          <button id="playBtn" type="button" title="播放">▶</button>
+          <button id="stopBtn" type="button" title="停止">■</button>
+          <button id="keyBtn" type="button">记录关键帧</button>
+        </div>
+        <label class="timeline-label">
+          <span>时间 <strong id="timeLabel">0ms</strong></span>
+          <input id="timeScrub" type="range" min="0" max="1600" value="0" step="20">
+        </label>
+      </section>
+    </aside>
+    <section class="editor-pane">
+      <header class="toolbar">
+        <div class="field-group">
+          <label>动作名<input id="actionName" value="raise_combo" autocomplete="off"></label>
+          <label>时长 ms<input id="durationMs" type="number" min="200" max="10000" step="100" value="1600"></label>
+          <label>蒸馏分辨率
+            <select id="distillResolution">
+              <option value="256">256 - 最省内存</option>
+              <option value="512" selected>512 - ESP32-S3 推荐</option>
+              <option value="1024">1024 - 桌面预览</option>
+              <option value="2048">2048 - 高质量</option>
+            </select>
+          </label>
+        </div>
+        <div class="toolbar-actions">
+          <button id="loadCdiBtn" type="button">载入 cdi3</button>
+          <button id="loadActionBtn" type="button">打开动作</button>
+          <button id="saveBtn" type="button">保存动作</button>
+          <button id="saveAsModelBtn" type="button">另存模型包</button>
+        </div>
+      </header>
+      <section class="quick-composer">
+        <button data-preset="leftHalfRightFullNod" type="button">左半抬 + 右全抬 + 点头</button>
+        <button data-preset="bothHandsHappy" type="button">双手开心</button>
+        <button data-preset="openArms" type="button">双手外打开</button>
+        <button data-preset="talkShy" type="button">说话害羞</button>
+        <button data-preset="resetPose" type="button">回默认</button>
+      </section>
+      <section class="slider-board" id="sliderBoard" aria-label="参数滑条"></section>
+      <section class="keyframe-panel">
+        <div class="panel-title">
+          <h2>关键帧</h2>
+          <span id="keyCount">0 keys</span>
+        </div>
+        <div class="keyframe-list" id="keyframeList"></div>
+      </section>
+    </section>
+  </main>
+  <input id="cdiFile" type="file" accept=".json,.cdi3" hidden>
+  <input id="actionFile" type="file" accept=".json" hidden>
+  <script src="./models/atri/params.js"></script>
+  <script src="./common/app.js"></script>
+</body>
+</html>

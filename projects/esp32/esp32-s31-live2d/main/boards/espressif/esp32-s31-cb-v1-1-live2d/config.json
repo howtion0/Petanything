@@ -1,0 +1,16 @@
+{
+    "manufacturer": "espressif",
+    "type": "esp32-s31-cb-v1-1-live2d",
+    "target": "esp32s31",
+    "preview": true,
+    "builds": [
+        {
+            "name": "esp32-s31-cb-v1-1-live2d",
+            "idf_version": ">=6.1",
+            "sdkconfig_append": [
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/live2d-16m.csv\"",
+                "CONFIG_BOARD_TYPE_ESP32_S31_CB_V1_1_LIVE2D=y"
+            ]
+        }
+    ]
+}

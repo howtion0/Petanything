@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/corep4/config.h

@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/tab5/config.h

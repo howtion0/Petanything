@@ -1,0 +1,4 @@
+/st7796_devpack_20261021/official
+__pycache__/
+*.dtbo
+*.log

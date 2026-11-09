@@ -1,0 +1,551 @@
+{
+  "review_date": "2026-11-03",
+  "scope": "source inspection; no application builds or device tests",
+  "acquisition": {
+    "EspBlufiForAndroid": "shallow git clone; clean working tree",
+    "others": "selected files at pinned commits; git clone timed out after 180s; API tree blob hashes verified"
+  },
+  "upstream_files": [
+    {
+      "repository": "capod",
+      "path": "README.md",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/README.md",
+      "sha256": "16cbc5e4dd6068a8d841c7fcc9acde6978c96e58dc6c514c5196933dca75802b",
+      "bytes": 8312,
+      "git_blob_sha1": "5293f801f69a60c73a2426efc584ce8fdb3bc2a6",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/README.md"
+    },
+    {
+      "repository": "capod",
+      "path": "LICENSE",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149,
+      "git_blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/LICENSE"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/AndroidManifest.xml",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/AndroidManifest.xml",
+      "sha256": "b3f8fb366ed373708f8feca32bb93134cccc34ebec0e17eb0ecd3a6ef9ee2f59",
+      "bytes": 6409,
+      "git_blob_sha1": "3feab0beaf220bd4407e1c5bb4115eaa21e3a650",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/AndroidManifest.xml"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/common/bluetooth/BleScanner.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/common/bluetooth/BleScanner.kt",
+      "sha256": "12835cb152378a9f205f4fa00daaf7a23d3088b493520c2c601b4b26559f2f82",
+      "bytes": 13033,
+      "git_blob_sha1": "2f08178fcea496529a886b3dd148b700ae8cc02e",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/common/bluetooth/BleScanner.kt"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/monitor/core/DeviceMonitor.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/monitor/core/DeviceMonitor.kt",
+      "sha256": "caabea6c1737e8c13a31c91a563ff4babaae780c0dfdcf8a8ef4293bcacb8ae9",
+      "bytes": 15620,
+      "git_blob_sha1": "1e875c21a0c42f3f0eabdfcdc6c92fde9a35744e",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/monitor/core/DeviceMonitor.kt"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/monitor/core/ble/BleScanModeController.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/monitor/core/ble/BleScanModeController.kt",
+      "sha256": "17119e4d57ea9adeeca6bff97502aeaa996802302a97225a87343ffa12fee767",
+      "bytes": 4360,
+      "git_blob_sha1": "4083d832e1b420210d293d4852eb299040adc19f",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/monitor/core/ble/BleScanModeController.kt"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/reaction/core/ReactionHub.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/core/ReactionHub.kt",
+      "sha256": "5310a0eae97e377b1fc282ea19f271fa7719bb268ca9e67887a3d9e830ec777c",
+      "bytes": 925,
+      "git_blob_sha1": "4026907a97c58e56589026583578eb5f411f3d03",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/core/ReactionHub.kt"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/reaction/core/popup/PopUpReaction.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/core/popup/PopUpReaction.kt",
+      "sha256": "4871028baec905926aa58c6aebc4c2eb64e09d474469a82b44ce4eb8b73bbe70",
+      "bytes": 15030,
+      "git_blob_sha1": "ddebd9dc1b43d59164ea143036053169c77c993d",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/core/popup/PopUpReaction.kt"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/reaction/ui/popup/PopUpWindow.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/ui/popup/PopUpWindow.kt",
+      "sha256": "e02970efc5087cdaff8daaf2b5e8fe035fa54e9c3b5a4fb00136c95357126884",
+      "bytes": 5653,
+      "git_blob_sha1": "bd5886ad6293413d933cd937f457ae672753b478",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/ui/popup/PopUpWindow.kt"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/reaction/ui/popup/PopUpContent.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/ui/popup/PopUpContent.kt",
+      "sha256": "5541255281da9ff57fe2c2745a1bbecd0d19a6171ae4daf60beba618b64ad116",
+      "bytes": 7389,
+      "git_blob_sha1": "44280c6dea2aa1c5475bd73f9da2e2c492e352b4",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/reaction/ui/popup/PopUpContent.kt"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "README.md",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/README.md",
+      "sha256": "917de62c3e8c0018ec56a1b6965c6154d81790becb855d70e75ea1a3a40b1fc7",
+      "bytes": 4256,
+      "git_blob_sha1": "a7df711c1bc8dccb4eae610ea4266497176c7489",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/README.md"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "LICENSE",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/LICENSE",
+      "sha256": "605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad",
+      "bytes": 35129,
+      "git_blob_sha1": "e62ec04cdeece724caeeeeaeb6ae1f6af1bb6b9a",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/LICENSE"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "CMakeLists.txt",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/CMakeLists.txt",
+      "sha256": "5204bc15ced17bd0205c60e76c93946508a813d48c3d18b5f74f5e2baea4e104",
+      "bytes": 22547,
+      "git_blob_sha1": "3e927624c2364c54e82681c8136a2cf76827a670",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/CMakeLists.txt"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Core/Bluetooth_win.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/Bluetooth_win.cpp",
+      "sha256": "719fd3c67dae7bc93f202e9699c70acefeb0a98372a2af662e3abd0dfa001212",
+      "bytes": 12551,
+      "git_blob_sha1": "ad83f1a71fa273d9ffb8763479928626b52e6439",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/Bluetooth_win.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Core/AirPodsAdvertisement.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/AirPodsAdvertisement.cpp",
+      "sha256": "8ab4d3775fd0cc45fa2b2fc153cc556329cb0a315139c6bfe92ec96720e6c0d4",
+      "bytes": 3413,
+      "git_blob_sha1": "fd2e0942fba5fa2d92789bb916d7924d1e87440d",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/AirPodsAdvertisement.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Core/AirPodsStateManager.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/AirPodsStateManager.cpp",
+      "sha256": "cbfb9d681268aa3cda1e97bf7a22c6e4f909410ea0c0067369d304520e8344c4",
+      "bytes": 9463,
+      "git_blob_sha1": "0b42f7a258258d2dc8194a5db9ec779c992535fe",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/AirPodsStateManager.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Core/QuickConnect_win.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/QuickConnect_win.cpp",
+      "sha256": "17f68abee672bf8387af9412b77a5e1fbc7fcd62b9840837f381401399cc39cb",
+      "bytes": 21270,
+      "git_blob_sha1": "045729971055ac91adb3a8c90303e82a320c3093",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/QuickConnect_win.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Gui/MainWindow.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/MainWindow.cpp",
+      "sha256": "99e581fef6038264e04a0aa5ed68e068a7907b25999db5952b8dd1f4ca99d443",
+      "bytes": 19063,
+      "git_blob_sha1": "2bca905924e08519deb02ec815d5ba5c7112d058",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/MainWindow.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Gui/MainWindowPresentation.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/MainWindowPresentation.cpp",
+      "sha256": "f84239a6b23c22ab0180cb4e6685fbc580dd00363ae2d94216566ae5faf73346",
+      "bytes": 4381,
+      "git_blob_sha1": "ae5e53e0ecbd7306d6d00ccc1c7c06b4140c3aa7",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/MainWindowPresentation.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Gui/AnimationPlayback.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/AnimationPlayback.cpp",
+      "sha256": "ee375770e63f25911c688f40d30f877c0a20f88f3af228eb50e37fbff0a7e1ca",
+      "bytes": 3335,
+      "git_blob_sha1": "2e067f57e28686e093af84bd211acf5c5a2a266e",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/AnimationPlayback.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Gui/Widget/AnimationView.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/Widget/AnimationView.cpp",
+      "sha256": "c8e5651a23d2605d589b5d7f80781711955c01296e1075303b40370c31bd6572",
+      "bytes": 21761,
+      "git_blob_sha1": "d96c8c833b46083a720ee150d638e39fd4bd02fc",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Gui/Widget/AnimationView.cpp"
+    },
+    {
+      "repository": "podctl",
+      "path": "README.md",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/README.md",
+      "sha256": "c9795150d6953220eccaf5b72959a426498f3f4731db88f6ec812f42014cae6b",
+      "bytes": 16269,
+      "git_blob_sha1": "d3f1f39a2ebb31a04c7a4a2f367efea237a4c422",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/README.md"
+    },
+    {
+      "repository": "podctl",
+      "path": "Cargo.toml",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/Cargo.toml",
+      "sha256": "f49f4aef684954c869c753e163bf1fb9b6d7972451d8fac697ef6dbb3e721300",
+      "bytes": 2913,
+      "git_blob_sha1": "353e9660ca9a5085568aa3a9a8f3a2cd5df4d6fa",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/Cargo.toml"
+    },
+    {
+      "repository": "podctl",
+      "path": "LICENSE-MIT",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/LICENSE-MIT",
+      "sha256": "1dfc972088665f32ef6a993b579741fca7a4ff01aa2b6c5359b66fd5cff3db8e",
+      "bytes": 1074,
+      "git_blob_sha1": "afb72abf270dbc69adb0e5043ad8065b60298f79",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/LICENSE-MIT"
+    },
+    {
+      "repository": "podctl",
+      "path": "LICENSE-APACHE",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/LICENSE-APACHE",
+      "sha256": "73c9dcc6ef1ee415025ec3ef3d672eb10fded2fb30ec957b787329075c166170",
+      "bytes": 11289,
+      "git_blob_sha1": "f61320c819cb45b289672edbde99ca25957001da",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/LICENSE-APACHE"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/ble.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/ble.rs",
+      "sha256": "ecc3cfa6de57ef4c0752c3b5803896e51fa9f646b079e3a8aa2a85c20daaf683",
+      "bytes": 7994,
+      "git_blob_sha1": "452e4e93b50b8f36940e2b6de5577ffd66fd7ffb",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/ble.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/podctld.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/podctld.rs",
+      "sha256": "d45777ff7f6b82587bd3737a8350923c73f560c67d1ad0a7ed2166196ec00400",
+      "bytes": 1274,
+      "git_blob_sha1": "1bd0ce04a4e8d7d989f935b6f8e428fb369b1afd",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/podctld.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/popup/mod.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/mod.rs",
+      "sha256": "ff86e03f9f11a0637c30c046b03d22b6988a2cde0881a17a46d136adde532f18",
+      "bytes": 59808,
+      "git_blob_sha1": "50f08abf2c6c51b31c40c710e7a52c526a074abe",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/mod.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/popup/config.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/config.rs",
+      "sha256": "2558387daf816a1c8987445e0ab3a39388cf474dc9b7ce851aef890b9f9e997d",
+      "bytes": 7438,
+      "git_blob_sha1": "240eed92df9b61008eba7c6dc386d5e83ce4db3b",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/config.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/popup/backend/detect.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/backend/detect.rs",
+      "sha256": "60d1ca7f8c0dd1f8b74b5ea0c884a4d82dd229da11257ea5ca4ee0895524beef",
+      "bytes": 1149,
+      "git_blob_sha1": "1e94f79853c17dbc5cbd2e4cff23ce987bb1cc99",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/backend/detect.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/popup/art.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/art.rs",
+      "sha256": "001a69be6b29f65c73d6fbbdd0cb26fa7e8a33005b405d758f93bfb1e52a1ca0",
+      "bytes": 59163,
+      "git_blob_sha1": "c762ea1a296302ffec1cb01665179aef9bf31bd6",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/popup/art.rs"
+    },
+    {
+      "repository": "EspBlufiForiOS",
+      "path": "README.md",
+      "commit": "995a1be7771c9007a0149db452c19b8ea5e61dd9",
+      "url": "https://raw.githubusercontent.com/EspressifApp/EspBlufiForiOS/995a1be7771c9007a0149db452c19b8ea5e61dd9/README.md",
+      "sha256": "dd165b97fbaa8cbf577f9b1809bb3ded5a1b5fe0b7ce75ffde5e4d07c1d72e27",
+      "bytes": 703,
+      "git_blob_sha1": "47d5422f94a9e2dbf4c822d7b637d3583de87ce5",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForiOS/blob/995a1be7771c9007a0149db452c19b8ea5e61dd9/README.md"
+    },
+    {
+      "repository": "EspBlufiForiOS",
+      "path": "LICENSE.txt",
+      "commit": "995a1be7771c9007a0149db452c19b8ea5e61dd9",
+      "url": "https://raw.githubusercontent.com/EspressifApp/EspBlufiForiOS/995a1be7771c9007a0149db452c19b8ea5e61dd9/LICENSE.txt",
+      "sha256": "a06c18601938dd1f2a765f0e96622eda778a344333da0644534bef501b4058e7",
+      "bytes": 2203,
+      "git_blob_sha1": "97a4b40c62758c49d376ebba5590355d65891453",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForiOS/blob/995a1be7771c9007a0149db452c19b8ea5e61dd9/LICENSE.txt"
+    },
+    {
+      "repository": "EspBlufiForiOS",
+      "path": "BlufiLibrary/BlufiClient.h",
+      "commit": "995a1be7771c9007a0149db452c19b8ea5e61dd9",
+      "url": "https://raw.githubusercontent.com/EspressifApp/EspBlufiForiOS/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/BlufiClient.h",
+      "sha256": "d6b8272fead0f17e9e484c3ca1a2791fa2a9d1cf8f43913cc9271e4e282b1d95",
+      "bytes": 7273,
+      "git_blob_sha1": "a490c227cf14abfe5a16eed294ba18f660ac2b0a",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForiOS/blob/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/BlufiClient.h"
+    },
+    {
+      "repository": "EspBlufiForiOS",
+      "path": "BlufiLibrary/Response/BlufiClient.m",
+      "commit": "995a1be7771c9007a0149db452c19b8ea5e61dd9",
+      "url": "https://raw.githubusercontent.com/EspressifApp/EspBlufiForiOS/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/Response/BlufiClient.m",
+      "sha256": "b88737b06f74fd4f5516ddf7c487720e79762d8c924337f959290ddaeacb304b",
+      "bytes": 51302,
+      "git_blob_sha1": "95c8768375608637e5753e33dee7160f53b34184",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForiOS/blob/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/Response/BlufiClient.m"
+    },
+    {
+      "repository": "EspBlufiForiOS",
+      "path": "BlufiLibrary/Security/BlufiSecurity.m",
+      "commit": "995a1be7771c9007a0149db452c19b8ea5e61dd9",
+      "url": "https://raw.githubusercontent.com/EspressifApp/EspBlufiForiOS/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/Security/BlufiSecurity.m",
+      "sha256": "eb1ee5b9dcb786d726d37eb005edbe4085404978f0de19aa7d761a99feceaa69",
+      "bytes": 6654,
+      "git_blob_sha1": "0ee6b3868ba52892b37fd9a5970b24f776994523",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForiOS/blob/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/Security/BlufiSecurity.m"
+    },
+    {
+      "repository": "EspBlufiForiOS",
+      "path": "BlufiLibrary/Security/BlufiDH.m",
+      "commit": "995a1be7771c9007a0149db452c19b8ea5e61dd9",
+      "url": "https://raw.githubusercontent.com/EspressifApp/EspBlufiForiOS/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/Security/BlufiDH.m",
+      "sha256": "51b891e5cc2f41794f2c08bb5ad45f88c782dfa7cb1d6aa9b9c03807f6f4486d",
+      "bytes": 1466,
+      "git_blob_sha1": "78495755ab2c2490d88ccf3104b0b9b404921a6e",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForiOS/blob/995a1be7771c9007a0149db452c19b8ea5e61dd9/BlufiLibrary/Security/BlufiDH.m"
+    },
+    {
+      "repository": "capod",
+      "path": "app/src/main/java/eu/darken/capod/monitor/core/worker/MonitorService.kt",
+      "commit": "b6c3208eaca66b291377598b0b4202b95450983a",
+      "url": "https://raw.githubusercontent.com/d4rken-org/capod/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/monitor/core/worker/MonitorService.kt",
+      "bytes": 27943,
+      "sha256": "49395e30a538514ae212a5504a390549fcf9ae3a4f57dca618890031ac720ca3",
+      "git_blob_sha1": "91b7acfc330cc0597dabc83036f1df8614811082",
+      "source_link": "https://github.com/d4rken-org/capod/blob/b6c3208eaca66b291377598b0b4202b95450983a/app/src/main/java/eu/darken/capod/monitor/core/worker/MonitorService.kt"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Application.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Application.cpp",
+      "bytes": 14656,
+      "sha256": "ed8ea8dcdb5b4b7d452dc941c697c80e1aaf09100bffb5836d67aacb16015aa3",
+      "git_blob_sha1": "73d925778d644b3962b70d71178e6ae5f36376fb",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Application.cpp"
+    },
+    {
+      "repository": "AirPodsDesktop",
+      "path": "Source/Core/AirPods.cpp",
+      "commit": "56b04001f75044dbd15507303a9438c71e93c6e4",
+      "url": "https://raw.githubusercontent.com/SpriteOvO/AirPodsDesktop/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/AirPods.cpp",
+      "bytes": 10515,
+      "sha256": "d9fd257d1a533ba73c03c574b74de09868de669ff567ab620a168be350e32051",
+      "git_blob_sha1": "0eedabc038675425bb47cf6db5bd3d1b96614d76",
+      "source_link": "https://github.com/SpriteOvO/AirPodsDesktop/blob/56b04001f75044dbd15507303a9438c71e93c6e4/Source/Core/AirPods.cpp"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/lib.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/lib.rs",
+      "bytes": 631,
+      "sha256": "e11f7fa91b8a41b7dfd9686311b5cb9eb2ac7284d927855d0014e80a9859e113",
+      "git_blob_sha1": "637c2c79a5a2876b8f2114a1843d239d858fe95f",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/lib.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/daemon/mod.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/daemon/mod.rs",
+      "bytes": 28951,
+      "sha256": "318cc230393a7350d6a48448439e91205fa40f836676c5ff03c28d7970e3f047",
+      "git_blob_sha1": "83100d5ea9f1b58a0eda8723f59d9d882a2549b1",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/daemon/mod.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/daemon/link.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/daemon/link.rs",
+      "bytes": 21749,
+      "sha256": "bbb8cbe47f83c2cefe43eb18f191028818d9331d038cb8ac7452a69f01930e3d",
+      "git_blob_sha1": "a527bc6460bf1404af90f773a1726ddd958d37b1",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/daemon/link.rs"
+    },
+    {
+      "repository": "podctl",
+      "path": "src/bin/daemon/server.rs",
+      "commit": "2d835ff8d73a461d1c322e763363c4fca18998c2",
+      "url": "https://raw.githubusercontent.com/Rockykln/podctl/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/daemon/server.rs",
+      "bytes": 8520,
+      "sha256": "cfe11e765be1557d2a28d3ac5cb27abc80512d0acef7bf60cb22517992171caf",
+      "git_blob_sha1": "3a7dc38cdc296b21bb35a0292277b7e415d19fe3",
+      "source_link": "https://github.com/Rockykln/podctl/blob/2d835ff8d73a461d1c322e763363c4fca18998c2/src/bin/daemon/server.rs"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "README.md",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 904,
+      "sha256": "780901f6e45f29d71d58ceef7c68bc8a9c5a9e9670d2776fdd5ff39204851ecd",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/README.md"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "LICENSE",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 2202,
+      "sha256": "518580d2a2308337ade273db50523e7dc11bf0998ed5d125154a9066c7b11182",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/LICENSE"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "lib-blufi/build.gradle",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 705,
+      "sha256": "77adbcb6291d56a4b1893dacfd53bb805070be3237f8e2167ba622c1911cf447",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/lib-blufi/build.gradle"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "app/src/main/java/com/espressif/espblufi/ui/MainActivity.java",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 11938,
+      "sha256": "69aeb7220b44fc47b9d30f6d40ebf832aa2fb2fa612114d9d3fa2e1d86e52927",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/app/src/main/java/com/espressif/espblufi/ui/MainActivity.java"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "app/src/main/java/com/espressif/espblufi/ui/BlufiActivity.java",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 22377,
+      "sha256": "adc60d135b414f5912f9b5912f1406fe5743df98493eff855efb2b47f3b8e3ab",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/app/src/main/java/com/espressif/espblufi/ui/BlufiActivity.java"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "lib-blufi/src/main/java/blufi/espressif/BlufiClient.java",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 3983,
+      "sha256": "7b59a2e00945f85e2227f8c7dfe08eb3d0f4d3b2e7a73cc610418a32343e13f5",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/lib-blufi/src/main/java/blufi/espressif/BlufiClient.java"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "lib-blufi/src/main/java/blufi/espressif/BlufiClientImpl.java",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 53806,
+      "sha256": "0481ae5e432c90116058f7850d6bf2b9bcc306f3ef4668cad61815ca4024e9ab",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/lib-blufi/src/main/java/blufi/espressif/BlufiClientImpl.java"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "lib-blufi/src/main/java/blufi/espressif/security/BlufiHash.java",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 919,
+      "sha256": "8f01b65fbfef0f6894d9c349b00643a61f1fd2d1c232d152b92ba5265fd09243",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/lib-blufi/src/main/java/blufi/espressif/security/BlufiHash.java"
+    },
+    {
+      "repository": "EspBlufiForAndroid",
+      "path": "lib-blufi/src/main/java/blufi/espressif/security/BlufiAES.java",
+      "commit": "b98ac52aed274414993b040e09255fed5a5fd268",
+      "bytes": 3170,
+      "sha256": "5da50718d274029faf6c288da2ee63966215fe4f6c642edb7ee718a4c8b0dbca",
+      "source_link": "https://github.com/EspressifApp/EspBlufiForAndroid/blob/b98ac52aed274414993b040e09255fed5a5fd268/lib-blufi/src/main/java/blufi/espressif/security/BlufiAES.java"
+    }
+  ],
+  "local_evidence": [
+    {
+      "path": "link/xiaozhi/boards/common/blufi.cpp",
+      "sha256": "4d1b1539f8935887220da866ec53cf6ca46378f3b708180c72d37a73f475b4fc"
+    },
+    {
+      "path": "link/xiaozhi/boards/common/blufi.h",
+      "sha256": "6b4bd13226fa2095a7fe0bd80e8b00638567467d9ff4dbc7a38e76eb78875dc1"
+    },
+    {
+      "path": "link/xiaozhi/provisioning/wifi_board.cc",
+      "sha256": "2f48d1310c446beca45100628b4ec32849ca722fd2dc84f518b209d0a62367c7"
+    },
+    {
+      "path": "projects/esp32/xiaozhi-live2d/main/Kconfig.projbuild",
+      "sha256": "cf07defab210c301630cd69cae5b256c2aa982b193381e2bd1430dedcde6b05f"
+    },
+    {
+      "sdk": "local ESP-IDF v5.5.5",
+      "path": "components/bt/common/btc/profile/esp/blufi/include/blufi_int.h",
+      "sha256": "219a75e712edc470b5e393debdc46b95a2a97e467371152276efe4b2b43c01c2"
+    },
+    {
+      "sdk": "local ESP-IDF v5.5.5",
+      "path": "components/bt/common/btc/profile/esp/blufi/blufi_protocol.c",
+      "sha256": "44f0d02beb4e8cac3f3a45c6296255f68fbb8584a40c4fb4301d187587e24cc9"
+    }
+  ],
+  "snapshot_integrity_errors": []
+}

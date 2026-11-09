@@ -1,0 +1,24 @@
+idf_component_register(
+  SRCS
+    "main.c"
+  INCLUDE_DIRS
+    "."
+  REQUIRES
+    openlive2d_board_touch_amoled_1_8
+    audio_tone
+    gateway_wifi
+    remote_dispatch
+    remote_wireless
+    openlive2d_core
+    openlive2d_renderer_lvgl
+    lvgl
+  EMBED_FILES
+    "assets/ATRI.moc3"
+    "assets/room_window_240x320.rgb565"
+    "assets/texture_00.rgb565"
+    "assets/texture_00.a8"
+    "assets/atri_voice_015_16k_s16le_stereo.raw"
+    "assets/atri_voice_016_16k_s16le_stereo.raw"
+    "assets/atri_voice_017_16k_s16le_stereo.raw"
+    "assets/atri_voice_018_16k_s16le_stereo.raw"
+)

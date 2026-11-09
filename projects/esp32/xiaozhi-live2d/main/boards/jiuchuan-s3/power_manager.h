@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/jiuchuan-s3/power_manager.h

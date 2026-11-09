@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-s3-epaper-3.97/waveshare-s3-epaper-3.97.cc

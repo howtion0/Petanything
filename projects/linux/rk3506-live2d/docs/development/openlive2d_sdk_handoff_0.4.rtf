@@ -1,0 +1,82 @@
+{\rtf1\ansi\ansicpg65001
+{\fonttbl{\f0 Arial;}{\f1 Courier New;}}
+\fs28 OpenLive2D SDK 0.4 Handoff\par
+\fs22\par
+Repository: /run/media/howtion/thinkplus/live2d/openlive2dsdk\par
+Remote: git@github.com:howtio/openlive2dsdk.git\par
+Release tag: v0.4\par
+Previous released tag: v0.3\par
+\par
+Purpose\par
+This document is a Word-readable handoff for the next Codex session. The detailed Markdown source is docs/development/openlive2d_sdk_handoff_0.4.md.\par
+\par
+Current state\par
+v0.4 separates the ESP32 240x240 round-screen simulator from the normal Linux LVGL X11 viewer into examples/linux_lvgl_x11_esp32_sim. Keep examples/linux_lvgl_x11 as the clean desktop demo.\par
+\par
+Core boundary\par
+Core was not changed for texture optimization. Core owns model update, drawable vertices, UVs, indices, opacity, and render order. Renderer owns texture format, sampling, alpha blending, RGB565 canvas output, round-screen clipping, and display integration.\par
+\par
+Texture formats\par
+model_distill supports --texture-format png, rgb565a8, and both. The RGB565+A8 output is:\par
+\f1 textures_<n>_rgb565a8/texture_00.rgb565\par
+textures_<n>_rgb565a8/texture_00.a8\f0\par
+RGB565 is little-endian, 2 bytes per pixel, row-major, no header. A8 is one alpha byte per pixel, row-major, no header.\par
+\par
+Runtime texture memory\par
+\f1 256 RGB565+A8: 196608 bytes\par
+512 RGB565+A8: 786432 bytes\par
+1024 RGB565+A8: 3145728 bytes\f0\par
+\par
+Current asset parameters\par
+\f1 ATRI_lvgl_256: package 1.8MB, PNG 36849 bytes, RGB565 131072 bytes, A8 65536 bytes, runtime texture 196608 bytes.\par
+ATRI_lvgl_512: package 2.3MB, PNG 102881 bytes, RGB565 524288 bytes, A8 262144 bytes, runtime texture 786432 bytes.\par
+lian_lvgl_512: package 2.7MB, PNG 92001 bytes, RGB565 524288 bytes, A8 262144 bytes, runtime texture 786432 bytes.\f0\par
+\par
+Normal desktop LVGL viewer\par
+\f1 examples/linux_lvgl_x11/\par
+binary: OpenLive2DLinuxLVGLX11\par
+window: 1280x720\par
+model canvas: 840x520\par
+filter: bilinear\par
+edge-aa: edge-smooth\par
+update-ms: 33\f0\par
+\par
+ESP32-C3 round 240 simulator\par
+\f1 examples/linux_lvgl_x11_esp32_sim/\par
+binary: OpenLive2DLinuxLVGLX11ESP32Sim\par
+profile: esp32c3-round-240\par
+window/canvas: 240x240\par
+model: ATRI_lvgl_256\par
+texture: RGB565+A8\par
+filter: nearest\par
+edge-aa: none\par
+update-ms: 200\par
+round-mask: enabled\par
+view: upper body\par
+view scale: 2.15x\par
+view center-y: 0.70\f0\par
+\par
+Latest ESP32-C3 simulation result\par
+\f1 frame bytes: 115200\par
+runtime texture bytes: 196608\par
+model updates: 40 / 8s\par
+render avg: about 2.1-2.4ms\par
+Linux X11 RSS sample: about 5.6MB\par
+screenshot: /tmp/openlive2d_c3_round_240_upper.png\f0\par
+\par
+ESP32-C3 feasibility\par
+ESP32-C3 4MB PSRAM is possible only as an extreme MVP. Use 240x240 canvas, ATRI_lvgl_256, RGB565+A8, nearest filter, no AA, slow update rate, and small LVGL stripe draw buffers. Do not use bilinear, full edge-smooth buffer, or large desktop buffers by default.\par
+\par
+Verified commands\par
+\f1 cmake --build --preset linux-x86_64-opengl_sdl -j2\par
+cmake --build --preset linux-x86_64-lvgl_headless -j2\par
+cmake --build --preset linux-x86_64-lvgl_x11 -j2\par
+PYTHONPATH=tools/model_distill python3 -m pytest tools/model_distill/tests\par
+git diff --check\f0\par
+\par
+Next steps\par
+1. Keep linux_lvgl_x11 as the clean desktop demo.\par
+2. Move shared software renderer code into common/renderers/lvgl/software.\par
+3. Add boards/esp32c3_round_240 and ports/esp-idf scaffolding.\par
+4. Make canvas size, draw buffer size, AA, filter, and update rate board-selected.\par
+}

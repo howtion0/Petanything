@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "selection": "DS whale, ATRI, Rikka; dual firmware slots",
+  "models": [
+    {
+      "id": "klee",
+      "name": "Klee / 可莉",
+      "kind": "live2d",
+      "source_path": "assets/live2d/klee-512-xiaozhi-live2d",
+      "collection_path": "assets/collections/box3-pets/klee",
+      "package_path": "assets/collections/box3-pets/packages/klee.pet",
+      "selected_for_current_board": false,
+      "package": {
+        "kind": "live2d",
+        "width": 512,
+        "height": 512,
+        "profile": 1,
+        "fit": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sizes": [
+          1100736,
+          524288,
+          262144,
+          0
+        ],
+        "sha256": "260ad87faca78ec88f24012b1b155455a8836dfdb77f58fba84d6b7e4762e250"
+      },
+      "package_bytes": 1887264
+    },
+    {
+      "id": "atri",
+      "name": "ATRI",
+      "kind": "live2d",
+      "source_path": "assets/live2d/ATRI_lvgl_512",
+      "collection_path": "assets/collections/box3-pets/atri",
+      "package_path": "assets/collections/box3-pets/packages/atri.pet",
+      "selected_for_current_board": true,
+      "package": {
+        "kind": "live2d",
+        "width": 512,
+        "height": 512,
+        "profile": 2,
+        "fit": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sizes": [
+          492928,
+          524288,
+          262144,
+          0
+        ],
+        "sha256": "fde111d824b52a889dff966052759408ddd0653c9f294f7e6873acb5d9fe2b0d"
+      },
+      "package_bytes": 1279456
+    },
+    {
+      "id": "ds-whale",
+      "name": "DS 鲸鱼娘",
+      "kind": "live2d",
+      "source_path": "assets/live2d/ds-whale",
+      "collection_path": "assets/collections/box3-pets/ds-whale",
+      "package_path": "assets/collections/box3-pets/packages/ds-whale.pet",
+      "selected_for_current_board": true,
+      "package": {
+        "kind": "live2d",
+        "width": 512,
+        "height": 512,
+        "profile": 3,
+        "fit": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sizes": [
+          2119552,
+          524288,
+          262144,
+          196616
+        ],
+        "sha256": "89e0ba7fbaaaa56f8abde80e4b9a98c7fe09abed3c42b55261084058aef8d5f4"
+      },
+      "package_bytes": 3102696
+    },
+    {
+      "id": "yurine",
+      "name": "花园百合铃",
+      "kind": "spine",
+      "source_path": "assets/spine/yurine",
+      "collection_path": "assets/collections/box3-pets/yurine",
+      "package_path": "assets/collections/box3-pets/packages/yurine.pet",
+      "selected_for_current_board": false,
+      "package": {
+        "kind": "spine",
+        "width": 1024,
+        "height": 128,
+        "profile": 0,
+        "fit": [
+          106.87242889404297,
+          144.88726806640625,
+          0.5236387252807617
+        ],
+        "sizes": [
+          484330,
+          4934,
+          262144,
+          131072
+        ],
+        "sha256": "50d6520d38f9c33d63435a23d6cd84082d0c4943f8c7334e4792ef3e8b540e88"
+      },
+      "package_bytes": 882580
+    },
+    {
+      "id": "rikka_yurine",
+      "name": "小鸟游六花（百合铃骨架）",
+      "kind": "spine",
+      "source_path": "assets/spine/rikka_yurine",
+      "collection_path": "assets/collections/box3-pets/rikka_yurine",
+      "package_path": "assets/collections/box3-pets/packages/rikka_yurine.pet",
+      "selected_for_current_board": true,
+      "package": {
+        "kind": "spine",
+        "width": 1024,
+        "height": 512,
+        "profile": 0,
+        "fit": [
+          105.33415985107422,
+          150.85345458984375,
+          0.6807303428649902
+        ],
+        "sizes": [
+          719086,
+          4354,
+          1048576,
+          524288
+        ],
+        "sha256": "7d98390bf9229a2146eac060ffa6bc0cd9adb51bfd02168f4f84697c1d557f5c"
+      },
+      "package_bytes": 2296404
+    },
+    {
+      "id": "beagle",
+      "name": "比格帧序列",
+      "kind": "picture",
+      "source_path": "assets/picture/bigeduodong-source",
+      "collection_path": "assets/collections/box3-pets/beagle",
+      "package_path": "assets/collections/box3-pets/packages/beagle.pet",
+      "selected_for_current_board": false,
+      "package": {
+        "kind": "picture",
+        "width": 192,
+        "height": 208,
+        "profile": 74,
+        "fit": [
+          112.0,
+          184.0,
+          0.5
+        ],
+        "sizes": [
+          584,
+          1151331,
+          0,
+          0
+        ],
+        "sha256": "c1d2a90ad909cd03e4281d63055e232af299077f2f597801075ca47c24bbf742"
+      },
+      "package_bytes": 1152012
+    }
+  ],
+  "rikka_archive_sha256": "cd3252ba19d6e4aca30f998791832e060d7e4ba19b94fc15e206a3e22194a442",
+  "notes": [
+    "原素材保留所有已有分辨率；此处列出当前设备包规格。",
+    "六花 ZIP 的骨架、图集及原始纹理与现有素材逐字节一致，复用原实体。"
+  ]
+}

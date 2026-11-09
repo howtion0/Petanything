@@ -1,0 +1,23 @@
+reference,quantity,manufacturer_part,function,status_or_note
+U2,1,ESP32-S3R8,MCU with 8 MB in-package PSRAM,Retain reference
+U3,1,W25Q128JVSIQ,16 MB external NOR flash,Retain reference
+UP1,1,AXP2101,Power management battery charger and RTC backup,Retain reference
+U5,1,QMI8658C,6-axis IMU,Retain reference
+U6,1,PCF85063ATL,Real-time clock,Retain reference
+U7,1,TCA9554PWR,8-bit I2C I/O expander,Retain reference
+U9,1,ES8311,Audio codec,Retain reference
+U10,1,NS4150B,Speaker power amplifier,Retain reference
+TVS1,1,LTVS16H5.0ET5G,USB VBUS transient protection,Retain reference
+J_LCD,1,OK-14F024-04,24-pin 0.4 mm board-to-board display socket,New; mate for panel OK-14GM024-04
+LCD1,1,KD017HVOSN005-C000,1.78 inch 368x448 CO5300 plus FT3168 module,New target panel
+H1,1,TBD USB-C 16P,Native USB and VBUS input,Exact reference socket MPN absent from PDF
+J1,1,TBD PH1.25 2P right-angle,3.7 V lithium battery,Match STEP and enclosure
+SD1,1,TBD microSD socket,microSD storage,Exact reference socket MPN absent from PDF
+MIC1,1,TBD analog MEMS microphone,Analog microphone into ES8311,Exact reference MPN absent from PDF
+SPK1,1,12x10 mm 8 ohm 1 W speaker,Audio output,Retain mechanical class
+X1,1,40 MHz 2.5x2.0 mm crystal,ESP32 main crystal,Retain reference load network
+Y1,1,32.768 kHz 2.0x1.2 mm crystal,RTC crystal,Retain reference 22 pF network
+SW_BOOT,1,TBD side tact switch,BOOT/download and user input,Match STEP and enclosure
+SW_PWR,1,TBD side tact switch,AXP2101 power key,Match STEP and enclosure
+FB_LCD,2,TBD ferrite bead or 0 ohm option,LCD_IOVCC and LCD_VBAT isolation,New validation option
+

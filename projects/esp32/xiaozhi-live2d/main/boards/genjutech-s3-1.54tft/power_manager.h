@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/genjutech-s3-1.54tft/power_manager.h

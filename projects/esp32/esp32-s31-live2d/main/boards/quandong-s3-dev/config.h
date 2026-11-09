@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/quandong-s3-dev/config.h

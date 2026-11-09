@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/bread-compact-esp32/esp32_bread_board.cc

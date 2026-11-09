@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp32-s3-box-3/config.h

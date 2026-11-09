@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/yuying-313lcd/esp_lcd_gc9503.c

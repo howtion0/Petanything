@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/movecall/moji2-esp32c5/movecall_moji2_esp32s3.cc

@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/yuying-313lcd/pin_config.h

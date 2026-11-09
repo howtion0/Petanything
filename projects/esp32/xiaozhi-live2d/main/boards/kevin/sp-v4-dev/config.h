@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/sp-v4-dev/config.h

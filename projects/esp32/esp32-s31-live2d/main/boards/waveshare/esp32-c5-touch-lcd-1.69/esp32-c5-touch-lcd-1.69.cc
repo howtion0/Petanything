@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/waveshare/esp32-c5-touch-lcd-1.69/esp32-c5-touch-lcd-1.69.cc

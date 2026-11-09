@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/sp-v3-dev/kevin-sp-v3_board.cc

@@ -1,0 +1,115 @@
+{
+  "project_id": "desktop-spine-lvgl",
+  "files": [
+    {
+      "source_path": "CMakeLists.txt",
+      "path": "experiments/desktop-spine-lvgl/CMakeLists.txt",
+      "sha256": "f730355f1c2501bfca483228ec21c0a2e55e01f3fa1ae6291d085d0bc1e6565f"
+    },
+    {
+      "source_path": "README.md",
+      "path": "experiments/desktop-spine-lvgl/README.md",
+      "sha256": "cd66a462f14431ac84ba4fefadaa0d1faf70bffc7e61d27db54a7c3a0784dfd5"
+    },
+    {
+      "source_path": "VALIDATION.md",
+      "path": "experiments/desktop-spine-lvgl/VALIDATION.md",
+      "sha256": "bb464ac9836dedb743f985217a20d938bd9ca93b1428449566968c88d0f4ad20"
+    },
+    {
+      "source_path": "fetch_deps.sh",
+      "path": "experiments/desktop-spine-lvgl/fetch_deps.sh",
+      "sha256": "73b465c9a33e875e9b2ba84c73f8f850550f130e778f0899bff52e68dea4d209"
+    },
+    {
+      "source_path": "lv_conf.h",
+      "path": "experiments/desktop-spine-lvgl/lv_conf.h",
+      "sha256": "d9fd270338d6d0cdd0e5a323e893a85ef2fbeeaa09d9839eeb71db03a86a541d"
+    },
+    {
+      "source_path": "run_celestial_demo.sh",
+      "path": "experiments/desktop-spine-lvgl/run_celestial_demo.sh",
+      "sha256": "a17214e6694ec806a78789cceb53131cd14bb9861bb8f1e8ebe6d21bf7f834ab"
+    },
+    {
+      "source_path": "run_cute_demo.sh",
+      "path": "experiments/desktop-spine-lvgl/run_cute_demo.sh",
+      "sha256": "9e3812f47fc440033604b22cd65be700eae493f438696370581bbff9b6f348be"
+    },
+    {
+      "source_path": "run_demo.sh",
+      "path": "experiments/desktop-spine-lvgl/run_demo.sh",
+      "sha256": "8e4a380779b1e79e5dde93641c5f073f210de5c80999e776bde754ac50b87941"
+    },
+    {
+      "source_path": "run_gfl_demo.sh",
+      "path": "experiments/desktop-spine-lvgl/run_gfl_demo.sh",
+      "sha256": "24913e28cb8c016ce73c67bab44ad4d17c88eb9f2f23020a3300282b1fb3e4a8"
+    },
+    {
+      "source_path": "run_medusa_demo.sh",
+      "path": "experiments/desktop-spine-lvgl/run_medusa_demo.sh",
+      "sha256": "6e0f9f9ecd106343c2bde21d1a5fc3eb0feb238225ee4d2272b441a3166b0f90"
+    },
+    {
+      "source_path": "run_yurine_all.sh",
+      "path": "experiments/desktop-spine-lvgl/run_yurine_all.sh",
+      "sha256": "21001d4ebb9b1087345f025d5ff63b23dfdb47a378d5526f67804a0108ebb0c3"
+    },
+    {
+      "source_path": "run_yurine_demo.sh",
+      "path": "experiments/desktop-spine-lvgl/run_yurine_demo.sh",
+      "sha256": "c25e39d3e4b96431781e660e065afd197f5b1447c4f99d7164ff92a13c20d31f"
+    },
+    {
+      "source_path": "src/spine_widget.h",
+      "path": "experiments/desktop-spine-lvgl/src/spine_widget.h",
+      "sha256": "8d230d4876a874a4f7c75afab1e21ead873f9f338640c02e18adf81a2e8d06ad"
+    },
+    {
+      "source_path": "src/spine_widget21.c",
+      "path": "experiments/desktop-spine-lvgl/src/spine_widget21.c",
+      "sha256": "d576210b464d698e901cde6bc095a38627825e2b26b3b7c8b7106afeec914f84"
+    },
+    {
+      "source_path": "src/spine_widget.cpp",
+      "path": "experiments/desktop-spine-lvgl/src/spine_widget.cpp",
+      "sha256": "caefa4f735f6e111b626d33553aaf7d9a2536c388ff9a42c2eded3e66f0adb19"
+    },
+    {
+      "source_path": "src/raster.h",
+      "path": "experiments/desktop-spine-lvgl/src/raster.h",
+      "sha256": "752faad17fc3a0f2704b3629979fa2f25adc7fde659b723be4967bf1906a5695"
+    },
+    {
+      "source_path": "src/main.c",
+      "path": "experiments/desktop-spine-lvgl/src/main.c",
+      "sha256": "1fc6828b62bfd14d72817b1e1c816a06170a1a9209c2885ce59816dba14901c4"
+    },
+    {
+      "source_path": "src/raster.c",
+      "path": "experiments/desktop-spine-lvgl/src/raster.c",
+      "sha256": "d38f0e5792ddaf6feaa161d934749289f68d439ca8ea93d72e16d3aee6b2f21b"
+    },
+    {
+      "source_path": "src/spine21/SkeletonBinary.c",
+      "path": "experiments/desktop-spine-lvgl/src/spine21/SkeletonBinary.c",
+      "sha256": "dba7707b4b0c9ea7a7a975dbb911bf6d07a1a3ac3b2a01f6e0cf1d96a3cdb2bf"
+    },
+    {
+      "source_path": "src/spine21/README.md",
+      "path": "experiments/desktop-spine-lvgl/src/spine21/README.md",
+      "sha256": "5d67e4f09ed3b6c04e47d4a4a76a27127ad379817c337b1867216197a85be7d0"
+    },
+    {
+      "source_path": "src/spine21/SkeletonBinary.h",
+      "path": "experiments/desktop-spine-lvgl/src/spine21/SkeletonBinary.h",
+      "sha256": "ac93dbc542e22211da021d7a99451f44a8fc123163fff80f1356d0ceb250e40c"
+    },
+    {
+      "source_path": "tests/raster_test.c",
+      "path": "experiments/desktop-spine-lvgl/tests/raster_test.c",
+      "sha256": "f77f81d021674f4a92d7ed8bf122b1259a2e7936195a2cbc0da8edc625776856"
+    }
+  ]
+}

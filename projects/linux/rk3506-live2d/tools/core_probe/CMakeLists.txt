@@ -1,0 +1,2 @@
+add_executable(openlive2d_core_probe core_probe.c)
+target_link_libraries(openlive2d_core_probe PRIVATE OpenLive2D::Core)

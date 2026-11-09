@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/jiuchuan-s3/esp_lcd_panel_gc9301.h

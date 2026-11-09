@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/movecall/moji2-esp32c5/README_zh.md

@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/box-2/config.h

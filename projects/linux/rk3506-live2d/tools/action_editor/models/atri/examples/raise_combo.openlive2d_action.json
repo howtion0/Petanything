@@ -1,0 +1,25 @@
+{
+  "format": "openlive2d.action.v1",
+  "name": "raise_combo",
+  "duration_ms": 1600,
+  "distill_resolution": 512,
+  "interpolation": "smoothstep",
+  "tracks": [
+    {
+      "id": "Param12",
+      "keys": [[0, 0], [400, 15], [1280, 15], [1600, 0]]
+    },
+    {
+      "id": "Param13",
+      "keys": [[0, 0], [320, 30], [1312, 30], [1600, 0]]
+    },
+    {
+      "id": "ParamBodyAngleZ",
+      "keys": [[0, 0], [480, -8], [1312, -8], [1600, 0]]
+    },
+    {
+      "id": "ParamAngleY",
+      "keys": [[0, 0], [448, -18], [800, 4], [1152, -14], [1600, 0]]
+    }
+  ]
+}

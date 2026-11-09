@@ -1,0 +1,52 @@
+{
+  "import_id": "esp32s3-amoled-hardware",
+  "date": "2026-10-23",
+  "source_label": "esp32s3 hardware draft",
+  "files": [
+    {
+      "source_path": "README.md",
+      "path": "hardware/esp32s3-amoled/README.md",
+      "sha256": "9ffc53f5ccba77e78af0d53608f798d4caca5b0036d34486b04d0026521f2ea0"
+    },
+    {
+      "source_path": "hardware/docs/design_spec.md",
+      "path": "hardware/esp32s3-amoled/hardware/docs/design_spec.md",
+      "sha256": "bf3067fb10ad10075996c84df04611ff996b759025e6bc353ca59ed7173495d0"
+    },
+    {
+      "source_path": "hardware/docs/review_checklist.md",
+      "path": "hardware/esp32s3-amoled/hardware/docs/review_checklist.md",
+      "sha256": "dd917fd9a4c9bffb19c8a67d0da993efcb031dd5e2a19e631e7a5d6a9f14b801"
+    },
+    {
+      "source_path": "hardware/mechanical/reference_points.csv",
+      "path": "hardware/esp32s3-amoled/hardware/mechanical/reference_points.csv",
+      "sha256": "ccad2710db114d55390d9a7dbf7986449ef51315c7b6f33b66bdcedf24f04b5e"
+    },
+    {
+      "source_path": "hardware/netlists/gpio_map.csv",
+      "path": "hardware/esp32s3-amoled/hardware/netlists/gpio_map.csv",
+      "sha256": "d58f9bdd908adf4277c781ecc4eda7dc2d1b05eda4457b1a8891f197e37cc6b5"
+    },
+    {
+      "source_path": "hardware/netlists/display_connector.csv",
+      "path": "hardware/esp32s3-amoled/hardware/netlists/display_connector.csv",
+      "sha256": "8b81260106228292d6f2e96437f987dc2febbc3f72ce52321f41cc1dfce329c4"
+    },
+    {
+      "source_path": "hardware/bom/major_bom.csv",
+      "path": "hardware/esp32s3-amoled/hardware/bom/major_bom.csv",
+      "sha256": "36732d7b61c5a3f6cbb8e6682116cd9b947103c609df869b25de64aa7de69b03"
+    },
+    {
+      "source_path": "hardware/firmware/kd017_co5300_init.h",
+      "path": "hardware/esp32s3-amoled/hardware/firmware/kd017_co5300_init.h",
+      "sha256": "ce0c0404c1f9f94ed930e33684821c7ace76a3a2d5347b70a3e30ad478b237b8"
+    },
+    {
+      "source_path": "hardware/firmware/pin_config.h",
+      "path": "hardware/esp32s3-amoled/hardware/firmware/pin_config.h",
+      "sha256": "9ea2a1fc8dfcfe22fce8e75c4b1d0b91193530ae8414c4eff0df82823a09d6ca"
+    }
+  ]
+}

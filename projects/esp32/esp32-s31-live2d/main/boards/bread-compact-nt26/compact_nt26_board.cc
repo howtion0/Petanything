@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/bread-compact-nt26/compact_nt26_board.cc

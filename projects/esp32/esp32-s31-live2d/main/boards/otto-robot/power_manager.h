@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/otto-robot/power_manager.h

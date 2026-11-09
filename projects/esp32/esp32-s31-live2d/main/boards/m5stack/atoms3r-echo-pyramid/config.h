@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/atoms3r-echo-pyramid/config.h

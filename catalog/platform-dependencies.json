@@ -1,0 +1,863 @@
+{
+  "audit_date": "2026-10-29",
+  "kind": "source_dependency_audit",
+  "scope": "当前登记工程的主要平台边界；定向源码审阅，不是全仓库穷尽依赖分析或支持认证。",
+  "status_definitions": {
+    "shared_source": "已有共享源码/独立核心，仍需满足库和资源约束",
+    "portable_candidate": "源码未见目标 OS 直接依赖，尚非正式跨平台 SDK 承诺",
+    "mixed": "业务语义与平台调用混合，需要分离边界",
+    "platform_specific": "保留目标平台或板级实现，不能原样跨 OS",
+    "missing": "现有登记入口/审阅范围内缺实现；说明占位不等于支持"
+  },
+  "validation": {
+    "source_inspection": true,
+    "new_build": false,
+    "new_host_runtime_tests": false,
+    "new_cross_compile": false,
+    "new_board_tests": false
+  },
+  "components": [
+    {
+      "id": "C01",
+      "name": "Live2D PurismCore",
+      "classification": "shared_source",
+      "project_ids": [
+        "core"
+      ],
+      "finding": "同一份 C 核心已被 ESP32 与宿主构建引用；输入内存与模型对齐由调用方保证。",
+      "esp32": "已有 IDF core 组件。",
+      "linux": "已有宿主及 ARM core probe 构建，不能推导完整 Linux 应用。",
+      "gaps": [],
+      "evidence": [
+        {
+          "path": "core/live2d/purism/src/core.c",
+          "anchor": "private.h"
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/ports/esp-idf/components/openlive2d_core/CMakeLists.txt",
+          "anchor": "idf_component_register"
+        },
+        {
+          "path": "core/CMakeLists.txt",
+          "anchor": "add_subdirectory(live2d/purism)"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "小智 Live2D 软件渲染器",
+      "classification": "shared_source",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-s31-live2d",
+        "esp32-box3-pets"
+      ],
+      "finding": "计算 RGB565/A8 的渲染代码与物理显示不同；不把 SDK 另一版本 renderer 强行去重。",
+      "esp32": "由现有运行时调用。",
+      "linux": "源码具备复用条件；应匹配其 Core API、纹理及像素约定。",
+      "gaps": [
+        "G02"
+      ],
+      "evidence": [
+        {
+          "path": "core/live2d/renderers/xiaozhi-lvgl/src/lvgl_renderer.c",
+          "anchor": "#include <math.h>"
+        },
+        {
+          "path": "core/live2d/renderers/xiaozhi-lvgl/include/openlive2d/renderers/lvgl_renderer.h",
+          "anchor": "Live2DCubismCore.h"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "Spine 播放与软件光栅化",
+      "classification": "shared_source",
+      "project_ids": [
+        "esp32-spine",
+        "esp32-box3-pets"
+      ],
+      "finding": "C 核心接收内存资产和 delta；依赖本地 Spine 2.1 runtime；分配器是进程全局配置。",
+      "esp32": "现有 IDF/BOX3 调用；保留运行时版本。",
+      "linux": "已有主机库路径；须提供资源生命周期和画面输出。",
+      "gaps": [
+        "G02",
+        "G03"
+      ],
+      "evidence": [
+        {
+          "path": "core/spine/include/openspine/openspine.h",
+          "anchor": "osp_set_allocator"
+        },
+        {
+          "path": "core/spine/common/runtime/player.c",
+          "anchor": "osp_create"
+        },
+        {
+          "path": "core/spine/common/renderers/software/raster.c",
+          "anchor": "#include <math.h>"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "picture 帧表与时序",
+      "classification": "shared_source",
+      "project_ids": [
+        "core",
+        "esp32-frames",
+        "esp32-box3-pets"
+      ],
+      "finding": "pet_model 是帧号和时序，不含解码与设备控制。",
+      "esp32": "原 EAF 与 BOX3 都复用。",
+      "linux": "可复用；完整播放器还缺相应宿主。",
+      "gaps": [
+        "G04"
+      ],
+      "evidence": [
+        {
+          "path": "core/picture/pet_model.c",
+          "anchor": "#include \"pet_model.h\""
+        },
+        {
+          "path": "core/CMakeLists.txt",
+          "anchor": "petanything_frames_model"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "picture 拖拽、布局与透明合成",
+      "classification": "shared_source",
+      "project_ids": [
+        "esp32-box3-pets"
+      ],
+      "finding": "C++ 头文件算法；时间、坐标、像素由外部传入，不能把 core 全称纯 C。",
+      "esp32": "BOX3 资源渲染路径已调用。",
+      "linux": "可共享算法；需接输入与渲染循环。",
+      "gaps": [
+        "G02",
+        "G04"
+      ],
+      "evidence": [
+        {
+          "path": "core/picture/pet_drag.h",
+          "anchor": "pet_compositor.h"
+        },
+        {
+          "path": "core/picture/pet_compositor.h",
+          "anchor": "#include <algorithm>"
+        },
+        {
+          "path": "ports/esp-bsp/pet_assets/pet_resources.cc",
+          "anchor": "picture::Drag"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "PETPAK1 头与分段解析",
+      "classification": "portable_candidate",
+      "project_ids": [
+        "esp32-box3-pets"
+      ],
+      "finding": "标准 C++ 解析，无 IDF include；硬编码 73 帧、192×208、224×184、槽容量及 profile；摘要校验另做。结构体 memcpy 不能当跨端规范化序列化。",
+      "esp32": "现有 BOX3 格式及测试保留。",
+      "linux": "可复用同格式校验；通用包规格与文件安装器缺失。",
+      "gaps": [
+        "G03",
+        "G10"
+      ],
+      "evidence": [
+        {
+          "path": "ports/esp-bsp/pet_assets/include/pet_package.h",
+          "anchor": "ParseHeader"
+        },
+        {
+          "path": "ports/esp-bsp/pet_assets/include/pet_package.h",
+          "anchor": "BindSections"
+        },
+        {
+          "path": "tools/tests/test_pet_asset_pack.py",
+          "anchor": "pet::BindSections"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "PictureTilt 加速度算法",
+      "classification": "portable_candidate",
+      "project_ids": [
+        "esp32-box3-pets"
+      ],
+      "finding": "标准 C++ 数学与外部时间输入；位置在 esp-idf 目录不等于依赖 IDF。保留当前标定、单位和逻辑画布假设。",
+      "esp32": "BOX3 SC7A20H 输入桥接。",
+      "linux": "算法可用；没有对应 Linux 传感器接入。",
+      "gaps": [
+        "G04"
+      ],
+      "evidence": [
+        {
+          "path": "ports/esp-bsp/pet_assets/include/picture_tilt.h",
+          "anchor": "TiltSample Update"
+        },
+        {
+          "path": "ports/esp-bsp/pet_assets/pet_resources.cc",
+          "anchor": "static PictureTilt"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "嘴型包络与会话 token",
+      "classification": "portable_candidate",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets"
+      ],
+      "finding": "MouthEnvelope 只处理 PCM；DialogueSession 用 C++ atomic；可复用但保留采样节奏、会话取消语义。",
+      "esp32": "已进入小智音频/会话。",
+      "linux": "可作为共享小模块，不代表 AudioService 可整体移植。",
+      "gaps": [
+        "G05"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/audio/mouth_envelope.h",
+          "anchor": "float Process"
+        },
+        {
+          "path": "link/xiaozhi/session/dialogue_session.h",
+          "anchor": "class DialogueSession"
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "name": "Live2D atri_runtime 行为层",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets"
+      ],
+      "finding": "模型行为可复用；时间、PSRAM/对齐分配、日志、生成动作和嵌入资源有 ESP/构建依赖。",
+      "esp32": "保留现有 runtime 与资源 profile。",
+      "linux": "测试 stubs 已有；正式 Linux 生命周期/分配与时间后端未接。",
+      "gaps": [
+        "G01",
+        "G03"
+      ],
+      "evidence": [
+        {
+          "path": "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/atri_runtime.c",
+          "anchor": "heap_caps_aligned_alloc"
+        },
+        {
+          "path": "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/atri_runtime.c",
+          "anchor": "esp_timer_get_time"
+        },
+        {
+          "path": "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/tests/stubs/esp_timer.h",
+          "anchor": "esp_timer_get_time"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "V2 EAF 应用与六轴体感",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-frames"
+      ],
+      "finding": "行为策略与 QMI8658 采样、FreeRTOS 队列、时间、随机、BSP/EAF 显示混合。",
+      "esp32": "CO5300/CST820/QMI8658 原链路，依赖修补后的 esp_emote_gfx。",
+      "linux": "没有完整 EAF+体感播放器；不能用 BOX3 加速度算法宣称等价。",
+      "gaps": [
+        "G04"
+      ],
+      "evidence": [
+        {
+          "path": "projects/esp32/frames/main/pet_motion.c",
+          "anchor": "xQueueOverwrite"
+        },
+        {
+          "path": "projects/esp32/frames/main/pet_controller.c",
+          "anchor": "esp_timer_get_time"
+        },
+        {
+          "path": "projects/esp32/frames/main/pet_board.c",
+          "anchor": "init_graphics"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "BOX3 三后端、背景及资源激活",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-box3-pets"
+      ],
+      "finding": "同一源文件混有 miniz 帧解码、模型选择、绘制、esp_partition mmap、HTTP、NVS 和任务请求交接。",
+      "esp32": "现有 pet0/pet1/bg0/bg1 路径；模型持有映射生命周期。",
+      "linux": "缺文件/SD资源后端、更新交接及完整宿主，不能仅改路径。",
+      "gaps": [
+        "G03",
+        "G04",
+        "G10"
+      ],
+      "evidence": [
+        {
+          "path": "ports/esp-bsp/pet_assets/pet_resources.cc",
+          "anchor": "bool Load(const esp_partition_t* partition)"
+        },
+        {
+          "path": "ports/esp-bsp/pet_assets/pet_resources.cc",
+          "anchor": "bool DecodeFrame"
+        },
+        {
+          "path": "ports/esp-bsp/pet_assets/pet_resources.cc",
+          "anchor": "void ProcessUpdates"
+        },
+        {
+          "path": "ports/esp-bsp/pet_assets/CMakeLists.txt",
+          "anchor": "idf_component_register"
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "name": "ESP 显示、触摸与板级硬件",
+      "classification": "platform_specific",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets",
+        "esp32-s31-live2d"
+      ],
+      "finding": "Board 持有总线和 codec；PetLive2DDisplay 持有渲染任务、LVGL port、刷新与资源交接。",
+      "esp32": "按 V1/V2/S31/正点原子 BOX3 分别保留配置。",
+      "linux": "画布/坐标约定可参考；显示提交、输入驱动、锁与任务另接。",
+      "gaps": [
+        "G02",
+        "G04"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/display/pet_live2d_display.cc",
+          "anchor": "pet::ProcessUpdates"
+        },
+        {
+          "path": "link/xiaozhi/display/pet_live2d_display.cc",
+          "anchor": "xTaskCreatePinnedToCore"
+        },
+        {
+          "path": "link/xiaozhi/boards/alientek/atk-dnesp32s3-box3-live2d/atk_box3_live2d.cc",
+          "anchor": "GetAudioCodec()"
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "name": "Linux/桌面 Live2D 示例",
+      "classification": "platform_specific",
+      "project_ids": [
+        "rk3506-live2d",
+        "desktop-live2d"
+      ],
+      "finding": "有 X11、LVGL、文件加载、单调时钟和无窗口 flush；对应示例不是统一 Linux 平台服务。",
+      "esp32": "仅复用核心/像素逻辑，不引入 X11。",
+      "linux": "已有可读入口；headless 不等于模型显示，默认宿主构建不等于 Linux 实测。",
+      "gaps": [
+        "G02"
+      ],
+      "evidence": [
+        {
+          "path": "projects/linux/rk3506-live2d/examples/linux_lvgl_x11/src/main.c",
+          "anchor": "clock_gettime"
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/examples/linux_lvgl_x11/src/main.c",
+          "anchor": "X11/Xlib.h"
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/examples/linux_lvgl_headless/src/main.c",
+          "anchor": "static void flush_cb"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "name": "RK3506 板级脚本与交叉构建",
+      "classification": "platform_specific",
+      "project_ids": [
+        "rk3506-st7796",
+        "rk3506-live2d"
+      ],
+      "finding": "板脚本通过 spidev ioctl 和 input event 操作；交叉脚本生成 Core probe 和库。用户确认过板级运行，当前统一应用衔接仍缺。",
+      "esp32": "不复用 Linux ioctl 到 ESP 驱动。",
+      "linux": "已有硬件基线；需连接 SDK 帧与触摸，复核设备节点和显示生命周期。",
+      "gaps": [
+        "G02"
+      ],
+      "evidence": [
+        {
+          "path": "boards/rk3506-st7796/st7796_test.py",
+          "anchor": "fcntl.ioctl"
+        },
+        {
+          "path": "boards/rk3506-st7796/st7796_touch_demo.py",
+          "anchor": "/dev/input/event1"
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/scripts/build_rk3506_zig.sh",
+          "anchor": "TARGET="
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/examples/linux_fbdev/README.md",
+          "anchor": "Initial purpose"
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "小智主循环、状态机和 MCP",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets",
+        "esp32-s31-live2d"
+      ],
+      "finding": "Application 依赖事件组/Board/Display；状态机有 esp_log；MCP 工具直连 Board、显示、应用与 ESP 线程配置。",
+      "esp32": "保持现有应用入口和硬件所有权。",
+      "linux": "可共享状态/协议语义；缺 Linux 应用集成和按能力注册工具的实现。",
+      "gaps": [
+        "G01",
+        "G08"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/application/application.cc",
+          "anchor": "xEventGroupWaitBits"
+        },
+        {
+          "path": "link/xiaozhi/application/device_state_machine.cc",
+          "anchor": "esp_log.h"
+        },
+        {
+          "path": "link/xiaozhi/session/mcp_server.cc",
+          "anchor": "esp_pthread.h"
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "name": "小智 WebSocket/MQTT/UDP",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets",
+        "esp32-s31-live2d"
+      ],
+      "finding": "消息/会话语义可复用；连接经 Board.GetNetwork，配置经 Settings，握手用事件组，MQTT 重连用 esp_timer。",
+      "esp32": "保留当前网络实现和消息版本。",
+      "linux": "缺对现有接口的 Linux 网络、配置、握手/回调适配。",
+      "gaps": [
+        "G01",
+        "G06"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/protocols/websocket_protocol.cc",
+          "anchor": "GetNetwork()"
+        },
+        {
+          "path": "link/xiaozhi/protocols/websocket_protocol.cc",
+          "anchor": "xEventGroupWaitBits"
+        },
+        {
+          "path": "link/xiaozhi/protocols/mqtt_protocol.cc",
+          "anchor": "esp_timer_create"
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "name": "小智音频流水线",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets"
+      ],
+      "finding": "C++ deque/mutex/condition_variable 与 FreeRTOS/esp_timer、esp_opus、重采样/AFE/唤醒及 I²S 混合；Stop 不能推导安全热卸载。",
+      "esp32": "沿用 AudioService、板级 codec 和现有输入输出所有权。",
+      "linux": "缺录放音/Opus包装/可选算法后端、任务退出及嘴型时序的真实运行集成。",
+      "gaps": [
+        "G01",
+        "G05"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/audio/audio_service.h",
+          "anchor": "condition_variable"
+        },
+        {
+          "path": "link/xiaozhi/audio/audio_service.h",
+          "anchor": "esp_opus_enc.h"
+        },
+        {
+          "path": "link/xiaozhi/audio/audio_service.cc",
+          "anchor": "void AudioService::Stop"
+        },
+        {
+          "path": "link/xiaozhi/audio/audio_codec.h",
+          "anchor": "driver/i2s_std.h"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "name": "配置与 Wi-Fi 配网",
+      "classification": "platform_specific",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets",
+        "esp32-s31-live2d"
+      ],
+      "finding": "Settings 直接 NVS；WifiBoard 接已有 Wi-Fi 组件/AP配置/省电，不是通用连接服务。",
+      "esp32": "保留 78__esp-wifi-connect 版本和 override。",
+      "linux": "缺配置后端、设备身份来源、网络管理与对应配网 UX。",
+      "gaps": [
+        "G06"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/session/settings.cc",
+          "anchor": "nvs_open"
+        },
+        {
+          "path": "link/xiaozhi/provisioning/wifi_board.cc",
+          "anchor": "#include"
+        },
+        {
+          "path": "ports/esp-bsp/wifi/78__esp-wifi-connect/wifi_station.cc",
+          "anchor": "#include"
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "小智固件 OTA 与激活",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets",
+        "esp32-s31-live2d"
+      ],
+      "finding": "版本/激活/服务发现与 eFuse/HMAC/esp_ota 分区更新同处；不能禁用所有 OTA 流程后仍假定语音激活可用。",
+      "esp32": "分区及是否自动替换按板配置。",
+      "linux": "激活协议可参考；缺设备身份适配和 Linux 程序升级机制。",
+      "gaps": [
+        "G06",
+        "G07"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/ota/ota.cc",
+          "anchor": "Ota::CheckVersion"
+        },
+        {
+          "path": "link/xiaozhi/ota/ota.cc",
+          "anchor": "esp_ota_begin"
+        },
+        {
+          "path": "link/xiaozhi/ota/ota.cc",
+          "anchor": "Ota::GetActivationPayload"
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "name": "小智电源与电池",
+      "classification": "platform_specific",
+      "project_ids": [
+        "esp32-live2d",
+        "esp32-box3-pets",
+        "esp32-s31-live2d"
+      ],
+      "finding": "通用计时策略与 esp_sleep/esp_pm/LVGL/PMIC、ADC 混合。存在模块不等于当前板启用。",
+      "esp32": "按实际 PMIC、背光、codec 和唤醒线路绑定。",
+      "linux": "缺电池/亮度/休眠能力适配；不能把 MCU deep sleep 直接映射成整机关机。",
+      "gaps": [
+        "G08"
+      ],
+      "evidence": [
+        {
+          "path": "link/xiaozhi/power/sleep_timer.cc",
+          "anchor": "esp_sleep.h"
+        },
+        {
+          "path": "link/xiaozhi/power/power_save_timer.cc",
+          "anchor": "esp_pm_configure"
+        },
+        {
+          "path": "link/xiaozhi/power/axp2101.cc",
+          "anchor": "#include"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "独立 Agent 文本命令解析",
+      "classification": "portable_candidate",
+      "project_ids": [
+        "esp32-live2d-agent"
+      ],
+      "finding": "remote_protocol.c/h 只依赖标准 C，可作为独立协议解析候选；不是小智协议。",
+      "esp32": "现有 remote_wireless/gateway 调用。",
+      "linux": "可复用解析源码；未登记独立 Linux 设备端构建目标。",
+      "gaps": [
+        "G09"
+      ],
+      "evidence": [
+        {
+          "path": "projects/esp32/live2d-agent/components/remote_protocol/remote_protocol.c",
+          "anchor": "remote_protocol_parse_text"
+        },
+        {
+          "path": "projects/esp32/live2d-agent/components/remote_protocol/include/remote_protocol.h",
+          "anchor": "#include <stdbool.h>"
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "name": "独立 Agent 无线、队列和 PCM",
+      "classification": "mixed",
+      "project_ids": [
+        "esp32-live2d-agent"
+      ],
+      "finding": "NimBLE/esp_wifi/esp_mqtt、FreeRTOS 队列、PSRAM 环形缓冲、I²S PCM；保留 ACK/回压语义。",
+      "esp32": "独立于小智的原获奖基线。",
+      "linux": "缺 Linux 设备端传输/队列/PCM backend；PC 客户端不能冒充此服务端。",
+      "gaps": [
+        "G09"
+      ],
+      "evidence": [
+        {
+          "path": "projects/esp32/live2d-agent/components/remote_wireless/remote_wireless.c",
+          "anchor": "host/ble_gatt.h"
+        },
+        {
+          "path": "projects/esp32/live2d-agent/components/remote_dispatch/remote_dispatch.c",
+          "anchor": "xQueueCreate"
+        },
+        {
+          "path": "projects/esp32/live2d-agent/components/gateway_wifi/gateway_wifi.c",
+          "anchor": "esp_mqtt_client_init"
+        },
+        {
+          "path": "projects/esp32/live2d-agent/components/audio_tone/audio_tone.c",
+          "anchor": "i2s_channel_write"
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "name": "Agent 上位机与 MCP/TTS 工具",
+      "classification": "mixed",
+      "project_ids": [
+        "live2d-agent-tools"
+      ],
+      "finding": "TS protocol/interaction-core 可在兼容 JS 环境复用；BlueZ transport 依赖 Node 子进程、Python dbus、Linux BlueZ；Electron/Android 分别构建。",
+      "esp32": "通过设备协议交互，不编入 MCU 核心。",
+      "linux": "已有 Linux 控制端 transport；不是通用手机 BLE 或 Linux 小智宿主。",
+      "gaps": [
+        "G09"
+      ],
+      "evidence": [
+        {
+          "path": "apps/live2d-agent-tools/packages/transport-bluez/src/index.ts",
+          "anchor": "node:child_process"
+        },
+        {
+          "path": "apps/live2d-agent-tools/packages/transport-bluez/src/index.ts",
+          "anchor": "import dbus"
+        },
+        {
+          "path": "apps/live2d-agent-tools/packages/interaction-core/src/agent-transport.ts",
+          "anchor": "AgentTransport"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "name": "OpenMV 剥离算法与 Python 模块",
+      "classification": "mixed",
+      "project_ids": [
+        "openmv-minimal"
+      ],
+      "finding": "CMake 仅编译算法子集；Python 开发依赖和 ARM 条件汇编影响移植；未接宠物行为。",
+      "esp32": "无已登记 ESP32 视觉集成。",
+      "linux": "有宿主样图入口；RV1106摄像头/交叉链与 AArch64 分支仍有缺口。",
+      "gaps": [
+        "G11"
+      ],
+      "evidence": [
+        {
+          "path": "vision/openmv/CMakeLists.txt",
+          "anchor": "find_package(Python3"
+        },
+        {
+          "path": "vision/openmv/imlib/fmath.h",
+          "anchor": "#if (__ARM_ARCH >= 7)"
+        },
+        {
+          "path": "vision/openmv/INTEGRATION.md",
+          "anchor": "未实现 sensor"
+        }
+      ]
+    },
+    {
+      "id": "Z01",
+      "name": "通用 OS 适配与额外 RTOS 后端",
+      "classification": "missing",
+      "project_ids": [],
+      "finding": "当前没有可发布的统一 OS adapter；SDK ports 多处仅 README，RT-Thread/Zephyr 明确 placeholder。",
+      "esp32": "ESP-IDF 原生工程可用不等于抽象层已完成。",
+      "linux": "Linux 示例不等于通用 ports/linux 实现；FreeRTOS POSIX 未接入本仓库应用。",
+      "gaps": [
+        "G01",
+        "G12"
+      ],
+      "evidence": [
+        {
+          "path": "projects/linux/rk3506-live2d/ports/README.md",
+          "anchor": "placeholder"
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/ports/rtthread/README.md",
+          "anchor": "placeholder"
+        },
+        {
+          "path": "projects/linux/rk3506-live2d/ports/zephyr/README.md",
+          "anchor": "placeholder"
+        }
+      ]
+    },
+    {
+      "id": "Z02",
+      "name": "通用游戏宿主与动态包执行",
+      "classification": "missing",
+      "project_ids": [],
+      "finding": "现有游戏 SDK 为规格/声明；通用运行宿主、动态安装与跨端迁移未实现。",
+      "esp32": "静态游戏接入也需真实实现验证。",
+      "linux": "PC/Web 宿主亦未实现；候选调研代码不算产品入口。",
+      "gaps": [
+        "G10",
+        "G13"
+      ],
+      "evidence": [
+        {
+          "path": "docs/design/game-sdk-v0.1/README.md",
+          "anchor": "本目录示例仅验证清单与声明"
+        },
+        {
+          "path": "docs/design/portable-platform/README.md",
+          "anchor": "未实现通用安装器"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G01",
+      "name": "OS 服务与生命周期",
+      "status": "混合依赖待拆",
+      "evidence": "FreeRTOS、esp_timer、C++ 同步混用，未登记统一 OS adapter。",
+      "required_work": "明确时间单位、事件清位、取消、线程归属和销毁；不实现整套 RTOS 仿制层。"
+    },
+    {
+      "id": "G02",
+      "name": "Linux 画面与输入闭环",
+      "status": "已有碎片，缺统一接入",
+      "evidence": "X11/headless、RK SPI/input 脚本与 ARM probe 分离。",
+      "required_work": "连接模型画面和逻辑输入；确认像素字节序、旋转、刷新完成与取消。"
+    },
+    {
+      "id": "G03",
+      "name": "资源读取与所有权",
+      "status": "平台实现待适配",
+      "evidence": "Model 借用 Mapping 数据，文件缓冲不能直接替代 Flash mmap。",
+      "required_work": "明确分配对齐、拥有/借用、释放时机、峰值和失败恢复；文件/SD 后端尚缺。"
+    },
+    {
+      "id": "G04",
+      "name": "picture 播放与体感",
+      "status": "部分共享，完整 Linux 接入缺失",
+      "evidence": "V2 EAF+QMI8658 与 BOX3 miniz+SC7A20H 两条链并存。",
+      "required_work": "分别适配解码/传感器/坐标，缺陀螺仪时不宣称六轴等价。"
+    },
+    {
+      "id": "G05",
+      "name": "Linux 小智音频",
+      "status": "后端与生命周期缺失",
+      "evidence": "ESP I²S/codec、esp_opus、AFE/唤醒、任务管理尚未接 Linux。",
+      "required_work": "验证 PCM、编码、一条协议、打断代次、尾音与安全退出。"
+    },
+    {
+      "id": "G06",
+      "name": "连接、身份与配置",
+      "status": "后端缺失",
+      "evidence": "Board.GetNetwork、Settings/NVS、Wi-Fi AP 与身份依赖 ESP。",
+      "required_work": "分别接网络、配置、设备身份，保留握手先到/后等与重连语义。"
+    },
+    {
+      "id": "G07",
+      "name": "Linux 程序更新",
+      "status": "缺实现",
+      "evidence": "esp_ota 写镜像与激活/服务发现混合，不能作为 Linux 安装器。",
+      "required_work": "保留激活，分离程序更新、内容更新与启动恢复。"
+    },
+    {
+      "id": "G08",
+      "name": "MCP 与电源能力",
+      "status": "工具/驱动适配缺失",
+      "evidence": "MCP 直连 Board/Display，电源依赖 esp_sleep/esp_pm/PMIC。",
+      "required_work": "按真实设备能力接系统服务；不把 deep sleep 直接等同整机关机。"
+    },
+    {
+      "id": "G09",
+      "name": "独立 Agent 与上位机",
+      "status": "部分已有，设备后端不全",
+      "evidence": "文本解析/TS 客户端可复用，BLE/MQTT/PCM 设备端仍依赖 ESP；BlueZ 是客户端。",
+      "required_work": "保留独立协议、ACK/回压；设备与控制端、手机与桌面分别验收。"
+    },
+    {
+      "id": "G10",
+      "name": "SD/文件/网络统一安装",
+      "status": "ESP 已有资源更新，通用实现缺失",
+      "evidence": "PETPAK1 固定 profile/尺寸；HTTP 到 Flash 槽与 NVS 活动记录已存在。",
+      "required_work": "缺文件后端、离线依赖、统一事务/恢复与兼容判断；本轮只登记。"
+    },
+    {
+      "id": "G11",
+      "name": "OpenMV 架构与摄像头",
+      "status": "已知兼容问题及接入缺失",
+      "evidence": "CMake 编译算法子集/Python 模块；AArch64 分支有历史失败，未接宠物。",
+      "required_work": "确认目标架构构建，摄像头及事件链另做；RV1106 与 RK3506 分开。"
+    },
+    {
+      "id": "G12",
+      "name": "额外 RTOS 与 POSIX 运行目标",
+      "status": "未接入",
+      "evidence": "RT-Thread/Zephyr 为 placeholder；注册表无对应应用或 FreeRTOS POSIX 入口。",
+      "required_work": "成熟 BSP 加实际构建/测试/板级验收之后才能声明支持。"
+    },
+    {
+      "id": "G13",
+      "name": "游戏宿主与跨端迁移",
+      "status": "仅设计",
+      "evidence": "Game SDK 有声明/清单示例，未登记可运行宿主或安装游戏。",
+      "required_work": "先验证真实回调、存档与退出；不新增假样例。"
+    }
+  ]
+}

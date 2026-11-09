@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/jiuchuan-s3/gpio_manager.h

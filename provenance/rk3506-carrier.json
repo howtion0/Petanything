@@ -1,0 +1,49 @@
+{
+  "import_id": "rk3506-carrier",
+  "date": "2026-10-23",
+  "source_label": "rk3506",
+  "files": [
+    {
+      "source_path": "README.md",
+      "path": "hardware/rk3506-carrier/README.md",
+      "sha256": "107e833f12f1025622ca376fca5c6df5ad9e0828d857a81f6d5fc865c60cf678",
+      "scope": "source"
+    },
+    {
+      "source_path": "docs/schematic-checklist.md",
+      "path": "hardware/rk3506-carrier/docs/schematic-checklist.md",
+      "sha256": "7ed122cde36488aee13b92e4ca88d9c46d245ff13c449da766eedae4e804482f",
+      "scope": "source"
+    },
+    {
+      "source_path": "docs/pin-allocation.csv",
+      "path": "hardware/rk3506-carrier/docs/pin-allocation.csv",
+      "sha256": "516c654c953a38d980584b2fd849fbb6634b4bfb7c43f23f7c84a9260e26b83a",
+      "scope": "source"
+    },
+    {
+      "source_path": "docs/block-diagram.md",
+      "path": "hardware/rk3506-carrier/docs/block-diagram.md",
+      "sha256": "bae46ff7d8ba2e06ef0cae3f30ec5e81cc76adf5f4fcd1ec17448a423c1b0e88",
+      "scope": "source"
+    },
+    {
+      "source_path": "docs/core-module-footprint.md",
+      "path": "hardware/rk3506-carrier/docs/core-module-footprint.md",
+      "sha256": "2b13aee0c3a5878fd58acdbf8cc05535e8cc3a7c3220e433d89955ff0e23f569",
+      "scope": "source"
+    },
+    {
+      "source_path": "docs/power-axp2101.md",
+      "path": "hardware/rk3506-carrier/docs/power-axp2101.md",
+      "sha256": "a0f6d2c3ddd1901177ff10f9f6dba5911e130556aaf8cd3a032c8115933bc9f1",
+      "scope": "source"
+    },
+    {
+      "source_path": "docs/hardware-spec.md",
+      "path": "hardware/rk3506-carrier/docs/hardware-spec.md",
+      "sha256": "dd1384724d2f5434b509c0c05632580a86a6bbb44878c3c5cd1aa5608b43fca7",
+      "scope": "source"
+    }
+  ]
+}

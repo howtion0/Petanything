@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/surfer-c3-1.14tft/power_manager.h

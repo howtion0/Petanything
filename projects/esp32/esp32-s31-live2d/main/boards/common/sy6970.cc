@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/power/sy6970.cc

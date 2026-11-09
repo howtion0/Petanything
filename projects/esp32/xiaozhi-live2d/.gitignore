@@ -1,0 +1,42 @@
+tmp/
+.tools/
+.local/
+components/
+managed_components/
+build/
+dist/
+.vscode/
+.devcontainer/
+sdkconfig.old
+sdkconfig
+.env
+releases/
+main/assets/lang_config.h
+main/mmap_generate_emoji.h
+.DS_Store
+.cache
+*.pyc
+*.bin
+mmap_generate_*.h
+.clangd
+
+# PetAnything local integration
+.local/
+.tools/
+build*/
+managed_components/
+sdkconfig
+sdkconfig.old
+__pycache__/
+*.pyc
+live2d_components/atri_runtime/assets
+main/assets/lang_config.h
+live2d_components/atri_runtime/klee_motions.h
+
+# Generated lock may contain workspace-local overrides.
+/dependencies.lock
+
+# Shared public component compatibility link
+!components/
+components/*
+!components/78__esp-wifi-connect

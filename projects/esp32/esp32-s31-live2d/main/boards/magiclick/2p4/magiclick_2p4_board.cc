@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/magiclick/2p4/magiclick_2p4_board.cc

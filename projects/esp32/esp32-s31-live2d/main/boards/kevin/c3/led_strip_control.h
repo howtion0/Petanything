@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/kevin/c3/led_strip_control.h

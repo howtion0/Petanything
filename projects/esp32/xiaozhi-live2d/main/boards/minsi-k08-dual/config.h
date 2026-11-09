@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/minsi-k08-dual/config.h

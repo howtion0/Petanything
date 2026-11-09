@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/atoms3-echo-base/atoms3_echo_base.cc

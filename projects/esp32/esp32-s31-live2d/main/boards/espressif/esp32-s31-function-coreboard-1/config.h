@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp32-s31-function-coreboard-1/config.h

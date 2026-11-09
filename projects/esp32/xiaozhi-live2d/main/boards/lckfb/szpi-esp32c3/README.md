@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/lckfb/szpi-esp32c3/README.md

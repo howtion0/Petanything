@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/common/i2c_device.h

@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/magiclick/2p5/config.h

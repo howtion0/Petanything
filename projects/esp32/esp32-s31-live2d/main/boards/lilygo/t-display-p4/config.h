@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/lilygo/t-display-p4/config.h

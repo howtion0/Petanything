@@ -1,0 +1,370 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "maxLength": 96,
+      "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*)+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "sdk": {
+      "const": "0.1"
+    },
+    "display": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1024
+        },
+        "mode": {
+          "enum": [
+            "fullscreen",
+            "overlay"
+          ]
+        }
+      },
+      "required": [
+        "width",
+        "height",
+        "mode"
+      ]
+    },
+    "timing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tick_ms": {
+          "enum": [
+            10,
+            20,
+            40
+          ]
+        },
+        "render_ms": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "tick_ms",
+        "render_ms"
+      ]
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "state_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1048576
+        },
+        "asset_bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16777216
+        },
+        "draw_commands": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        },
+        "save_bytes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4096
+        }
+      },
+      "required": [
+        "state_bytes",
+        "asset_bytes",
+        "draw_commands",
+        "save_bytes"
+      ]
+    },
+    "capabilities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "required": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "input.actions",
+              "input.pointer",
+              "input.accelerometer",
+              "graphics.basic",
+              "scene.overlay",
+              "pet.feedback",
+              "pet.avatar",
+              "audio.sfx",
+              "storage.checkpoint"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 9,
+          "uniqueItems": true
+        },
+        "optional": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "input.actions",
+              "input.pointer",
+              "input.accelerometer",
+              "graphics.basic",
+              "scene.overlay",
+              "pet.feedback",
+              "pet.avatar",
+              "audio.sfx",
+              "storage.checkpoint"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 9,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "required",
+        "optional"
+      ]
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "profile": {
+                "const": "portable-c-v1"
+              },
+              "target": {
+                "enum": [
+                  "desktop-native",
+                  "esp-idf-builtin"
+                ]
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(/|$))[A-Za-z0-9_.\\-/]+$"
+                },
+                "minItems": 1,
+                "maxItems": 64,
+                "uniqueItems": true
+              },
+              "symbol": {
+                "type": "string",
+                "pattern": "^[A-Za-z_][A-Za-z0-9_]{0,63}$"
+              }
+            },
+            "required": [
+              "profile",
+              "target",
+              "sources",
+              "symbol"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "profile": {
+                "const": "desktop-web-v1"
+              },
+              "target": {
+                "const": "desktop-web"
+              },
+              "entry": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240,
+                "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(/|$))[A-Za-z0-9_.\\-/]+$"
+              }
+            },
+            "required": [
+              "profile",
+              "target",
+              "entry"
+            ]
+          }
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535
+              },
+              "type": {
+                "const": "sprite-rgb565le"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240,
+                "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(/|$))[A-Za-z0-9_.\\-/]+$"
+              },
+              "width": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 512
+              },
+              "height": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 512
+              },
+              "alpha": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240,
+                "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(/|$))[A-Za-z0-9_.\\-/]+$"
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "path",
+              "width",
+              "height"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 65535
+              },
+              "type": {
+                "const": "sfx-pcm16le-16k-mono"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240,
+                "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(/|$))[A-Za-z0-9_.\\-/]+$"
+              },
+              "samples": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 16000
+              }
+            },
+            "required": [
+              "id",
+              "type",
+              "path",
+              "samples"
+            ]
+          }
+        ]
+      },
+      "minItems": 0,
+      "maxItems": 256,
+      "uniqueItems": true
+    },
+    "save_version": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "companion": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "roles": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "controller",
+              "pet-feedback"
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 2,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "roles"
+      ]
+    },
+    "handoff": {
+      "const": false
+    },
+    "license_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240,
+        "pattern": "^(?!/)(?!.*\\\\)(?!.*:)(?!.*(?:^|/)\\.\\.?(/|$))[A-Za-z0-9_.\\-/]+$"
+      },
+      "minItems": 1,
+      "maxItems": 16,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "version",
+    "sdk",
+    "display",
+    "timing",
+    "budget",
+    "capabilities",
+    "targets",
+    "assets",
+    "save_version",
+    "companion",
+    "handoff",
+    "license_files"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:petanything:design:game-manifest:1",
+  "title": "PetAnything game manifest v0.1 — design contract, runtime not implemented"
+}

@@ -1,0 +1,91 @@
+{
+  "import_id": "rk3506-st7796",
+  "date": "2026-10-23",
+  "source_label": "rk3506",
+  "files": [
+    {
+      "source_path": "st7796_test.py",
+      "path": "boards/rk3506-st7796/st7796_test.py",
+      "sha256": "bc7dea3078d33a7e620d0d6bcaf0c2a9d7e54065c2470dfa306b4a7b1406e9b6",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_touch_demo.py",
+      "path": "boards/rk3506-st7796/st7796_touch_demo.py",
+      "sha256": "7ec91f030c38c4c15eaf139049b3ee4a39b63cd064fd902b5021d70710347fa0",
+      "scope": "source"
+    },
+    {
+      "source_path": "touch_capture.py",
+      "path": "boards/rk3506-st7796/touch_capture.py",
+      "sha256": "f4950dfa65b54298054cd23fe511c61e5e4e13447b2ccdfe73f04e38fed5a0a3",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_touch.dtso",
+      "path": "boards/rk3506-st7796/st7796_touch.dtso",
+      "sha256": "3f59046eb2c4809c2cdd58a98bc9b0ca3d1655222a0a61ffa8b2ebc5a48b4536",
+      "scope": "source"
+    },
+    {
+      "source_path": "S40st7796-touch-overlay",
+      "path": "boards/rk3506-st7796/S40st7796-touch-overlay",
+      "sha256": "7e732ffb47ffb33d516aecf0afcf1aa34e5119927116e283d465baef4126c95b",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/README.md",
+      "path": "boards/rk3506-st7796/st7796_devpack_20261021/README.md",
+      "sha256": "72ad6af3d702bfa7105585a62768caf2a17c94073c8cd974b4bcf6ea848adbc4",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/docs/parameters.md",
+      "path": "boards/rk3506-st7796/st7796_devpack_20261021/docs/parameters.md",
+      "sha256": "e6ea85522d086e8b196dcbd969f8ba3a71a1b0f3a324a4f45d1f2f92c91a7f96",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/docs/linux_driver_notes.md",
+      "path": "boards/rk3506-st7796/st7796_devpack_20261021/docs/linux_driver_notes.md",
+      "sha256": "f6b990d51afb6b023c943b9c4a1dbe9f31079a67b62fe27e0426a5e6cc6b9072",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/docs/official_sources.md",
+      "path": "boards/rk3506-st7796/st7796_devpack_20261021/docs/official_sources.md",
+      "sha256": "4fc54445bf5a5b2126b3bbc8bf4ae207d9847e17a0e9ec73e5a32e9c96b4f5f4",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/docs/wiring_rk3506.md",
+      "path": "boards/rk3506-st7796/st7796_devpack_20261021/docs/wiring_rk3506.md",
+      "sha256": "c79bfdf285619cc4ab9ab13d958dc9477e55e6199a6b4ade9003165f7e7f5d82",
+      "scope": "source"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/official/3.5inch_SPI_Module_Schematic.pdf",
+      "path": ".local/assets/rk3506-st7796/st7796_devpack_20261021/official/3.5inch_SPI_Module_Schematic.pdf",
+      "sha256": "f0d547dddf58b27f85738f5ce05ede34cb2f02f8fb7ad9626bbc8bad680817f7",
+      "scope": "local-asset"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/official/ST7796S_Sitronix.pdf",
+      "path": ".local/assets/rk3506-st7796/st7796_devpack_20261021/official/ST7796S_Sitronix.pdf",
+      "sha256": "da0d7eb40cc1f3b59df0e70a602cbd729822eadad56f2e45d23460fe1ff70d47",
+      "scope": "local-asset"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/official/ST7796_Init.txt",
+      "path": ".local/assets/rk3506-st7796/st7796_devpack_20261021/official/ST7796_Init.txt",
+      "sha256": "2b8971edab208294660f7f4eb71a39d51f31d5b895c2e3c48b727fe5dec60401",
+      "scope": "local-asset"
+    },
+    {
+      "source_path": "st7796_devpack_20261021/official/FT6336U_Datasheet_V1.1.pdf",
+      "path": ".local/assets/rk3506-st7796/st7796_devpack_20261021/official/FT6336U_Datasheet_V1.1.pdf",
+      "sha256": "e715ba39fa9d1d2cfceb59e7a51f3d0561af3d02a465058d13836ca55bb885d8",
+      "scope": "local-asset"
+    }
+  ]
+}

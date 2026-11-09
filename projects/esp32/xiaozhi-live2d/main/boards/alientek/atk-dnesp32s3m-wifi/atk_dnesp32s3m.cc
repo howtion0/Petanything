@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/alientek/atk-dnesp32s3m-wifi/atk_dnesp32s3m.cc

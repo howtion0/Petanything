@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/alientek/atk-dnesp32s3/config.h

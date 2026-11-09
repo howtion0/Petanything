@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp-vocat/esp_vocat.cc

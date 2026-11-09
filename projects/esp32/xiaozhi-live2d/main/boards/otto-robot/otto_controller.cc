@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/otto-robot/otto_controller.cc

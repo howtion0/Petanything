@@ -1,0 +1,408 @@
+--- sdk-2.0/examples/linux_lvgl_x11/src/main.c
+
++++ rk-workspace/examples/linux_lvgl_x11/src/main.c
+
+@@ -31,7 +31,8 @@
+
+     DEFAULT_MODEL_UPDATE_MS = 33,
+     MAX_DRAWABLES = 512,
+     MAX_CUSTOM_ACTION_TRACKS = 128,
+-    MAX_CUSTOM_ACTION_KEYS = 2048
++    MAX_CUSTOM_ACTION_KEYS = 2048,
++    MAX_MODEL_TEXTURES = 8
+ };
+ 
+ typedef struct X11DisplayState {
+@@ -65,17 +66,18 @@
+
+     size_t moc_size;
+     csmMoc* moc;
+     csmModel* model;
+-    unsigned char* texture_rgba;
+-    uint16_t* texture_rgb565;
+-    uint8_t* texture_a8;
+-    int texture_width;
+-    int texture_height;
+-    int texture_uses_rgb565a8;
++    unsigned char* texture_rgba[MAX_MODEL_TEXTURES];
++    uint16_t* texture_rgb565[MAX_MODEL_TEXTURES];
++    uint8_t* texture_a8[MAX_MODEL_TEXTURES];
++    int texture_width[MAX_MODEL_TEXTURES];
++    int texture_height[MAX_MODEL_TEXTURES];
++    int texture_uses_rgb565a8[MAX_MODEL_TEXTURES];
++    int texture_count;
+     char model_name[128];
+     char moc_path[512];
+-    char texture_path[512];
+-    char texture_rgb565_path[512];
+-    char texture_a8_path[512];
++    char texture_path[MAX_MODEL_TEXTURES][512];
++    char texture_rgb565_path[MAX_MODEL_TEXTURES][512];
++    char texture_a8_path[MAX_MODEL_TEXTURES][512];
+ } Live2DModel;
+ 
+ typedef enum Live2DAction {
+@@ -378,13 +380,18 @@
+
+ 
+ static const char* texture_runtime_format_name(const Live2DModel* live2d)
+ {
+-    return live2d->texture_uses_rgb565a8 ? "rgb565+a8" : "rgba8888";
++    return live2d->texture_uses_rgb565a8[0] ? "rgb565+a8" : "rgba8888";
+ }
+ 
+ static size_t texture_runtime_bytes(const Live2DModel* live2d)
+ {
+-    size_t pixels = (size_t)live2d->texture_width * (size_t)live2d->texture_height;
+-    return live2d->texture_uses_rgb565a8 ? pixels * 3u : pixels * 4u;
++    size_t total = 0;
++    for (int i = 0; i < live2d->texture_count; ++i)
++    {
++        size_t pixels = (size_t)live2d->texture_width[i] * (size_t)live2d->texture_height[i];
++        total += live2d->texture_uses_rgb565a8[i] ? pixels * 3u : pixels * 4u;
++    }
++    return total;
+ }
+ 
+ static unsigned char lerp_u8(unsigned char a, unsigned char b, float t)
+@@ -396,17 +403,17 @@
+
+ {
+     if (x < 0) x = 0;
+     if (y < 0) y = 0;
+-    if (x >= live2d->texture_width) x = live2d->texture_width - 1;
+-    if (y >= live2d->texture_height) y = live2d->texture_height - 1;
+-    return &live2d->texture_rgba[(y * live2d->texture_width + x) * 4];
++    if (x >= live2d->texture_width[0]) x = live2d->texture_width[0] - 1;
++    if (y >= live2d->texture_height[0]) y = live2d->texture_height[0] - 1;
++    return &live2d->texture_rgba[0][(y * live2d->texture_width[0] + x) * 4];
+ }
+ 
+ static void sample_texture_nearest(const Live2DModel* live2d, float u, float v, unsigned char out_rgba[4])
+ {
+     u = clamp01(u);
+     v = clamp01(v);
+-    int tx = (int)(u * (float)(live2d->texture_width - 1) + 0.5f);
+-    int ty = (int)((1.0f - v) * (float)(live2d->texture_height - 1) + 0.5f);
++    int tx = (int)(u * (float)(live2d->texture_width[0] - 1) + 0.5f);
++    int ty = (int)((1.0f - v) * (float)(live2d->texture_height[0] - 1) + 0.5f);
+     const unsigned char* sample = texture_px(live2d, tx, ty);
+     out_rgba[0] = sample[0];
+     out_rgba[1] = sample[1];
+@@ -419,8 +426,8 @@
+
+     u = clamp01(u);
+     v = clamp01(v);
+ 
+-    float fx = u * (float)(live2d->texture_width - 1);
+-    float fy = (1.0f - v) * (float)(live2d->texture_height - 1);
++    float fx = u * (float)(live2d->texture_width[0] - 1);
++    float fy = (1.0f - v) * (float)(live2d->texture_height[0] - 1);
+     int x0 = (int)floorf(fx);
+     int y0 = (int)floorf(fy);
+     int x1 = x0 + 1;
+@@ -460,25 +467,25 @@
+
+     if (v <= 0.0f) v = 0.0f;
+     else if (v >= 1.0f) v = 1.0f;
+ 
+-    float fx = u * (float)(live2d->texture_width - 1);
+-    float fy = (1.0f - v) * (float)(live2d->texture_height - 1);
++    float fx = u * (float)(live2d->texture_width[0] - 1);
++    float fy = (1.0f - v) * (float)(live2d->texture_height[0] - 1);
+ 
+     if (g_texture_filter == TEXTURE_FILTER_NEAREST)
+     {
+         int x = (int)(fx + 0.5f);
+         int y = (int)(fy + 0.5f);
+-        size_t index = (size_t)y * (size_t)live2d->texture_width + (size_t)x;
+-        if (live2d->texture_uses_rgb565a8)
+-        {
+-            uint16_t pixel = live2d->texture_rgb565[index];
++        size_t index = (size_t)y * (size_t)live2d->texture_width[0] + (size_t)x;
++        if (live2d->texture_uses_rgb565a8[0])
++        {
++            uint16_t pixel = live2d->texture_rgb565[0][index];
+             *r = (uint8_t)((((uint32_t)pixel >> 11) & 0x1fu) * 255u / 31u);
+             *g = (uint8_t)((((uint32_t)pixel >> 5) & 0x3fu) * 255u / 63u);
+             *b = (uint8_t)(((uint32_t)pixel & 0x1fu) * 255u / 31u);
+-            *a = live2d->texture_a8[index];
++            *a = live2d->texture_a8[0][index];
+         }
+         else
+         {
+-            const unsigned char* p = &live2d->texture_rgba[index * 4u];
++            const unsigned char* p = &live2d->texture_rgba[0][index * 4u];
+             *r = p[0];
+             *g = p[1];
+             *b = p[2];
+@@ -491,26 +498,26 @@
+
+     int y0 = (int)fy;
+     int x1 = x0 + 1;
+     int y1 = y0 + 1;
+-    if (x1 >= live2d->texture_width) x1 = live2d->texture_width - 1;
+-    if (y1 >= live2d->texture_height) y1 = live2d->texture_height - 1;
++    if (x1 >= live2d->texture_width[0]) x1 = live2d->texture_width[0] - 1;
++    if (y1 >= live2d->texture_height[0]) y1 = live2d->texture_height[0] - 1;
+ 
+     int tx = (int)((fx - (float)x0) * 256.0f);
+     int ty = (int)((fy - (float)y0) * 256.0f);
+-    size_t i00 = (size_t)y0 * (size_t)live2d->texture_width + (size_t)x0;
+-    size_t i10 = (size_t)y0 * (size_t)live2d->texture_width + (size_t)x1;
+-    size_t i01 = (size_t)y1 * (size_t)live2d->texture_width + (size_t)x0;
+-    size_t i11 = (size_t)y1 * (size_t)live2d->texture_width + (size_t)x1;
++    size_t i00 = (size_t)y0 * (size_t)live2d->texture_width[0] + (size_t)x0;
++    size_t i10 = (size_t)y0 * (size_t)live2d->texture_width[0] + (size_t)x1;
++    size_t i01 = (size_t)y1 * (size_t)live2d->texture_width[0] + (size_t)x0;
++    size_t i11 = (size_t)y1 * (size_t)live2d->texture_width[0] + (size_t)x1;
+ 
+     int wx00 = (256 - tx) * (256 - ty);
+     int wx10 = tx * (256 - ty);
+     int wx01 = (256 - tx) * ty;
+     int wx11 = tx * ty;
+-    if (live2d->texture_uses_rgb565a8)
+-    {
+-        uint16_t c00 = live2d->texture_rgb565[i00];
+-        uint16_t c10 = live2d->texture_rgb565[i10];
+-        uint16_t c01 = live2d->texture_rgb565[i01];
+-        uint16_t c11 = live2d->texture_rgb565[i11];
++    if (live2d->texture_uses_rgb565a8[0])
++    {
++        uint16_t c00 = live2d->texture_rgb565[0][i00];
++        uint16_t c10 = live2d->texture_rgb565[0][i10];
++        uint16_t c01 = live2d->texture_rgb565[0][i01];
++        uint16_t c11 = live2d->texture_rgb565[0][i11];
+         int r00 = (c00 >> 11) & 0x1f;
+         int r10 = (c10 >> 11) & 0x1f;
+         int r01 = (c01 >> 11) & 0x1f;
+@@ -529,15 +536,15 @@
+
+         *r = (uint8_t)(rr * 255 / 31);
+         *g = (uint8_t)(gg * 255 / 63);
+         *b = (uint8_t)(bb * 255 / 31);
+-        *a = (uint8_t)((live2d->texture_a8[i00] * wx00 + live2d->texture_a8[i10] * wx10 +
+-            live2d->texture_a8[i01] * wx01 + live2d->texture_a8[i11] * wx11 + 32768) >> 16);
++        *a = (uint8_t)((live2d->texture_a8[0][i00] * wx00 + live2d->texture_a8[0][i10] * wx10 +
++            live2d->texture_a8[0][i01] * wx01 + live2d->texture_a8[0][i11] * wx11 + 32768) >> 16);
+     }
+     else
+     {
+-        const unsigned char* p00 = &live2d->texture_rgba[i00 * 4u];
+-        const unsigned char* p10 = &live2d->texture_rgba[i10 * 4u];
+-        const unsigned char* p01 = &live2d->texture_rgba[i01 * 4u];
+-        const unsigned char* p11 = &live2d->texture_rgba[i11 * 4u];
++        const unsigned char* p00 = &live2d->texture_rgba[0][i00 * 4u];
++        const unsigned char* p10 = &live2d->texture_rgba[0][i10 * 4u];
++        const unsigned char* p01 = &live2d->texture_rgba[0][i01 * 4u];
++        const unsigned char* p11 = &live2d->texture_rgba[0][i11 * 4u];
+         *r = (uint8_t)((p00[0] * wx00 + p10[0] * wx10 + p01[0] * wx01 + p11[0] * wx11 + 32768) >> 16);
+         *g = (uint8_t)((p00[1] * wx00 + p10[1] * wx10 + p01[1] * wx01 + p11[1] * wx11 + 32768) >> 16);
+         *b = (uint8_t)((p00[2] * wx00 + p10[2] * wx10 + p01[2] * wx01 + p11[2] * wx11 + 32768) >> 16);
+@@ -608,6 +615,11 @@
+
+         snprintf(moc_path, moc_path_size, "assets/resources/%s/lian0.moc3", name);
+         return 1;
+     }
++    if (strcmp(name, "Yachiyo_2048") == 0)
++    {
++        snprintf(moc_path, moc_path_size, "assets/resources/%s/yachiyo.moc3", name);
++        return 1;
++    }
+ 
+     fprintf(stderr, "unknown model name, pass --moc explicitly: %s\n", name);
+     return 0;
+@@ -618,15 +630,32 @@
+
+     memset(live2d, 0, sizeof(*live2d));
+     snprintf(live2d->model_name, sizeof(live2d->model_name), "%s", model_name);
+     snprintf(live2d->moc_path, sizeof(live2d->moc_path), "%s", moc_path);
+-    int texture_edge = parse_texture_edge_from_model_name(model_name);
++    int is_yachiyo = strcmp(model_name, "Yachiyo_2048") == 0;
++    int texture_edge = is_yachiyo ? 2048 : parse_texture_edge_from_model_name(model_name);
+     char texture_size[32];
+     snprintf(texture_size, sizeof(texture_size), "%d", texture_edge);
+-    snprintf(live2d->texture_path, sizeof(live2d->texture_path),
+-        "assets/resources/%s/textures_%s/texture_00.png", model_name, texture_size);
+-    snprintf(live2d->texture_rgb565_path, sizeof(live2d->texture_rgb565_path),
+-        "assets/resources/%s/textures_%s_rgb565a8/texture_00.rgb565", model_name, texture_size);
+-    snprintf(live2d->texture_a8_path, sizeof(live2d->texture_a8_path),
+-        "assets/resources/%s/textures_%s_rgb565a8/texture_00.a8", model_name, texture_size);
++    live2d->texture_count = is_yachiyo ? 2 : 1;
++    for (int i = 0; i < live2d->texture_count; ++i)
++    {
++        if (is_yachiyo)
++        {
++            snprintf(live2d->texture_path[i], sizeof(live2d->texture_path[i]),
++                "assets/resources/%s/textures_2048/texture_%02d.png", model_name, i);
++            snprintf(live2d->texture_rgb565_path[i], sizeof(live2d->texture_rgb565_path[i]),
++                "assets/resources/%s/textures_2048_rgb565a8/texture_%02d.rgb565", model_name, i);
++            snprintf(live2d->texture_a8_path[i], sizeof(live2d->texture_a8_path[i]),
++                "assets/resources/%s/textures_2048_rgb565a8/texture_%02d.a8", model_name, i);
++        }
++        else
++        {
++            snprintf(live2d->texture_path[i], sizeof(live2d->texture_path[i]),
++                "assets/resources/%s/textures_%s/texture_00.png", model_name, texture_size);
++            snprintf(live2d->texture_rgb565_path[i], sizeof(live2d->texture_rgb565_path[i]),
++                "assets/resources/%s/textures_%s_rgb565a8/texture_00.rgb565", model_name, texture_size);
++            snprintf(live2d->texture_a8_path[i], sizeof(live2d->texture_a8_path[i]),
++                "assets/resources/%s/textures_%s_rgb565a8/texture_00.a8", model_name, texture_size);
++        }
++    }
+ 
+     if (!read_file_aligned(moc_path, csmAlignofMoc, &live2d->moc_buffer, &live2d->moc_size))
+     {
+@@ -669,37 +698,44 @@
+
+     }
+     csmUpdateModel(live2d->model);
+ 
+-    void* rgb565_buffer = NULL;
+-    void* a8_buffer = NULL;
+-    size_t rgb565_size = 0;
+-    size_t a8_size = 0;
+-    if (read_file_heap(live2d->texture_rgb565_path, &rgb565_buffer, &rgb565_size) &&
+-        read_file_heap(live2d->texture_a8_path, &a8_buffer, &a8_size))
+-    {
++    for (int texture_index = 0; texture_index < live2d->texture_count; ++texture_index)
++    {
++        void* rgb565_buffer = NULL;
++        void* a8_buffer = NULL;
++        size_t rgb565_size = 0;
++        size_t a8_size = 0;
++        if (read_file_heap(live2d->texture_rgb565_path[texture_index], &rgb565_buffer, &rgb565_size) &&
++            read_file_heap(live2d->texture_a8_path[texture_index], &a8_buffer, &a8_size))
++        {
+         size_t expected_pixels = (size_t)texture_edge * (size_t)texture_edge;
+         if (rgb565_size == expected_pixels * 2u && a8_size == expected_pixels)
+         {
+-            live2d->texture_rgb565 = (uint16_t*)rgb565_buffer;
+-            live2d->texture_a8 = (uint8_t*)a8_buffer;
+-            live2d->texture_width = texture_edge;
+-            live2d->texture_height = texture_edge;
+-            live2d->texture_uses_rgb565a8 = 1;
+-            return 1;
++            live2d->texture_rgb565[texture_index] = (uint16_t*)rgb565_buffer;
++            live2d->texture_a8[texture_index] = (uint8_t*)a8_buffer;
++            live2d->texture_width[texture_index] = texture_edge;
++            live2d->texture_height[texture_index] = texture_edge;
++            live2d->texture_uses_rgb565a8[texture_index] = 1;
++            continue;
+         }
+         fprintf(stderr, "rgb565a8 texture size mismatch: %s / %s\n",
+-            live2d->texture_rgb565_path, live2d->texture_a8_path);
++            live2d->texture_rgb565_path[texture_index], live2d->texture_a8_path[texture_index]);
+         free(rgb565_buffer);
+         free(a8_buffer);
+         return 0;
+-    }
+-    free(rgb565_buffer);
+-    free(a8_buffer);
+-
+-    live2d->texture_rgba = stbi_load(live2d->texture_path, &live2d->texture_width, &live2d->texture_height, NULL, 4);
+-    if (!live2d->texture_rgba)
+-    {
+-        fprintf(stderr, "texture load failed: %s\n", live2d->texture_path);
+-        return 0;
++        }
++        free(rgb565_buffer);
++        free(a8_buffer);
++
++        live2d->texture_rgba[texture_index] = stbi_load(
++            live2d->texture_path[texture_index],
++            &live2d->texture_width[texture_index],
++            &live2d->texture_height[texture_index],
++            NULL, 4);
++        if (!live2d->texture_rgba[texture_index])
++        {
++            fprintf(stderr, "texture load failed: %s\n", live2d->texture_path[texture_index]);
++            return 0;
++        }
+     }
+     return 1;
+ }
+@@ -708,9 +744,12 @@
+
+ {
+     aligned_free_local(live2d->model_buffer);
+     aligned_free_local(live2d->moc_buffer);
+-    stbi_image_free(live2d->texture_rgba);
+-    free(live2d->texture_rgb565);
+-    free(live2d->texture_a8);
++    for (int i = 0; i < live2d->texture_count; ++i)
++    {
++        stbi_image_free(live2d->texture_rgba[i]);
++        free(live2d->texture_rgb565[i]);
++        free(live2d->texture_a8[i]);
++    }
+     memset(live2d, 0, sizeof(*live2d));
+ }
+ 
+@@ -1343,14 +1382,18 @@
+
+ static void live2d_draw_textured(Live2DModel* live2d)
+ {
+     uint16_t bg = model_bg_color();
+-    OpenLive2DLVGLTexture texture = {
+-        .rgba8888 = live2d->texture_rgba,
+-        .rgb565 = live2d->texture_rgb565,
+-        .a8 = live2d->texture_a8,
+-        .width = live2d->texture_width,
+-        .height = live2d->texture_height,
+-        .format = live2d->texture_uses_rgb565a8 ? OPENLIVE2D_LVGL_TEXTURE_RGB565_A8 : OPENLIVE2D_LVGL_TEXTURE_RGBA8888
+-    };
++    OpenLive2DLVGLTexture textures[MAX_MODEL_TEXTURES] = {0};
++    for (int i = 0; i < live2d->texture_count; ++i)
++    {
++        textures[i].rgba8888 = live2d->texture_rgba[i];
++        textures[i].rgb565 = live2d->texture_rgb565[i];
++        textures[i].a8 = live2d->texture_a8[i];
++        textures[i].width = live2d->texture_width[i];
++        textures[i].height = live2d->texture_height[i];
++        textures[i].format = live2d->texture_uses_rgb565a8[i]
++            ? OPENLIVE2D_LVGL_TEXTURE_RGB565_A8
++            : OPENLIVE2D_LVGL_TEXTURE_RGBA8888;
++    }
+     OpenLive2DLVGLDrawOptions options = {
+         .canvas_width = MODEL_CANVAS_WIDTH,
+         .canvas_height = MODEL_CANVAS_HEIGHT,
+@@ -1362,9 +1405,10 @@
+
+         .view_scale = 1.0f,
+         .view_center_y = 0.5f
+     };
+-    openlive2d_lvgl_renderer_draw_model_rgb565(
++    openlive2d_lvgl_renderer_draw_model_rgb565_multi(
+         live2d->model,
+-        &texture,
++        textures,
++        live2d->texture_count,
+         &options,
+         g_model_canvas_buffer,
+         g_edge_smooth_buffer);
+@@ -1588,8 +1632,8 @@
+
+         g_x11.pointer_down ? "yes" : "no",
+         texture_filter_name(g_texture_filter),
+         texture_runtime_format_name(&g_live2d),
+-        g_live2d.texture_width,
+-        g_live2d.texture_height,
++        g_live2d.texture_width[0],
++        g_live2d.texture_height[0],
+         (double)texture_runtime_bytes(&g_live2d) / (1024.0 * 1024.0),
+         edge_aa_name(g_edge_aa));
+     lv_label_set_text(g_status_label, status);
+@@ -1906,8 +1950,9 @@
+
+     }
+     printf("live2d_filter %s\n", texture_filter_name(g_texture_filter));
+     printf("live2d_texture_format %s\n", texture_runtime_format_name(&g_live2d));
+-    printf("live2d_texture_width %d\n", g_live2d.texture_width);
+-    printf("live2d_texture_height %d\n", g_live2d.texture_height);
++    printf("live2d_texture_count %d\n", g_live2d.texture_count);
++    printf("live2d_texture_width %d\n", g_live2d.texture_width[0]);
++    printf("live2d_texture_height %d\n", g_live2d.texture_height[0]);
+     printf("live2d_texture_runtime_bytes %zu\n", texture_runtime_bytes(&g_live2d));
+     printf("live2d_edge_aa %s\n", edge_aa_name(g_edge_aa));
+     printf("live2d_update_ms %d\n", model_update_ms);

@@ -1,0 +1,256 @@
+{
+  "links": [
+    {
+      "path": "assets/live2d/ATRI",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/ATRI"
+    },
+    {
+      "path": "assets/live2d/ATRI_lvgl_1024",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/ATRI_lvgl_1024"
+    },
+    {
+      "path": "assets/live2d/ATRI_lvgl_2048",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/ATRI_lvgl_2048"
+    },
+    {
+      "path": "assets/live2d/ATRI_lvgl_256",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/ATRI_lvgl_256"
+    },
+    {
+      "path": "assets/live2d/ATRI_lvgl_512",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/ATRI_lvgl_512"
+    },
+    {
+      "path": "assets/live2d/Haru",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Haru"
+    },
+    {
+      "path": "assets/live2d/Hiyori",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Hiyori"
+    },
+    {
+      "path": "assets/live2d/Mao",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Mao"
+    },
+    {
+      "path": "assets/live2d/Mark",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Mark"
+    },
+    {
+      "path": "assets/live2d/Natori",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Natori"
+    },
+    {
+      "path": "assets/live2d/Ren",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Ren"
+    },
+    {
+      "path": "assets/live2d/Rice",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Rice"
+    },
+    {
+      "path": "assets/live2d/Wanko",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Wanko"
+    },
+    {
+      "path": "assets/live2d/Yachiyo",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Yachiyo"
+    },
+    {
+      "path": "assets/live2d/Yachiyo_2048",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/Yachiyo_2048"
+    },
+    {
+      "path": "assets/live2d/agent-atri-512",
+      "target": "../../.local/imported-assets/esp32-live2d-agent/main/assets"
+    },
+    {
+      "path": "assets/live2d/atri-512-esp32-s31-live2d",
+      "target": "../../.local/esp32/esp32-s31-live2d/assets"
+    },
+    {
+      "path": "assets/live2d/atri-512-xiaozhi-live2d",
+      "target": "../../.local/esp32/xiaozhi-live2d/assets"
+    },
+    {
+      "path": "assets/live2d/klee-512-esp32-s31-live2d",
+      "target": "../../.local/esp32/esp32-s31-live2d/assets/klee"
+    },
+    {
+      "path": "assets/live2d/klee-512-xiaozhi-live2d",
+      "target": "../../.local/esp32/xiaozhi-live2d/assets/klee"
+    },
+    {
+      "path": "assets/live2d/lian",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/lian"
+    },
+    {
+      "path": "assets/live2d/lian_lvgl_1024",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/lian_lvgl_1024"
+    },
+    {
+      "path": "assets/live2d/lian_lvgl_2048",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/lian_lvgl_2048"
+    },
+    {
+      "path": "assets/live2d/lian_lvgl_512",
+      "target": "../../.local/assets/rk3506-live2d/assets/resources/lian_lvgl_512"
+    },
+    {
+      "path": "assets/picture/bigeduodong-eaf",
+      "target": "../../.local/esp32/frames/assets"
+    },
+    {
+      "path": "assets/picture/bigeduodong-expression-repair-v2",
+      "target": "../../.local/asset-library/picture/bigeduodong-expression-repair-v2"
+    },
+    {
+      "path": "assets/picture/bigeduodong-jumping-repair-v3",
+      "target": "../../.local/asset-library/picture/bigeduodong-jumping-repair-v3"
+    },
+    {
+      "path": "assets/picture/bigeduodong-qa",
+      "target": "../../.local/esp32/frames/qa"
+    },
+    {
+      "path": "assets/picture/bigeduodong-source",
+      "target": "../../.local/esp32/frames/source-package"
+    },
+    {
+      "path": "assets/spine/gfl-medusa",
+      "target": "../../.local/assets/desktop-spine-lvgl/gfl-medusa"
+    },
+    {
+      "path": "assets/spine/gfl-rvectoragent",
+      "target": "../../.local/assets/desktop-spine-lvgl/gfl-rvectoragent"
+    },
+    {
+      "path": "assets/spine/gfl-yurine",
+      "target": "../../.local/assets/desktop-spine-lvgl/gfl-yurine"
+    },
+    {
+      "path": "assets/spine/rikka",
+      "target": "../../.local/assets/esp32-spine/rikka"
+    },
+    {
+      "path": "assets/spine/rikka_yurine",
+      "target": "../../.local/assets/esp32-spine/rikka_yurine"
+    },
+    {
+      "path": "assets/spine/yurine",
+      "target": "../../.local/assets/esp32-spine/yurine"
+    },
+    {
+      "path": "boards/rk3506-st7796/st7796_devpack_20261021/official",
+      "target": "../../../.local/assets/rk3506-st7796/st7796_devpack_20261021/official"
+    },
+    {
+      "path": "core/live2d/purism/testdata",
+      "target": "../../../.local/assets/rk3506-live2d/common/core/purism/testdata"
+    },
+    {
+      "path": "projects/esp32/esp32-s31-live2d/components/78__uart-uhci",
+      "target": "../../../../.local/esp32/esp32-s31-live2d/uart-uhci"
+    },
+    {
+      "path": "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/assets",
+      "target": "../../../../../.local/esp32/esp32-s31-live2d/assets"
+    },
+    {
+      "path": "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/klee_motions.h",
+      "target": "../../../../../.local/esp32/esp32-s31-live2d/klee_motions.h"
+    },
+    {
+      "path": "projects/esp32/frames/assets",
+      "target": "../../../.local/esp32/frames/assets"
+    },
+    {
+      "path": "projects/esp32/frames/components/espressif2022__esp_emote_gfx",
+      "target": "../../../../.local/esp32/frames/esp_emote_gfx"
+    },
+    {
+      "path": "projects/esp32/frames/qa",
+      "target": "../../../.local/esp32/frames/qa"
+    },
+    {
+      "path": "projects/esp32/frames/source-package",
+      "target": "../../../.local/esp32/frames/source-package"
+    },
+    {
+      "path": "projects/esp32/live2d-agent/main/assets",
+      "target": "../../../../.local/imported-assets/esp32-live2d-agent/main/assets"
+    },
+    {
+      "path": "projects/esp32/live2d-agent/sdkconfig",
+      "target": "../../../.local/imported-assets/esp32-live2d-agent/sdkconfig"
+    },
+    {
+      "path": "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/assets",
+      "target": "../../../../../.local/esp32/xiaozhi-live2d/assets"
+    },
+    {
+      "path": "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/klee_motions.h",
+      "target": "../../../../../.local/esp32/xiaozhi-live2d/klee_motions.h"
+    },
+    {
+      "path": "projects/linux/rk3506-live2d/assets/resources",
+      "target": "../../../../.local/assets/rk3506-live2d/assets/resources"
+    },
+    {
+      "path": "projects/linux/rk3506-live2d/examples/esp32s3_touch_amoled_1_8_atri/main/assets",
+      "target": "../../../../../../.local/assets/rk3506-live2d/examples/esp32s3_touch_amoled_1_8_atri/main/assets"
+    },
+    {
+      "path": "projects/linux/rk3506-live2d/examples/esp32s3_touch_lcd_2_atri/main/assets",
+      "target": "../../../../../../.local/assets/rk3506-live2d/examples/esp32s3_touch_lcd_2_atri/main/assets"
+    },
+    {
+      "path": "vision/openmv/pythondemo/test.jpg",
+      "target": "../../../.local/assets/openmv/pythondemo/test.jpg"
+    },
+    {
+      "path": "vision/openmv/test.jpg",
+      "target": "../../.local/assets/openmv/build/test.jpg"
+    },
+    {
+      "path": "assets/live2d/ds-whale",
+      "target": "../../.local/assets/live2d/ds-whale"
+    },
+    {
+      "path": "assets/collections/box3-pets/klee",
+      "target": "../../../.local/esp32/xiaozhi-live2d/assets/klee"
+    },
+    {
+      "path": "assets/collections/box3-pets/atri",
+      "target": "../../../.local/assets/rk3506-live2d/assets/resources/ATRI_lvgl_512"
+    },
+    {
+      "path": "assets/collections/box3-pets/ds-whale",
+      "target": "../../../.local/assets/live2d/ds-whale"
+    },
+    {
+      "path": "assets/collections/box3-pets/yurine",
+      "target": "../../../.local/assets/esp32-spine/yurine"
+    },
+    {
+      "path": "assets/collections/box3-pets/rikka_yurine",
+      "target": "../../../.local/assets/esp32-spine/rikka_yurine"
+    },
+    {
+      "path": "assets/collections/box3-pets/beagle",
+      "target": "../../../.local/esp32/frames/source-package"
+    },
+    {
+      "path": "assets/collections/box3-pets/packages",
+      "target": "../../../.local/asset-library/box3-pets/packages"
+    },
+    {
+      "path": "assets/collections/box3-pets/Rikka_Yurine_Rig_六花皮套.zip",
+      "target": "../../../.local/references/Rikka_Yurine_Rig_六花皮套.zip"
+    },
+    {
+      "path": "assets/collections/box3-pets/rikka-preview",
+      "target": "../../../.local/asset-library/box3-pets/rikka-preview"
+    }
+  ]
+}

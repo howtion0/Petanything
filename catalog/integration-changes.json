@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "description": "导入后的有意集成修改；原始摘要仍在provenance，源码共享链接另见source-layout。",
+  "files": {
+    "experiments/desktop-spine-lvgl/CMakeLists.txt": {
+      "sha256": "d1c325e27cf16a2d7bdd60eb9aea150816c5ffc116bcc5bd0753f1e21a0d7d03",
+      "reason": "依赖与资产改用仓库内.local或显式配置，保留构建目标。"
+    },
+    "experiments/desktop-spine-lvgl/README.md": {
+      "sha256": "d3c504b76965abffae8fc0433ab04309a5c085d8f0792a395b2835d70860c561",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "experiments/desktop-spine-lvgl/VALIDATION.md": {
+      "sha256": "4207c22cc1b116791ebc74ab644f51e736ab514bed656340a97d85cd12435871",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "experiments/desktop-spine-lvgl/fetch_deps.sh": {
+      "sha256": "b07b932971ba0bdb0acf5971f01a2e55a21334f733ba0ede56dc6b4d9ccb4096",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_celestial_demo.sh": {
+      "sha256": "07f51be46849dd452c7a62e0c634944f501787cf837fd2398486cb3aaf207cc8",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_cute_demo.sh": {
+      "sha256": "7c41d250137c017276810faeac536f2bb462536fc1704347bdc888a115e3c360",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_demo.sh": {
+      "sha256": "cf358823084a87d86ef5ba02a2dbfa13a44608ebd4a0eecaf377ac950c61b574",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_gfl_demo.sh": {
+      "sha256": "d4d3511103563fb985a63f173be8c0cd12261540242b0e4024aac6e0f86699d0",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_medusa_demo.sh": {
+      "sha256": "89a4e951fabff15ab83dd64b4d7a8ad2f0f3cb21bef84cbb102c1f41118cd3bc",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_yurine_all.sh": {
+      "sha256": "7d3e932b42fed815f93aa1856b51beecc423c86230bc5abb8d914584f7afc93b",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "experiments/desktop-spine-lvgl/run_yurine_demo.sh": {
+      "sha256": "0b1eb97813fa2e6dce0fb91e38ab468234849bed4a712302db2f4f10c4f1208f",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/esp32-s31-live2d/.gitignore": {
+      "sha256": "5fa0416c4be3c281058d57ecaff1380839e604a96cac40389965fb75c982e011",
+      "reason": "隔离本地素材、依赖和生成文件；保留共享公开源码链接。"
+    },
+    "projects/esp32/esp32-s31-live2d/AGENTS.md": {
+      "sha256": "1ae4e15a0f6925592ae29bd4cfa8f9691b4f0200195f154ad9d789ec38e36261",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/esp32-s31-live2d/README.live2d.md": {
+      "sha256": "eb73c6b4d707968cbc457f6676434d1f8f295df8eca0b55c73332f2aba4cc881",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/esp32-s31-live2d/build-live2d.sh": {
+      "sha256": "24b226ab103e9612c65933ade3797903937f0dd4d10aab2e56885192bcd788c1",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/esp32-s31-live2d/idf.sh": {
+      "sha256": "34f6a80b57530091900e3cea37ee8a950cdcb336621df92964bb58447c127501",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/esp32-s31-live2d/sdkconfig.defaults.esp32s31": {
+      "sha256": "12fbc39ec3077667ef09844a59c396e5f0e553916a120757e4a83552b2436e47",
+      "reason": "将S31本板分区和板型从芯片默认值移入本板配置，保留有效值。"
+    },
+    "projects/esp32/esp32-s31-live2d/live2d_components/THIRD_PARTY.md": {
+      "sha256": "aa92a35859c72be11728790bd81a3c496d3da6814fbeddd01281ec4f9dcc2c9a",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/idf_component.yml": {
+      "sha256": "3b4929489d6fefe951c575aa3c3621558880082e3c4a8c132aecca6a4b31fbfc",
+      "reason": "固定导入依赖版本；显式引用提取的本地组件及必要补丁。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/boards/espressif/esp32-s31-cb-v1-1-live2d/README.md": {
+      "sha256": "72010664d016306505dfc211fa01aeb2521a987ed5784dc4637515381da07e55",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/boards/espressif/esp32-s31-cb-v1-1-live2d/config.json": {
+      "sha256": "86f6658082b05b572e7ba94ca6ca31aa8cf1b6848a412df7c19fa86280b1ffa3",
+      "reason": "将S31本板分区和板型从芯片默认值移入本板配置，保留有效值。"
+    },
+    "projects/esp32/frames/.gitignore": {
+      "sha256": "a83c904cb30f4bc0984e65ea5a7e678bd6329d2a7ecfc6693f1f7a90165d91c2",
+      "reason": "隔离本地素材、依赖和生成文件；保留共享公开源码链接。"
+    },
+    "projects/esp32/frames/AI_HANDOFF.md": {
+      "sha256": "e37ac0470791d57371e5d233f567ff8641da26a829dcbd32effecac07a3a2646",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/frames/idf.sh": {
+      "sha256": "f796dedc91a3d16288f963843f0bb9af5eef8850c717d3e3a74bbd47b23f7995",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/frames/tools/build_eaf.py": {
+      "sha256": "09a1ffc8c4b7f66da6732bca058bcd2e138afee8d6704955028d60606978cb97",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/frames/tools/validate_project.py": {
+      "sha256": "71ad63e603d648b2dd01428e32ebac257db9f38f4ae3f8a8edaa7705e5f78877",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/frames/main/idf_component.yml": {
+      "sha256": "b264e74057050cecae99db6f65ff94ff62ee8f4a7e4b2590772c5c304b85236f",
+      "reason": "固定导入依赖版本；显式引用提取的本地组件及必要补丁。"
+    },
+    "projects/esp32/spine/README.md": {
+      "sha256": "c1ea02d5ceaebbd7a7268d521dc2047fa1a92f8403c5368d8aef1900e41a696f",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/MANIFEST.md": {
+      "sha256": "935eabf2c61de93da593dbbb28c9bfe124fc4acd26613e9cc769eb6bd3a959a1",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/PROJECT_STATUS.md": {
+      "sha256": "286a6f3f0b5c3ae525edf7e8cc940416c3d0627375e3858d43971ae690b5c09b",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/VALIDATION.md": {
+      "sha256": "a7607ff3db8c9baf6a7a63e5f0a486497a67dc99f5412e2af3dbd2f65f987b8d",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/THIRD_PARTY_NOTICES.md": {
+      "sha256": "e4d993ca6b177d448528d61bf83578e88d822a70a89883c3cec057483f7efc99",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/idf.sh": {
+      "sha256": "233fe277f2b9ef3d6d467f1b934ae5dbc579e15d54b12b6b07e039d84b4650d7",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/spine/ports/esp-idf/components/openspine/CMakeLists.txt": {
+      "sha256": "e03c2a6dc1e4f15d5d8a0c8782150175e03ea9de841a21a51ea6a2666bd05b25",
+      "reason": "依赖与资产改用仓库内.local或显式配置，保留构建目标。"
+    },
+    "projects/esp32/spine/main/CMakeLists.txt": {
+      "sha256": "0d9224ab16e4613fb17edd920321ef788f86c499731d4a28441efd2e620b8ed2",
+      "reason": "依赖与资产改用仓库内.local或显式配置，保留构建目标。"
+    },
+    "projects/esp32/spine/examples/desktop/main.c": {
+      "sha256": "c47bd2fe7b40b412d205003f50abf431c3423b39ee2497ff3b9a23c8e888a959",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/cmake/openspine-sources.cmake": {
+      "sha256": "b7a3de7a19c362c3b7e6b2d7ab4a5c34ebf8c11dbbfff06637de9776307160c1",
+      "reason": "依赖与资产改用仓库内.local或显式配置，保留构建目标。"
+    },
+    "projects/esp32/spine/docs/BUILDING.md": {
+      "sha256": "a246746267b1c5a3e5d7b0ed0b6f59170660061e00a1a782b305e38ad41229a0",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/docs/assets/pipeline.md": {
+      "sha256": "31c7bd117b04f07498b673861a21979c7de7911b115122986c07dfc41b9dc30b",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/spine/scripts/package_sdk.py": {
+      "sha256": "ab10a0ffdc9b6e564111ff88a9a8ed548fb7fb3ca9db6e9df0f85ea36a78aaf2",
+      "reason": "只打包源码与文档，排除本地模型、独立运行时和缓存。"
+    },
+    "projects/esp32/spine/tools/apply_cute_head.py": {
+      "sha256": "78ef88090b5af4c9afe8017580ab16767dbc2c324541c745338b5c80dff3ad0a",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/apply_anime_head.py": {
+      "sha256": "eb6916e823471c1128515e0d776f932078555857a59b5db776d5e8b27af33427",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/build_rikka_reskin.py": {
+      "sha256": "f56270f2aa3ec884d8a7e121f67520a1fe5d503996520f2e10248ea01724019d",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/apply_body_derived_face.py": {
+      "sha256": "567ab1361c41716d616cb9b19229a86f6745c811d2cb30658763db054d0bcf8e",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/pack_yurine.py": {
+      "sha256": "755f02c3594584859612a986098f15ef9849c38ce98e016058c8f924a1764b99",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/prepare_reskin.py": {
+      "sha256": "3157c4a815fd0adf968efe4d2bcdaec18f7a79b3dfa68fe8a777a70503674462",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/inspect_rig.c": {
+      "sha256": "afead5ce91a767a55f98baa79b9d382be370d0f7c151f67e7aa7f94c1097cc26",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/spine21_to_json.py": {
+      "sha256": "f34779a9f52f5aaf8c150e6c9d4f6918819c89c6bff7d3bba3e45dd7c111882d",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/build_rikka.py": {
+      "sha256": "a77df9d473fd67c2f7b1b7e7eb5487f4c3da70fa3e1c5e7b9b65e80769341ca8",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/spine/tools/apply_mesh_face.py": {
+      "sha256": "b48d31c40c6687fd145a631bde2459cd0966295847d9fb1d50c92682a38d9687",
+      "reason": "素材与依赖访问改为整理后的路径或显式配置；不改渲染算法和板级参数。"
+    },
+    "projects/esp32/xiaozhi-live2d/.gitignore": {
+      "sha256": "543a22881804437fa33f983d7689e80c882170fa07602cf27b8d7bd35ee90e08",
+      "reason": "隔离本地素材、依赖和生成文件；保留共享公开源码链接。"
+    },
+    "projects/esp32/xiaozhi-live2d/AGENTS.md": {
+      "sha256": "1ae4e15a0f6925592ae29bd4cfa8f9691b4f0200195f154ad9d789ec38e36261",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/xiaozhi-live2d/README.live2d.md": {
+      "sha256": "eb73c6b4d707968cbc457f6676434d1f8f295df8eca0b55c73332f2aba4cc881",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/xiaozhi-live2d/build-live2d.sh": {
+      "sha256": "5101646bb0c879526288b9e20de52af173093c085dec1fa3508d7d05aaec9017",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/xiaozhi-live2d/idf.sh": {
+      "sha256": "568e526f3f292733c777f49778154add7c26fd247965119c74c5a8d6bd346ad8",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "projects/esp32/xiaozhi-live2d/live2d_components/THIRD_PARTY.md": {
+      "sha256": "aa92a35859c72be11728790bd81a3c496d3da6814fbeddd01281ec4f9dcc2c9a",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/idf_component.yml": {
+      "sha256": "e7302ea6e20edcb4c273b0fd662b0f02b980f1ca83d524091b1f24ce836c67c2",
+      "reason": "固定导入依赖版本；显式引用提取的本地组件及必要补丁。"
+    },
+    "projects/linux/rk3506-live2d/.gitignore": {
+      "sha256": "2c457622cada77bec58a6e56d6fac9ac18adbf7c83f6c0577e0e09b2442f74d5",
+      "reason": "隔离本地素材、依赖和生成文件；保留共享公开源码链接。"
+    },
+    "projects/linux/rk3506-live2d/scripts/esp-idf/README.md": {
+      "sha256": "a8d74a64f4bbbffc8ec86202aa0c760a91f8fbb8463fb4751bfc7219df9d0c59",
+      "reason": "更新整理版路径、来源、实际状态、构建说明与许可边界。"
+    },
+    "projects/linux/rk3506-live2d/scripts/esp-idf/export.sh": {
+      "sha256": "eaf6b6aa819267e80c3ae06f0b348de1d8737416aa60a853f3c40a9e7daa318d",
+      "reason": "工具链改用显式环境，移除个人固定路径；适配本地依赖或补丁检查。"
+    },
+    "vision/openmv/.gitignore": {
+      "sha256": "9950995dca7080f0063b3bdfa9ddee59ef76d7539dcd0dde05e3e0731d90f01f",
+      "reason": "将原样图保存在.local，忽略相对资产链接；源码和原CMake不改。"
+    },
+    "apps/live2d-agent-tools/.gitignore": {
+      "sha256": "45c22fada51273bca9d09426791fe971d4ba34408b54c26f71c1e7a88f3fa890",
+      "reason": "隔离依赖、原MCP配置与历史音频实验产物。"
+    },
+    "projects/esp32/live2d-agent/.gitignore": {
+      "sha256": "19f0a5c34c57323be9c9a506847a185f006dadb984210ce06201d3790321ccdc",
+      "reason": "隔离本地模型、SDK配置、构建产物和生成依赖锁。"
+    },
+    "projects/esp32/live2d-agent/components/gateway_wifi/Kconfig": {
+      "sha256": "9c0ae5fbd4149a26559f742d4f96ce4c6feebd7b610285088ceea06f0ea5dcb7",
+      "reason": "清除原Wi-Fi密码默认值；原始版本保留在本地ZIP。"
+    },
+    "projects/esp32/live2d-agent/docs/WIFI_MQTT_GATEWAY_CONSTRUCTION.zh.md": {
+      "sha256": "485eef7bce64b0a4832a60c06f4fa7965858d32051d591bc06af538178f52361",
+      "reason": "实际Wi-Fi密码替换为SET_LOCALLY；不改协议和连接实现。"
+    },
+    "projects/esp32/live2d-agent/sdkconfig.defaults": {
+      "sha256": "c759431bff202d8db42b7fb3106d955bf369cc03c0ce0607fd169f0c86cb6381",
+      "reason": "实际Wi-Fi密码替换为SET_LOCALLY；本机原配置在.local。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/Kconfig.projbuild": {
+      "sha256": "70a08e29fa5717164cd65a32edccd6e3c1fbf01ec9ef9fd298b992f392e045db",
+      "reason": "保留既有 BOX3 资源入口；新增可选内置 Spine 开关，三模型双固件槽配置禁用嵌入模型，改从资源分区加载。 2026-11-05 增加 BOX3 双击触发有限时 AirPods 广播的可选开关。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/application.cc": {
+      "sha256": "8c3592339a352a8349dd2568c071da7d3bb2ef93465cac62edeb02554df58b20",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/application.h": {
+      "sha256": "271b44fa88242a6375e1ecc2db7d87c37134421b967585a4aa60b11b9a36d7cf",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/audio/audio_service.cc": {
+      "sha256": "04b2cc4222d4d858062d74e3969be16650e5b036bc6ff276b03f5fc665ea0c95",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/audio/audio_service.h": {
+      "sha256": "f2d88f80873272c1fcd7dc6f7708a08e319d53294108e4393bed25db4b1c15ff",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/Kconfig.projbuild": {
+      "sha256": "b855ab282280267cebd4d9eba3ab9ce07e8c2a6f2a7aafbedd7aec3e725387bf",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/application.cc": {
+      "sha256": "8c3592339a352a8349dd2568c071da7d3bb2ef93465cac62edeb02554df58b20",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/application.h": {
+      "sha256": "271b44fa88242a6375e1ecc2db7d87c37134421b967585a4aa60b11b9a36d7cf",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/audio/audio_service.cc": {
+      "sha256": "04b2cc4222d4d858062d74e3969be16650e5b036bc6ff276b03f5fc665ea0c95",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/audio/audio_service.h": {
+      "sha256": "f2d88f80873272c1fcd7dc6f7708a08e319d53294108e4393bed25db4b1c15ff",
+      "reason": "BOX3移植：会话/嘴型使用独立功能开关，保留V1默认启用、S31默认关闭；V1工程新增BOX3独立板型与显示适配入口。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/CMakeLists.txt": {
+      "sha256": "edaa129d5e0b000c93b5c13bb846a5ea13d93771958480a0a6cb69710a5ef267",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/xiaozhi-live2d/INTEGRATION.md": {
+      "sha256": "bd04eb3b90f2e83bb5a7e61597e23e78718d6237d3d3cbe844923bfb585dde4f",
+      "reason": "新增BOX3独立移植记录入口；V1历史结果不推广到新板。；用户要求根平台目录改名 esp-bsp，仅同步仓库路径，SDK 内部 esp-idf 名称保留。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/display/lcd_display.h": {
+      "sha256": "e81810fb1f4c1d6b7ca7cf1ccb14bd509aa72365676d98d9841f9dddc4337d5a",
+      "reason": "BOX3实板出现IDLE1看门狗告警；SPI显示支持显式任务核配置，默认仍为原core1，BOX3指定core0。"
+    },
+    "projects/esp32/xiaozhi-live2d/main/display/lcd_display.cc": {
+      "sha256": "9ea4527db583db17be5a7f7a687069afbf1b32302321250e699094d2c9eafa6c",
+      "reason": "BOX3实板出现IDLE1看门狗告警；SPI显示支持显式任务核配置，默认仍为原core1，BOX3指定core0。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/display/lcd_display.h": {
+      "sha256": "e81810fb1f4c1d6b7ca7cf1ccb14bd509aa72365676d98d9841f9dddc4337d5a",
+      "reason": "BOX3实板出现IDLE1看门狗告警；SPI显示支持显式任务核配置，默认仍为原core1，BOX3指定core0。"
+    },
+    "projects/esp32/esp32-s31-live2d/main/display/lcd_display.cc": {
+      "sha256": "9ea4527db583db17be5a7f7a687069afbf1b32302321250e699094d2c9eafa6c",
+      "reason": "BOX3实板出现IDLE1看门狗告警；SPI显示支持显式任务核配置，默认仍为原core1，BOX3指定core0。"
+    },
+    "projects/esp32/esp32-s31-live2d/live2d_components/openlive2d_renderer/include/openlive2d/renderers/lvgl_renderer.h": {
+      "sha256": "9a2647870dbf74d161028582c7fca02a1135d14c72b78049714f2f073c8aa82c",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/esp32-s31-live2d/live2d_components/openlive2d_renderer/src/lvgl_renderer.c": {
+      "sha256": "80ccb54f4535afdd5979e83d0723f411e916fed918aa78fcfb310c5cc6e6dbb1",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/spine/include/openspine/openspine.h": {
+      "sha256": "9faf473c0d237f71ddd8a851e4472af4fc6aecaecbb9a05d70b7ef7a3f48530b",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/spine/common/runtime/player.c": {
+      "sha256": "aac0bbad72fa1625d76e7d7aaa2c77dea48f0e58e6b1a737b75cacea2ae77106",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/xiaozhi-live2d/CMakeLists.txt": {
+      "sha256": "1f60604f3e0e7d3b920ce8e8f0dd162805ce6f3a383cd8317d3abe09744d85c7",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。；根 ESP 目录按用户要求更名 esp-bsp，保持 SDK 内部组件路径。"
+    },
+    "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/CMakeLists.txt": {
+      "sha256": "555a9af8423d3c343834f388209aee73905db0e515048625b3ff7dd2e14117a3",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/atri_runtime.c": {
+      "sha256": "3bdb17973dd0f36da0c4996a5d11cf20f13efa14aa74f8bb62bab8b576a476ed",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/include/atri_runtime.h": {
+      "sha256": "fdc420a95145cab011f5f6b574ee7813fc7bd77a8c1c4317e51ae8230459235c",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/xiaozhi-live2d/live2d_components/openlive2d_renderer/include/openlive2d/renderers/lvgl_renderer.h": {
+      "sha256": "9a2647870dbf74d161028582c7fca02a1135d14c72b78049714f2f073c8aa82c",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "projects/esp32/xiaozhi-live2d/live2d_components/openlive2d_renderer/src/lvgl_renderer.c": {
+      "sha256": "80ccb54f4535afdd5979e83d0723f411e916fed918aa78fcfb310c5cc6e6dbb1",
+      "reason": "2026-10-28 用户追加BOX3三后端/模型与背景OTA；独立构建、外部Live2D资源、多纹理分派及Spine叠画API，原入口保留。详见BOX3_RESOURCES.md；不修改导入时provenance。"
+    },
+    "ports/esp-bsp/pet_assets/pet_resources.cc": {
+      "sha256": "129b033f84126ff5d87e53df9872431ac9426d35f028a7593dd3a906d065377c",
+      "reason": "2026-10-30 用户追加按钮轮换三类宠物；仅BOX3资源入口双击BOOT，内置小Rikka复用原分区，渲染任务负责切换/恢复，按钮与OTA互斥。验证边界见BOX3_RESOURCES.md；本轮不烧录。"
+    },
+    "ports/esp-bsp/pet_assets/include/pet_resources.h": {
+      "sha256": "8ae5c930e38cf0e2f1012338584f30a632c3151b32e4bd4fb07feede330df7c4",
+      "reason": "2026-10-30 用户追加按钮轮换三类宠物；仅BOX3资源入口双击BOOT，内置小Rikka复用原分区，渲染任务负责切换/恢复，按钮与OTA互斥。验证边界见BOX3_RESOURCES.md；本轮不烧录。"
+    },
+    "ports/esp-bsp/pet_assets/include/pet_selection.h": {
+      "sha256": "2c1e3a36b51d21e6fe3d418b3facd8a23532e6c8cd2ecd2a1c909ccc1fcb08d8",
+      "reason": "2026-10-30 用户追加按钮轮换三类宠物；仅BOX3资源入口双击BOOT，内置小Rikka复用原分区，渲染任务负责切换/恢复，按钮与OTA互斥。验证边界见BOX3_RESOURCES.md；本轮不烧录。"
+    },
+    "ports/esp-bsp/pet_assets/CMakeLists.txt": {
+      "sha256": "9a0fb627b1313d410920354130fc942307cc5fbe476048f242f6c1498df84bb3",
+      "reason": "保留内置百合铃和原 IDF 依赖；直接引用从旧 include 逐字节提取的 core/resources 与 core/picture，旧头文件路径保留兼容链接。"
+    },
+    "link/xiaozhi/boards/alientek/atk-dnesp32s3-box3-live2d/atk_box3_live2d.cc": {
+      "sha256": "11fffd5493d764d9c64db6aebdcda1074dc2ed4ba866ad6d0b49e79d9d53e732",
+      "reason": "2026-10-30 用户追加按钮轮换三类宠物；仅BOX3资源入口双击BOOT，内置小Rikka复用原分区，渲染任务负责切换/恢复，按钮与OTA互斥。验证边界见BOX3_RESOURCES.md；本轮不烧录。"
+    },
+    "link/xiaozhi/display/pet_live2d_display.cc": {
+      "sha256": "dfb7f99e01193e4b41248e008b74db6e14da62f1da23f34d86a0a48f1baa032a",
+      "reason": "2026-10-30 用户追加按钮轮换三类宠物；仅BOX3资源入口双击BOOT，内置小Rikka复用原分区，渲染任务负责切换/恢复，按钮与OTA互斥。验证边界见BOX3_RESOURCES.md；本轮不烧录。"
+    },
+    "tools/pet_asset_pack.py": {
+      "sha256": "ffa104795a4f251aac3ac08e9c795dc532f8806ae53fc8b78e0caf7f84abe6d2",
+      "reason": "2026-10-30 用户指定将按钮版内置Spine由小Rikka换为花园百合铃；复用已有Spine2.1离线转换器，按binary32等值压缩JSON数值文本，保留原1024x128纹理与8动作，不修改原素材。"
+    },
+    "apps/live2d-agent-tools/docs/HANDOFF.zh.md": {
+      "sha256": "fe4beb61abc63028821e96b75d300ab780f0e626d6b33ccb4d3fec282a4d5387",
+      "reason": "首次 GitHub 发布前，将旧文档中的 Wi-Fi 密码示例替换为 SET_LOCALLY；原始摘要不变。"
+    },
+    "apps/live2d-agent-tools/docs/WIFI_MQTT_GATEWAY_CONSTRUCTION.zh.md": {
+      "sha256": "314b6cb6a4871e01fbe97c637623052d2139ac588a0d76c0aa2d600587dcfcd5",
+      "reason": "首次 GitHub 发布前，将旧文档中的 Wi-Fi 密码示例替换为 SET_LOCALLY；原始摘要不变。"
+    },
+    "apps/live2d-agent-tools/docs/WIFI_MQTT_TO_ESP32.zh.md": {
+      "sha256": "e869a9031f466674c17f2b53697334da5d42d0fb9123e9e520b61110672b4963",
+      "reason": "首次 GitHub 发布前，将旧文档中的 Wi-Fi 密码示例替换为 SET_LOCALLY；原始摘要不变。"
+    },
+    "projects/esp32/live2d-agent/docs/WIFI_MQTT_TO_ESP32.zh.md": {
+      "sha256": "7bb2f162fe94da8681e14ee3223d39effbf4db79c4a374971377c183710e3e84",
+      "reason": "首次 GitHub 发布前，将旧文档中的 Wi-Fi 密码示例替换为 SET_LOCALLY；原始摘要不变。"
+    }
+  }
+}

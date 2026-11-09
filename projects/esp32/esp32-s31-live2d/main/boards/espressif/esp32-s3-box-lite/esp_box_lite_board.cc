@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp32-s3-box-lite/esp_box_lite_board.cc

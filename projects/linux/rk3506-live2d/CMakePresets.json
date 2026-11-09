@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "linux-x86_64-opengl_sdl",
+      "displayName": "linux-x86_64 opengl_sdl",
+      "description": "Reference Linux x86_64 OpenGL target.",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-x86_64/opengl_sdl",
+      "cacheVariables": {
+        "OPENLIVE2D_BOARD": "linux-x86_64",
+        "OPENLIVE2D_BOARD_VARIANT": "opengl_sdl",
+        "OPENLIVE2D_CORE": "purism",
+        "OPENLIVE2D_RENDERER": "opengl",
+        "OPENLIVE2D_DISPLAY": "sdl",
+        "OPENLIVE2D_PORT": "linux",
+        "OPENLIVE2D_BUILD_LINUX_OPENGL": "ON",
+        "OPENLIVE2D_BUILD_TOOLS": "ON",
+        "CSM_MINIMUM_DEMO": "ON"
+      }
+    },
+    {
+      "name": "linux-x86_64-lvgl_headless",
+      "displayName": "linux-x86_64 lvgl_headless",
+      "description": "Headless LVGL display validation target.",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-x86_64/lvgl_headless",
+      "cacheVariables": {
+        "OPENLIVE2D_BOARD": "linux-x86_64",
+        "OPENLIVE2D_BOARD_VARIANT": "lvgl_headless",
+        "OPENLIVE2D_CORE": "purism",
+        "OPENLIVE2D_RENDERER": "lvgl",
+        "OPENLIVE2D_DISPLAY": "lvgl",
+        "OPENLIVE2D_PORT": "linux",
+        "OPENLIVE2D_BUILD_LINUX_OPENGL": "OFF",
+        "OPENLIVE2D_BUILD_LINUX_LVGL_HEADLESS": "ON",
+        "OPENLIVE2D_BUILD_TOOLS": "ON",
+        "CSM_MINIMUM_DEMO": "ON"
+      }
+    },
+    {
+      "name": "linux-x86_64-lvgl_x11",
+      "displayName": "linux-x86_64 lvgl_x11",
+      "description": "Visible LVGL X11 validation target.",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-x86_64/lvgl_x11",
+      "cacheVariables": {
+        "OPENLIVE2D_BOARD": "linux-x86_64",
+        "OPENLIVE2D_BOARD_VARIANT": "lvgl_x11",
+        "OPENLIVE2D_CORE": "purism",
+        "OPENLIVE2D_RENDERER": "lvgl",
+        "OPENLIVE2D_DISPLAY": "lvgl",
+        "OPENLIVE2D_PORT": "linux",
+        "OPENLIVE2D_BUILD_LINUX_OPENGL": "OFF",
+        "OPENLIVE2D_BUILD_LINUX_LVGL_HEADLESS": "OFF",
+        "OPENLIVE2D_BUILD_LINUX_LVGL_X11": "ON",
+        "OPENLIVE2D_BUILD_TOOLS": "ON",
+        "CSM_MINIMUM_DEMO": "ON"
+      }
+    },
+    {
+      "name": "linux-x86_64-lvgl_x11_esp32_sim",
+      "displayName": "linux-x86_64 lvgl_x11_esp32_sim",
+      "description": "Visible LVGL X11 ESP32 round-screen simulation target.",
+      "generator": "Unix Makefiles",
+      "binaryDir": "${sourceDir}/build/linux-x86_64/lvgl_x11_esp32_sim",
+      "cacheVariables": {
+        "OPENLIVE2D_BOARD": "linux-x86_64",
+        "OPENLIVE2D_BOARD_VARIANT": "lvgl_x11_esp32_sim",
+        "OPENLIVE2D_CORE": "purism",
+        "OPENLIVE2D_RENDERER": "lvgl",
+        "OPENLIVE2D_DISPLAY": "lvgl",
+        "OPENLIVE2D_PORT": "linux",
+        "OPENLIVE2D_BUILD_LINUX_OPENGL": "OFF",
+        "OPENLIVE2D_BUILD_LINUX_LVGL_HEADLESS": "OFF",
+        "OPENLIVE2D_BUILD_LINUX_LVGL_X11": "OFF",
+        "OPENLIVE2D_BUILD_LINUX_LVGL_X11_ESP32_SIM": "ON",
+        "OPENLIVE2D_BUILD_TOOLS": "ON",
+        "CSM_MINIMUM_DEMO": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "linux-x86_64-opengl_sdl",
+      "configurePreset": "linux-x86_64-opengl_sdl",
+      "jobs": 2
+    },
+    {
+      "name": "linux-x86_64-lvgl_headless",
+      "configurePreset": "linux-x86_64-lvgl_headless",
+      "jobs": 2
+    },
+    {
+      "name": "linux-x86_64-lvgl_x11",
+      "configurePreset": "linux-x86_64-lvgl_x11",
+      "jobs": 2
+    },
+    {
+      "name": "linux-x86_64-lvgl_x11_esp32_sim",
+      "configurePreset": "linux-x86_64-lvgl_x11_esp32_sim",
+      "jobs": 2
+    }
+  ]
+}

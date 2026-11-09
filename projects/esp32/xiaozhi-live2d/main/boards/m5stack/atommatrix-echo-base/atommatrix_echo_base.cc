@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/atommatrix-echo-base/atommatrix_echo_base.cc

@@ -1,0 +1,32 @@
+cmake_minimum_required(VERSION 3.16)
+project(PetAnythingCore LANGUAGES C)
+set(CMAKE_C_STANDARD 99)
+option(PA_BUILD_TESTS "Build host core tests (disable for BSP library integration)" ON)
+if(PA_BUILD_TESTS)
+  enable_testing()
+endif()
+
+# The frame timing/model module is used by the actual ESP32 EAF application.
+add_library(petanything_frames_model STATIC picture/pet_model.c)
+target_include_directories(petanything_frames_model PUBLIC picture)
+if(PA_BUILD_TESTS)
+  add_executable(frames_contract tests/frames_contract.c)
+  target_link_libraries(frames_contract PRIVATE petanything_frames_model)
+  add_test(NAME frames_contract COMMAND frames_contract)
+endif()
+
+add_subdirectory(resources)
+add_library(petanything_picture INTERFACE)
+target_include_directories(petanything_picture INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/picture")
+target_compile_features(petanything_picture INTERFACE cxx_std_17)
+
+option(PA_BUILD_LIVE2D "Build the shared Purism core (no model needed)" ON)
+option(PA_BUILD_SPINE "Build OpenSpine with a locally restored Spine runtime" OFF)
+if(PA_BUILD_LIVE2D)
+  add_subdirectory(live2d/purism)
+endif()
+if(PA_BUILD_SPINE)
+  set(OPENSPINE_LIBRARY_ONLY ON CACHE BOOL "" FORCE)
+  add_subdirectory(../projects/esp32/spine "${CMAKE_BINARY_DIR}/spine")
+endif()
+

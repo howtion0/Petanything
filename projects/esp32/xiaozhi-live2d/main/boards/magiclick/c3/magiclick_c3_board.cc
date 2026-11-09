@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/magiclick/c3/magiclick_c3_board.cc

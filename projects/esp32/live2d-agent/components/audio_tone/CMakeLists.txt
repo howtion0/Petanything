@@ -1,0 +1,13 @@
+idf_component_register(
+  SRCS
+    "audio_tone.c"
+  INCLUDE_DIRS
+    "include"
+  REQUIRES
+    es8311
+    esp_driver_gpio
+    esp_driver_i2s
+    esp_timer
+    freertos
+    openlive2d_board_touch_amoled_1_8
+)

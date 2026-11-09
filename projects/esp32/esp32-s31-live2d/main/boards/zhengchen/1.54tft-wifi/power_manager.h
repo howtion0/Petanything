@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/zhengchen/1.54tft-wifi/power_manager.h

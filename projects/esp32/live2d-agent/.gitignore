@@ -1,0 +1,21 @@
+build/
+build_nogit/
+build_wireless/
+managed_components/
+sdkconfig.old
+*.log
+*.tmp
+__pycache__/
+**/.component_hash
+
+# PetAnything integration
+main/assets
+sdkconfig
+node_modules/
+dist/
+.env
+.mcp.json
+TALKMCP/.mcp.json
+experiments/audio-flow/
+
+/dependencies.lock

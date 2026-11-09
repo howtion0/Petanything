@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/rymcu/bigsmart/config.h

@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/lilygo/t-cameraplus-s3/pin_config.h

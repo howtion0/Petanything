@@ -1,0 +1,162 @@
+:root {
+  --ink: #4e3c2d;
+  --muted: #7e6b55;
+  --paper: #fff8dd;
+  --panel: #fff2bd;
+  --green-dark: #4f9f5e;
+  --shadow: rgba(96, 70, 34, .18);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: ui-rounded, "Hiragino Maru Gothic ProN", "Nunito", system-ui, sans-serif;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.26) 1px, transparent 1px),
+    linear-gradient(rgba(255,255,255,.22) 1px, transparent 1px),
+    #bfe7c0;
+  background-size: 22px 22px;
+}
+button, input, select { font: inherit; }
+button {
+  border: 2px solid #6f573d;
+  color: var(--ink);
+  background: #ffe58b;
+  border-radius: 8px;
+  padding: 9px 13px;
+  box-shadow: 0 3px 0 #b98d42;
+  cursor: pointer;
+}
+button:active { transform: translateY(2px); box-shadow: 0 1px 0 #b98d42; }
+.app-shell {
+  display: grid;
+  grid-template-columns: minmax(320px, 420px) 1fr;
+  gap: 14px;
+  min-height: 100vh;
+  padding: 14px;
+  align-items: start;
+}
+.preview-pane, .editor-pane {
+  border: 2px solid rgba(87, 66, 42, .35);
+  border-radius: 8px;
+  background: rgba(255, 248, 221, .92);
+  box-shadow: 0 10px 24px var(--shadow);
+}
+.preview-pane {
+  position: sticky;
+  top: 14px;
+  display: grid;
+  grid-template-rows: auto minmax(360px, 1fr) auto;
+  gap: 12px;
+  height: calc(100vh - 28px);
+  padding: 14px;
+}
+.brand-row, .toolbar, .panel-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: 26px; letter-spacing: 0; }
+h2 { font-size: 17px; }
+.brand-row p { color: var(--muted); font-size: 14px; }
+.leaf-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 64px;
+  min-height: 38px;
+  border-radius: 8px;
+  color: white;
+  background: var(--green-dark);
+  font-weight: 800;
+}
+.preview-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 430px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(#b9edf7 0 54%, #97d987 54% 100%);
+  border: 2px solid rgba(87, 66, 42, .3);
+}
+.avatar { position: relative; width: 230px; height: 360px; transform-origin: 50% 70%; }
+.hair-back {
+  position: absolute; left: 42px; top: 58px; width: 146px; height: 150px;
+  border-radius: 8px 8px 55px 55px; background: #2f5364;
+}
+.body { position: absolute; left: 55px; top: 198px; width: 120px; height: 120px; transform-origin: 50% 18%; }
+.neck { position: absolute; left: 47px; top: -9px; width: 28px; height: 30px; background: #f3c6aa; border-radius: 8px; }
+.torso {
+  position: absolute; left: 25px; top: 10px; width: 74px; height: 100px;
+  border: 3px solid #6f573d; border-radius: 8px; background: #7cc7da;
+}
+.arm { position: absolute; top: 18px; width: 32px; height: 104px; transform-origin: 50% 10%; }
+.arm span {
+  display: block; width: 22px; height: 98px; margin: 0 auto;
+  border: 3px solid #6f573d; border-radius: 8px; background: #f3c6aa;
+}
+.left-arm { left: 0; }
+.right-arm { right: 0; }
+.head {
+  position: absolute; left: 45px; top: 70px; width: 140px; height: 132px;
+  border: 3px solid #6f573d; border-radius: 8px 8px 48px 48px;
+  background: #f3c6aa; transform-origin: 50% 78%;
+}
+.bangs {
+  position: absolute; left: 10px; top: -14px; width: 120px; height: 45px;
+  border-radius: 8px 8px 24px 24px; background: #365f73;
+}
+.eye { position: absolute; top: 60px; width: 18px; height: 24px; border-radius: 8px; background: #26323a; }
+.left-eye { left: 38px; }
+.right-eye { right: 38px; }
+.brow { position: absolute; top: 45px; width: 28px; height: 5px; border-radius: 8px; background: #26323a; }
+.left-brow { left: 33px; }
+.right-brow { right: 33px; }
+.mouth {
+  position: absolute; left: 59px; top: 93px; width: 24px; height: 8px;
+  border: 3px solid #6f573d; border-top: 0; border-radius: 0 0 8px 8px; background: #d87382;
+}
+.cheek { position: absolute; top: 86px; width: 20px; height: 10px; border-radius: 8px; background: rgba(239, 128, 147, .5); opacity: 0; }
+.left-cheek { left: 19px; }
+.right-cheek { right: 19px; }
+.control-card, .keyframe-panel, .quick-composer {
+  background: var(--panel); border: 2px solid rgba(87, 66, 42, .28); border-radius: 8px; padding: 12px;
+}
+.transport { display: flex; gap: 8px; margin-bottom: 12px; }
+.transport button:first-child, .transport button:nth-child(2) { width: 44px; padding-inline: 0; }
+.timeline-label { display: grid; gap: 8px; }
+input[type="range"] { width: 100%; accent-color: var(--green-dark); }
+.editor-pane { min-width: 0; padding: 14px; overflow: auto; }
+.toolbar { align-items: end; margin-bottom: 12px; }
+.field-group { display: grid; grid-template-columns: minmax(180px, 1.1fr) 120px minmax(220px, .9fr); gap: 10px; flex: 1; }
+label { display: grid; gap: 5px; font-size: 13px; font-weight: 800; }
+input, select {
+  width: 100%; border: 2px solid rgba(87, 66, 42, .45); border-radius: 8px;
+  background: #fffdf1; color: var(--ink); padding: 9px 10px;
+}
+.toolbar-actions, .quick-composer { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick-composer { margin-bottom: 12px; }
+.quick-composer button { background: #c7edb5; box-shadow: 0 3px 0 #70a95c; }
+.slider-board { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 10px; }
+.slider-tile {
+  display: grid; gap: 7px; min-height: 84px; padding: 10px;
+  border: 2px solid rgba(87, 66, 42, .24); border-radius: 8px; background: rgba(255, 253, 241, .86);
+}
+.slider-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.slider-head strong { overflow: hidden; font-size: 14px; text-overflow: ellipsis; white-space: nowrap; }
+.slider-head code { color: var(--muted); font-size: 12px; }
+.slider-row { display: grid; grid-template-columns: 1fr 66px; gap: 8px; align-items: center; }
+.slider-row input[type="number"] { padding: 6px; font-size: 13px; }
+.range-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 11px; }
+.keyframe-panel { margin-top: 12px; }
+.keyframe-list { display: grid; gap: 8px; max-height: 210px; overflow: auto; }
+.key-item {
+  display: grid; grid-template-columns: 80px 1fr auto; gap: 8px; align-items: center;
+  padding: 8px; border-radius: 8px; background: #fffdf1;
+}
+.key-item small { color: var(--muted); }
+.key-item button { padding: 6px 9px; }
+@media (max-width: 960px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .preview-pane { position: static; height: auto; min-height: 620px; }
+  .toolbar { align-items: stretch; flex-direction: column; }
+  .field-group { grid-template-columns: 1fr; }
+}

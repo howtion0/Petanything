@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp-spot/esp_spot_board.cc

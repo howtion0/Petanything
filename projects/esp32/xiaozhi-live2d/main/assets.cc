@@ -1,0 +1,1 @@
+../../../../link/xiaozhi/application/assets.cc

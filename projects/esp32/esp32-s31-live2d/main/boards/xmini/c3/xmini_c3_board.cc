@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/xmini/c3/xmini_c3_board.cc

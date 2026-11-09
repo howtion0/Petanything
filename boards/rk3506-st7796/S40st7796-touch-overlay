@@ -1,0 +1,29 @@
+#!/bin/sh
+
+DTBO=/etc/st7796_touch.dtbo
+OVL=/sys/kernel/config/device-tree/overlays/st7796_touch
+
+[ -f "$DTBO" ] || exit 0
+[ -d /sys/kernel/config/device-tree/overlays ] || exit 0
+
+if [ ! -d "$OVL" ]; then
+	mkdir "$OVL" 2>/dev/null || exit 0
+	cat "$DTBO" > "$OVL/dtbo" 2>/dev/null || exit 0
+fi
+
+# Keep CTP_RST released even on images whose overlay GPIO reference is late.
+if [ ! -e /sys/class/gpio/gpio6/value ]; then
+	echo 6 > /sys/class/gpio/export 2>/dev/null || true
+fi
+if [ -e /sys/class/gpio/gpio6/direction ]; then
+	echo out > /sys/class/gpio/gpio6/direction 2>/dev/null || true
+	echo 1 > /sys/class/gpio/gpio6/value 2>/dev/null || true
+fi
+
+# The base image probes the generic touch nodes before this script runs.
+# Rebind the real FT6336-compatible node after the overlay is active.
+if [ -e /sys/bus/i2c/drivers/edt_ft5x06/unbind ]; then
+	echo 2-0038 > /sys/bus/i2c/drivers/edt_ft5x06/unbind 2>/dev/null || true
+	sleep 1
+	echo 2-0038 > /sys/bus/i2c/drivers/edt_ft5x06/bind 2>/dev/null || true
+fi

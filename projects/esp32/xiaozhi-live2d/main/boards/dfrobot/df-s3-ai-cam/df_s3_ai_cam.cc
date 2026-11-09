@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/dfrobot/df-s3-ai-cam/df_s3_ai_cam.cc

@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/bread-compact-wifi-lcd/config.h

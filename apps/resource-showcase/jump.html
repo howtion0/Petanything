@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4ebe4">
+  <title>六花跳一跳 · PetAnything</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="jump.css">
+</head>
+<body>
+  <header class="jump-header">
+    <a class="brand" href="./" aria-label="返回 PetAnything 首页"><span class="brand-icon">p<span>✳</span></span>PetAnything</a>
+    <nav><a href="./">资源橱窗</a><a class="nav-active" href="./game.html">小游戏</a></nav>
+    <span class="local-pill"><i></i>六花跳一跳</span>
+  </header>
+
+  <main class="jump-main">
+    <section class="jump-intro">
+      <div>
+        <p class="eyebrow">PET ANYTHING · MINI GAME 02</p>
+        <h1>六花，<span>跳过去！</span></h1>
+        <p class="lede">模仿小恐龙的轻量小游戏。点击、按空格或按 ↑ 跳跃，躲开前方的障碍。</p>
+      </div>
+      <a class="back-link" href="./game.html">← ATRI 接金币</a>
+    </section>
+
+    <section class="jump-shell" aria-label="六花跳一跳小游戏">
+      <div class="jump-topbar">
+        <div class="jump-stat"><span>分数</span><strong id="score">0</strong></div>
+        <div class="jump-status" id="status" role="status" aria-live="polite">正在准备六花…</div>
+        <div class="jump-stat best"><span>最高</span><strong id="best">0</strong></div>
+      </div>
+      <div class="jump-stage">
+        <canvas id="jump-canvas" width="960" height="520" aria-label="跳跃游戏区域"></canvas>
+        <canvas id="pet-canvas" width="640" height="580" aria-label="六花"></canvas>
+        <div class="ready-card" id="ready-card">
+          <span class="ready-mark">⌁</span>
+          <h2>六花准备好了</h2>
+          <p>看到障碍就跳，看看能跑多远。</p>
+          <button id="start-button" type="button" disabled>加载中…</button>
+        </div>
+      </div>
+      <div class="jump-controls"><span>空格 / ↑ / 点击跳跃</span><button id="restart-button" type="button" disabled>重新开始</button></div>
+    </section>
+
+    <section class="jump-note"><span class="note-symbol">✳</span><div><strong>六花使用百合铃骨架改版的 Spine 资源。</strong><p>角色动画在浏览器端播放，障碍和碰撞也在本机计算。点击按钮或游戏区域即可开始。</p></div></section>
+  </main>
+
+  <script src="./vendor/pixi.min.js"></script>
+  <script src="./vendor/spine21.js"></script>
+  <script src="./spine-compat.js"></script>
+  <script type="module" src="./jump.js?v=rikka-jump-3"></script>
+</body>
+</html>

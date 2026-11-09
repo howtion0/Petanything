@@ -1,0 +1,1 @@
+../../../../../../../core/live2d/purism/src/moc3.c

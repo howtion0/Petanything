@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-03",
+  "kind": "platform_port_navigation",
+  "scope": "平台目录、已有源码入口与接入缺口；不作为构建注册表或支持认证。",
+  "build_registry": "catalog/projects.json",
+  "dependency_audit": "catalog/platform-dependencies.json",
+  "ports": [
+    {
+      "id": "esp-bsp",
+      "path": "ports/esp-bsp",
+      "readme": "ports/esp-bsp/README.md",
+      "status": "existing_partial_implementation",
+      "source_paths": [
+        "ports/esp-bsp/wifi",
+        "ports/esp-bsp/pet_assets"
+      ],
+      "related_project_ids": [
+        "esp32-box3-trio",
+        "esp32-box3-pets",
+        "esp32-live2d",
+        "esp32-s31-live2d",
+        "esp32-frames",
+        "esp32-spine",
+        "esp32-live2d-agent"
+      ],
+      "limitations": [
+        "无统一 OS 适配接口",
+        "pet_assets 混合公共逻辑与 ESP 系统调用",
+        "不代表所有 ESP32 板型已经验证"
+      ],
+      "validation": {
+        "box3_host_tests": "75 unittest plus real Live2D smoke and Spine resource renders passed",
+        "box3_firmware_build": "esp32-box3-trio passed, app 3292176 bytes / 4 MiB",
+        "new_board_test": "trio flashed and full 16 MiB verified; ATRI/DS whale rendering observed; user reports Rikka stuttering/blurry, quality failed and unresolved"
+      },
+      "validation_record": "ports/validation-2026-11-03.md",
+      "sdk": "ESP-IDF"
+    },
+    {
+      "id": "linux",
+      "path": "ports/linux",
+      "readme": "ports/linux/README.md",
+      "status": "existing_source_build_integration",
+      "source_paths": [
+        "ports/linux/x11/main.c",
+        "projects/linux/rk3506-live2d/examples/linux_lvgl_x11",
+        "projects/linux/rk3506-live2d/examples/linux_lvgl_headless",
+        "boards/rk3506-st7796"
+      ],
+      "related_project_ids": [
+        "port-linux",
+        "rk3506-live2d",
+        "desktop-live2d",
+        "rk3506-st7796"
+      ],
+      "limitations": [
+        "无完整三后端与小智 Linux 宿主",
+        "文件/SD 通用资源安装未实现"
+      ],
+      "build_entry": "ports/linux/CMakeLists.txt",
+      "validation": {
+        "target_build": "not_run",
+        "target_runtime": "not_run",
+        "wrong_host_guard": "passed on macOS"
+      },
+      "validation_record": "ports/validation-2026-11-03.md"
+    },
+    {
+      "id": "macos",
+      "path": "ports/macos",
+      "readme": "ports/macos/README.md",
+      "status": "existing_source_build_integration",
+      "source_paths": [
+        "ports/common/headless/main.c",
+        "core",
+        "projects/desktop/README.md",
+        "projects/linux/rk3506-live2d/examples/linux_lvgl_headless",
+        "apps/live2d-agent-tools/apps/desktop-electron"
+      ],
+      "related_project_ids": [
+        "port-macos",
+        "core",
+        "desktop-live2d",
+        "live2d-agent-tools"
+      ],
+      "limitations": [
+        "已有 macOS 宿主验证不等于原生桌宠",
+        "无独立 macOS 三后端宿主",
+        "原生音频、BLE、应用打包与分发未完成"
+      ],
+      "build_entry": "ports/macos/CMakeLists.txt",
+      "validation": {
+        "host_build": "passed",
+        "host_tests": "3 passed with explicit local model",
+        "native_visible_app": "missing"
+      },
+      "validation_record": "ports/validation-2026-11-03.md"
+    },
+    {
+      "id": "windows",
+      "path": "ports/windows",
+      "readme": "ports/windows/README.md",
+      "status": "existing_source_build_integration",
+      "source_paths": [
+        "core",
+        "projects/desktop/README.md",
+        "apps/live2d-agent-tools/apps/desktop-electron"
+      ],
+      "related_project_ids": [
+        "port-windows-core",
+        "core",
+        "desktop-live2d",
+        "live2d-agent-tools"
+      ],
+      "limitations": [
+        "关联项目仅作源码复用参考，不声明 Windows 支持",
+        "WSL Linux 验证不能代替原生 Windows 验收",
+        "只有公共库构建接入，未在原生 Windows 编译运行"
+      ],
+      "build_entry": "ports/windows/CMakeLists.txt",
+      "validation": {
+        "native_build": "not_run",
+        "native_runtime": "not_run",
+        "wrong_host_guard": "passed on macOS"
+      },
+      "validation_record": "ports/validation-2026-11-03.md"
+    },
+    {
+      "id": "rt-thread",
+      "path": "ports/rt-thread",
+      "readme": "ports/rt-thread/README.md",
+      "status": "core_library_integration_only",
+      "source_paths": [
+        "core"
+      ],
+      "related_project_ids": [],
+      "limitations": [
+        "未选定版本、BSP、板卡和工具链",
+        "无 PetAnything 运行实现",
+        "无已登记构建或板端验证",
+        "仅为 CMake BSP 引入公共库；没有内核、驱动、独立固件或 SCons 接线"
+      ],
+      "build_entry": "ports/rt-thread/core.cmake",
+      "validation": {
+        "library_integration_host_compile": "passed",
+        "rtos_cross_compile": "not_run",
+        "board_runtime": "not_run"
+      },
+      "validation_record": "ports/validation-2026-11-03.md"
+    },
+    {
+      "id": "freertos",
+      "path": "ports/freertos",
+      "readme": "ports/freertos/README.md",
+      "status": "core_library_integration_only",
+      "source_paths": [
+        "core",
+        "link/xiaozhi/display/pet_live2d_display.cc",
+        "projects/esp32/frames/main/pet_motion.c"
+      ],
+      "related_project_ids": [],
+      "limitations": [
+        "引用 ESP 源码仅作为依赖拆分依据",
+        "无非 ESP-IDF 的独立 FreeRTOS 运行目标",
+        "未选定内核版本、CPU port、BSP 和工具链",
+        "未接入 FreeRTOS POSIX 或桌面模拟",
+        "仅为 CMake BSP 引入公共库；没有内核、驱动、独立固件或 SCons 接线"
+      ],
+      "build_entry": "ports/freertos/core.cmake",
+      "validation": {
+        "library_integration_host_compile": "passed",
+        "rtos_cross_compile": "not_run",
+        "board_runtime": "not_run"
+      },
+      "validation_record": "ports/validation-2026-11-03.md"
+    }
+  ]
+}

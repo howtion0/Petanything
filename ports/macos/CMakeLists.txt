@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(PetAnythingMacOS LANGUAGES C CXX)
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "Darwin")
+  message(FATAL_ERROR "macOS target required")
+endif()
+enable_testing()
+include(../common/desktop.cmake)

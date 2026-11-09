@@ -1,0 +1,27 @@
+menu "Live2D WiFi MQTT Gateway"
+
+config LIVE2D_WIFI_ENABLED
+    bool "Enable WiFi MQTT gateway"
+    default y
+
+config LIVE2D_WIFI_SSID
+    string "WiFi SSID"
+    default "FMai"
+    depends on LIVE2D_WIFI_ENABLED
+
+config LIVE2D_WIFI_PASSWORD
+    string "WiFi password"
+    default ""
+    depends on LIVE2D_WIFI_ENABLED
+
+config LIVE2D_MQTT_BROKER_URI
+    string "MQTT broker URI"
+    default "mqtt://192.168.1.10:1883"
+    depends on LIVE2D_WIFI_ENABLED
+
+config LIVE2D_MQTT_DEVICE_ID
+    string "MQTT device id"
+    default "live2d-atri"
+    depends on LIVE2D_WIFI_ENABLED
+
+endmenu

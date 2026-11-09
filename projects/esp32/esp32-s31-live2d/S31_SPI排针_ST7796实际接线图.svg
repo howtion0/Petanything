@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#f5f7fb"/>
+<text x="800" y="45" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#172033">ESP32-S31 CB V1.1 实际 SPI 排针 → ST7796 14P</text>
+<text x="800" y="78" text-anchor="middle" font-family="Arial" font-size="17" fill="#536176">依据 S31 CB V1.1 原理图第 2 页右上角“SPI”20P 排针；按排针丝印编号接线</text>
+
+<rect x="80" y="120" width="650" height="790" rx="20" fill="#202936" stroke="#0d1117" stroke-width="4"/>
+<text x="405" y="165" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="white">板上 SPI 20P 排针</text>
+<text x="405" y="194" text-anchor="middle" font-family="Arial" font-size="16" fill="#b9c7d9">就是原理图第 2 页右上角标注 SPI 的那组排针</text>
+<g font-family="Arial" font-size="19">
+<rect x="145" y="225" width="520" height="42" fill="#ffd166"/><text x="165" y="253">1  5V        → 屏 1 VCC</text>
+<rect x="145" y="273" width="520" height="42" fill="#ffd166"/><text x="165" y="301">2  5V        → 屏 1 VCC（任选其一）</text>
+<rect x="145" y="321" width="520" height="42" fill="#cbd5e1"/><text x="165" y="349">3  GND       → 屏 2 GND</text>
+<rect x="145" y="369" width="520" height="42" fill="#cbd5e1"/><text x="165" y="397">4  GND       → 屏 2 GND（任选地）</text>
+<rect x="145" y="417" width="520" height="42" fill="#b9e6ff"/><text x="165" y="445">5  SPI_CS    → 屏 3 LCD_CS ＝ GPIO15</text>
+<rect x="145" y="465" width="520" height="42" fill="#b9e6ff"/><text x="165" y="493">6  SPI_MOSI  → 屏 6 MOSI ＝ GPIO17</text>
+<rect x="145" y="513" width="520" height="42" fill="#b9e6ff"/><text x="165" y="541">7  SPI_SCK   → 屏 7 SCK  ＝ GPIO16</text>
+<rect x="145" y="561" width="520" height="42" fill="#cbd5e1"/><text x="165" y="589">8  GND       → 屏 2 GND</text>
+<rect x="145" y="609" width="520" height="42" fill="#b9e6ff"/><text x="165" y="637">9  LCD_RST   → 屏 4 RST  ＝ GPIO60</text>
+<rect x="145" y="657" width="520" height="42" fill="#b9e6ff"/><text x="165" y="685">10 SPI_MISO  → 屏 9 MISO ＝ GPIO14</text>
+<rect x="145" y="705" width="520" height="42" fill="#b8f2c8"/><text x="165" y="733">11 TP_INT    → 屏 13 CTP_INT ＝ GPIO55</text>
+<rect x="145" y="753" width="520" height="42" fill="#b8f2c8"/><text x="165" y="781">12 TP_SCL    → 屏 10 CTP_SCL ＝ GPIO1</text>
+<rect x="145" y="801" width="520" height="42" fill="#b8f2c8"/><text x="165" y="829">13 TP_SDA    → 屏 12 CTP_SDA ＝ GPIO0</text>
+<rect x="145" y="849" width="520" height="42" fill="#b8f2c8"/><text x="165" y="877">14 TP_RST    → 屏 11 CTP_RST ＝ GPIO39</text>
+</g>
+<text x="405" y="935" text-anchor="middle" font-family="Arial" font-size="17" fill="#ffcf66">17 LCD_DC＝GPIO8　18 BL_CTR＝GPIO38　19 NC　20 GND</text>
+
+<rect x="930" y="120" width="570" height="790" rx="20" fill="#e9edf4" stroke="#7d8ba1" stroke-width="4"/>
+<text x="1215" y="165" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#172033">ST7796 模块 14P</text>
+<g font-family="Arial" font-size="20">
+<rect x="1000" y="225" width="430" height="48" fill="#ffd166"/><text x="1022" y="256">1 VCC ← SPI 排针 1/2（5V）</text>
+<rect x="1000" y="283" width="430" height="48" fill="#cbd5e1"/><text x="1022" y="314">2 GND ← SPI 排针 3/4/8/20</text>
+<rect x="1000" y="341" width="430" height="48" fill="#b9e6ff"/><text x="1022" y="372">3 LCD_CS ← 5 SPI_CS</text>
+<rect x="1000" y="399" width="430" height="48" fill="#b9e6ff"/><text x="1022" y="430">4 LCD_RST ← 9 LCD_RST</text>
+<rect x="1000" y="457" width="430" height="48" fill="#b9e6ff"/><text x="1022" y="488">5 LCD_RS/DC ← 17 LCD_DC</text>
+<rect x="1000" y="515" width="430" height="48" fill="#b9e6ff"/><text x="1022" y="546">6 SDI/MOSI ← 6 SPI_MOSI</text>
+<rect x="1000" y="573" width="430" height="48" fill="#b9e6ff"/><text x="1022" y="604">7 SCK ← 7 SPI_SCK</text>
+<rect x="1000" y="631" width="430" height="48" fill="#ff9f9f"/><text x="1022" y="662">8 LED ← 18 BL_CTR</text>
+<rect x="1000" y="689" width="430" height="48" fill="#b9e6ff"/><text x="1022" y="720">9 SDO/MISO ← 10 SPI_MISO</text>
+<rect x="1000" y="747" width="430" height="48" fill="#b8f2c8"/><text x="1022" y="778">10/11/12/13 触摸 ← 12/14/13/11</text>
+<rect x="1000" y="805" width="430" height="48" fill="#d5d9e0"/><text x="1022" y="836">14 SD_CS：不接</text>
+</g>
+<rect x="80" y="955" width="1420" height="35" rx="8" fill="#fff0f0" stroke="#e57373"/>
+<text x="790" y="980" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#a33a3a">不要使用旧 LCD1 40P RGB 接口；新屏直接接板上的 SPI 20P 排针。VCC 是 5V，触摸线也必须接齐。</text>
+</svg>

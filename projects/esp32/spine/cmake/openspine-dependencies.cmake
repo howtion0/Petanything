@@ -1,0 +1,7 @@
+get_filename_component(OPENSPINE_ROOT "${CMAKE_CURRENT_LIST_DIR}/.." ABSOLUTE)
+get_filename_component(PETANYTHING_ROOT "${OPENSPINE_ROOT}/../../.." ABSOLUTE)
+set(OPENSPINE_RUNTIME_DIR "${PETANYTHING_ROOT}/.local/dependencies/esp32-spine/spine21" CACHE PATH "Spine 2.1 runtime root, with local fixes")
+set(OPENSPINE_ASSETS_DIR "${PETANYTHING_ROOT}/.local/assets/esp32-spine" CACHE PATH "Local character assets root")
+if(NOT EXISTS "${OPENSPINE_RUNTIME_DIR}/include/spine/spine.h")
+ message(FATAL_ERROR "Spine 2.1 runtime missing. Restore local SDK with scripts/restore_local.py --source /path/to/your/spine, or set OPENSPINE_RUNTIME_DIR. See INTEGRATION.md.")
+endif()

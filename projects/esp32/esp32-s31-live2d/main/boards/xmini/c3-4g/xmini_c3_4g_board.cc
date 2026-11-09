@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/xmini/c3-4g/xmini_c3_4g_board.cc

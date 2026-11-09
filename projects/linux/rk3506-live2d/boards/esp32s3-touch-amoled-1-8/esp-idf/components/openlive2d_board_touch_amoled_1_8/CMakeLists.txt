@@ -1,0 +1,13 @@
+idf_component_register(
+  SRCS
+    "src/openlive2d_board_touch_amoled_1_8.c"
+  INCLUDE_DIRS
+    "include"
+  REQUIRES
+    driver
+    esp_lcd
+    esp_timer
+    esp_lcd_sh8601
+    freertos
+    lvgl
+)

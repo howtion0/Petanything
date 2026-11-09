@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/bread-compact-wifi/compact_wifi_board.cc

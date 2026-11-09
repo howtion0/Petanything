@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(PetAnythingLinux LANGUAGES C CXX)
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
+  message(FATAL_ERROR "Linux target required; for this Mac use ports/macos")
+endif()
+enable_testing()
+include(../common/desktop.cmake)

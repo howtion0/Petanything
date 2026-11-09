@@ -1,0 +1,498 @@
+{
+  "id": "live2d-agent-tools",
+  "archive": "live2dagenttools-main.zip",
+  "archive_sha256": "df7c130ff428b66f889ea217c290d2a0f92e215b907c737c57bf5db6f8c28caa",
+  "user_context": "用户注明的英特尔杯国一代码基线",
+  "files": [
+    {
+      "source_path": ".gitignore",
+      "path": "apps/live2d-agent-tools/.gitignore",
+      "sha256": "f2bb6b52827b5c6086519c48e28ffdb789804a291d1d6af3f57b45756fb92f09"
+    },
+    {
+      "source_path": ".mcp.json",
+      "path": ".local/imported-assets/live2d-agent-tools/.mcp.json",
+      "sha256": "a476b744b4ea0660aec677f81c031941c67cf8097696b0a69728f14fe2ba0c56"
+    },
+    {
+      "source_path": "MCP/.gitignore",
+      "path": "apps/live2d-agent-tools/MCP/.gitignore",
+      "sha256": "e27d89b0c052ae4190ce33339c4e57b61cec6301e50e9f7e37e4bd6efc23aee7"
+    },
+    {
+      "source_path": "MCP/HANDOFF.md",
+      "path": "apps/live2d-agent-tools/MCP/HANDOFF.md",
+      "sha256": "71794d72e5ecc77fc5291a79ddc70253618568df6e433574a140b458f7062c96"
+    },
+    {
+      "source_path": "MCP/README.md",
+      "path": "apps/live2d-agent-tools/MCP/README.md",
+      "sha256": "121f61813d0a724146e75915c0725dfc9ed2f1dd1c0e882c56abd6f036c32e9d"
+    },
+    {
+      "source_path": "MCP/call-tool.js",
+      "path": "apps/live2d-agent-tools/MCP/call-tool.js",
+      "sha256": "2afd0e21c02f1aa91da34cb824a0b0a1a2dec627654791c63580f4058d49509b"
+    },
+    {
+      "source_path": "MCP/claude-smoke.js",
+      "path": "apps/live2d-agent-tools/MCP/claude-smoke.js",
+      "sha256": "6b55910efe76e2de5d361248b88695639b12dd0d6b1fca476c56a8cf7d0f42e3"
+    },
+    {
+      "source_path": "MCP/profile-client.js",
+      "path": "apps/live2d-agent-tools/MCP/profile-client.js",
+      "sha256": "48d0044e2ba121e52f411ca8c437ca0859d3d79efd5682fb8efd419db2511e34"
+    },
+    {
+      "source_path": "MCP/profiles.json",
+      "path": "apps/live2d-agent-tools/MCP/profiles.json",
+      "sha256": "18c077dd79b44230e030d804f62ab6453c090b71a80179287d57c06d0ea28c56"
+    },
+    {
+      "source_path": "MCP/server.js",
+      "path": "apps/live2d-agent-tools/MCP/server.js",
+      "sha256": "07f1ec7dbcf2139e287d1c95016692700257595aed58ce034c64ddd5fe448361"
+    },
+    {
+      "source_path": "MCP/smoke-client.js",
+      "path": "apps/live2d-agent-tools/MCP/smoke-client.js",
+      "sha256": "04b82af3eccbd622c4d4dbfcde6459f286bd2f742ef413a69e7cba53c1344b0b"
+    },
+    {
+      "source_path": "MCP/test-client.js",
+      "path": "apps/live2d-agent-tools/MCP/test-client.js",
+      "sha256": "072e9f041d235188a720f6775ab4594dd389193952d60242d2509e9dd38792d8"
+    },
+    {
+      "source_path": "README.md",
+      "path": "apps/live2d-agent-tools/README.md",
+      "sha256": "4083666bbefe9960ccce3ca78fb9c7ad034f7e33ed77a037d350e4d4b9916f08"
+    },
+    {
+      "source_path": "TALKMCP/.env.example",
+      "path": "apps/live2d-agent-tools/TALKMCP/.env.example",
+      "sha256": "82e635427604e1a443673ce85d0bc672bc0604308e9541d30929ed0943f3a28a"
+    },
+    {
+      "source_path": "TALKMCP/.gitignore",
+      "path": "apps/live2d-agent-tools/TALKMCP/.gitignore",
+      "sha256": "8e371d1198a911a4a9b5991b28f131576282ef888d050956088e19259b01525c"
+    },
+    {
+      "source_path": "TALKMCP/.mcp.json",
+      "path": ".local/imported-assets/live2d-agent-tools/TALKMCP/.mcp.json",
+      "sha256": "5c90b71b93d28df7c086d2838671c2406b60e4f7cfa5001b764dc5051d657eef"
+    },
+    {
+      "source_path": "TALKMCP/CLAUDE.md",
+      "path": "apps/live2d-agent-tools/TALKMCP/CLAUDE.md",
+      "sha256": "2f7e41e761fcb0993c943cfc0265a7b298d287dc659778f26afb4805802c72f6"
+    },
+    {
+      "source_path": "TALKMCP/MCP/call-tool.js",
+      "path": "apps/live2d-agent-tools/TALKMCP/MCP/call-tool.js",
+      "sha256": "843be2109fd570dbb19cb77fd8dbebde5d22608afedf842ac32dca6a619163e3"
+    },
+    {
+      "source_path": "TALKMCP/MCP/profiles.json",
+      "path": "apps/live2d-agent-tools/TALKMCP/MCP/profiles.json",
+      "sha256": "d88fa9412eee3424d9db25ff89577c8b16525105eec85449158e3004ed40ed76"
+    },
+    {
+      "source_path": "TALKMCP/MCP/server.js",
+      "path": "apps/live2d-agent-tools/TALKMCP/MCP/server.js",
+      "sha256": "6949fe3ce88fdef4d043dfd4925a0a618c17e9a268a90dd0c6f52655127ba2b3"
+    },
+    {
+      "source_path": "TALKMCP/MCP/smoke-test.js",
+      "path": "apps/live2d-agent-tools/TALKMCP/MCP/smoke-test.js",
+      "sha256": "299677860c50fc283c07bced982c13247be6f7c4371b6e7a2037af86e858e3ee"
+    },
+    {
+      "source_path": "TALKMCP/MCP/voice-session-prompt.md",
+      "path": "apps/live2d-agent-tools/TALKMCP/MCP/voice-session-prompt.md",
+      "sha256": "7f42ec0d55f693a6808622ced6ed7cebbffae779596bc5c2df7ae7af17bae205"
+    },
+    {
+      "source_path": "TALKMCP/README.md",
+      "path": "apps/live2d-agent-tools/TALKMCP/README.md",
+      "sha256": "a0f7ad8a168b4ade0698f31dea64e31679e5de79ecaf8d60be2d04d7c9a7b6b8"
+    },
+    {
+      "source_path": "TALKMCP/docs/00_CONSTRUCTION.zh.md",
+      "path": "apps/live2d-agent-tools/TALKMCP/docs/00_CONSTRUCTION.zh.md",
+      "sha256": "1be646e18d1a729f20494e3113137cccac4d743fbeb94354ea0dce5a70ec0f15"
+    },
+    {
+      "source_path": "TALKMCP/package.json",
+      "path": "apps/live2d-agent-tools/TALKMCP/package.json",
+      "sha256": "e845423041b6e2e9933bc9413fef0e79e8fd9acca3834b1f4ede5976a57759ad"
+    },
+    {
+      "source_path": "TALKMCP/scripts/ble_audio_stream.py",
+      "path": "apps/live2d-agent-tools/TALKMCP/scripts/ble_audio_stream.py",
+      "sha256": "3dfef880c03ccabd8c467fc61ee55b9ff6b32598491837aac50b6347df96c899"
+    },
+    {
+      "source_path": "TALKMCP/scripts/claude_voice_session.sh",
+      "path": "apps/live2d-agent-tools/TALKMCP/scripts/claude_voice_session.sh",
+      "sha256": "a1894ae974d036249b17db27aae00caa76d2d5e4a5a0e59d93bb6138e33bceb1"
+    },
+    {
+      "source_path": "TALKMCP/scripts/mqtt_audio_stream.py",
+      "path": "apps/live2d-agent-tools/TALKMCP/scripts/mqtt_audio_stream.py",
+      "sha256": "925ed1775b7303b3ca027432a6cc5d51ba62b9df3f12c02def86bf778e7ff1c5"
+    },
+    {
+      "source_path": "TALKMCP/scripts/volc_tts_mp3_stream.py",
+      "path": "apps/live2d-agent-tools/TALKMCP/scripts/volc_tts_mp3_stream.py",
+      "sha256": "ea2453263766ca56a91612f402b72b88291f65ab002aae27c31834deec4f75a1"
+    },
+    {
+      "source_path": "TALKMCP/scripts/volc_tts_mqtt_stream.py",
+      "path": "apps/live2d-agent-tools/TALKMCP/scripts/volc_tts_mqtt_stream.py",
+      "sha256": "9fee14ca45324fa3c45eadd4988061e35f34575495ac08688c5594c3e725b640"
+    },
+    {
+      "source_path": "apps/android/capacitor.config.ts",
+      "path": "apps/live2d-agent-tools/apps/android/capacitor.config.ts",
+      "sha256": "cc438a770b9b4500dffc486b1a3be2bc09b1f6dbfb9260c8716d0b61386fb4f9"
+    },
+    {
+      "source_path": "apps/android/package.json",
+      "path": "apps/live2d-agent-tools/apps/android/package.json",
+      "sha256": "d739953ab705d1fd11f73560ed9db496567766d8852d18554a158e67b5415dc6"
+    },
+    {
+      "source_path": "apps/cli/package.json",
+      "path": "apps/live2d-agent-tools/apps/cli/package.json",
+      "sha256": "744835480394f337c80d190b426422ae525c0a0d1070680d45bacfe5d921be15"
+    },
+    {
+      "source_path": "apps/cli/src/index.ts",
+      "path": "apps/live2d-agent-tools/apps/cli/src/index.ts",
+      "sha256": "983c5e69e3a21b27cd948284dbb65e0a90c218be30c1912d740cd1c0a60c9194"
+    },
+    {
+      "source_path": "apps/cli/tsconfig.json",
+      "path": "apps/live2d-agent-tools/apps/cli/tsconfig.json",
+      "sha256": "2a173ebc32f14d33afd62404ea107c295ae5cdc4e0168b0c520ad5675e87f41c"
+    },
+    {
+      "source_path": "apps/desktop-electron/package-lock.json",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/package-lock.json",
+      "sha256": "b9a7347ed0ca3908cdc21a6aa1ce2cd5f8d392192edd4844563478459938ade8"
+    },
+    {
+      "source_path": "apps/desktop-electron/package.json",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/package.json",
+      "sha256": "0ccb55b897cd380b9fd6e0945cf9074c4b4003e71b8cb662b9af3b33e8baa4c5"
+    },
+    {
+      "source_path": "apps/desktop-electron/src/main.ts",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/src/main.ts",
+      "sha256": "ddd5e8a15c69808c56bd7838be633fd278ed9ff80601e01caa2338aba241a454"
+    },
+    {
+      "source_path": "apps/desktop-electron/src/preload.cjs",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/src/preload.cjs",
+      "sha256": "409062d2f3aa713f7af9617204ae7c646fa9215daf5a5c9feffadae8e648da0b"
+    },
+    {
+      "source_path": "apps/desktop-electron/src/renderer/index.html",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/src/renderer/index.html",
+      "sha256": "87b591b8ff692c2723b94d8fd2b334b026d6814f942d6186c9094472389bb629"
+    },
+    {
+      "source_path": "apps/desktop-electron/src/renderer/renderer.js",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/src/renderer/renderer.js",
+      "sha256": "a2c3c93352fe8f6f5720ab99c914962464816809dc02c1dbbbd29dc3d1664286"
+    },
+    {
+      "source_path": "apps/desktop-electron/src/renderer/styles.css",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/src/renderer/styles.css",
+      "sha256": "824daadfae005f4eaeeceacbe6b5cbc2ac5a4dca595085d9630dd355e492338c"
+    },
+    {
+      "source_path": "apps/desktop-electron/src/renderer/zigzag-filler-shim.js",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/src/renderer/zigzag-filler-shim.js",
+      "sha256": "f7636e0a1140a51f0b826252a8d7e5b73d3604697b4277cf3b5117706f81a157"
+    },
+    {
+      "source_path": "apps/desktop-electron/tsconfig.json",
+      "path": "apps/live2d-agent-tools/apps/desktop-electron/tsconfig.json",
+      "sha256": "2a173ebc32f14d33afd62404ea107c295ae5cdc4e0168b0c520ad5675e87f41c"
+    },
+    {
+      "source_path": "apps/web/package.json",
+      "path": "apps/live2d-agent-tools/apps/web/package.json",
+      "sha256": "82d5776f52a6b8a6740f0f5ffb8a5b0be44c988d18386559cc46b5f890f79b1c"
+    },
+    {
+      "source_path": "apps/web/src/index.ts",
+      "path": "apps/live2d-agent-tools/apps/web/src/index.ts",
+      "sha256": "a42611e8f60cf2c6de3bacfee741442fac53acb401289ac97931d96631dcd89b"
+    },
+    {
+      "source_path": "apps/web/src/public/app.js",
+      "path": "apps/live2d-agent-tools/apps/web/src/public/app.js",
+      "sha256": "0b4e011ac5c3b33a87d2c3385832a005735cc9fee4d7a4a7fec531e929462866"
+    },
+    {
+      "source_path": "apps/web/src/public/index.html",
+      "path": "apps/live2d-agent-tools/apps/web/src/public/index.html",
+      "sha256": "5dbd3480f63996ccc024e65b4d05b6f290b90c8c870cd6832cc3f5d97e4cbcf2"
+    },
+    {
+      "source_path": "apps/web/src/public/styles.css",
+      "path": "apps/live2d-agent-tools/apps/web/src/public/styles.css",
+      "sha256": "859c6586712d2d5166cceb7e13bfcf04eb05cd9ef62a8831a9a8d22911c976b5"
+    },
+    {
+      "source_path": "apps/web/src/server.ts",
+      "path": "apps/live2d-agent-tools/apps/web/src/server.ts",
+      "sha256": "93d785bfeffaf6fe7c4b5981fe18b6b352d0501cbbee2f438e0240dc27a6da33"
+    },
+    {
+      "source_path": "apps/web/tsconfig.json",
+      "path": "apps/live2d-agent-tools/apps/web/tsconfig.json",
+      "sha256": "8459bfd80ea6fdf439f11690df0623efdf5c2e3ce7adb211901b3f3af638ec2b"
+    },
+    {
+      "source_path": "docs/AUDIO_STREAM_PROTOCOL.zh.md",
+      "path": "apps/live2d-agent-tools/docs/AUDIO_STREAM_PROTOCOL.zh.md",
+      "sha256": "15affb3a8fc7ec5ea6c6f2d9a93490f100b37d5d7ae915d500a22a39481f451d"
+    },
+    {
+      "source_path": "docs/HANDOFF.zh.md",
+      "path": "apps/live2d-agent-tools/docs/HANDOFF.zh.md",
+      "sha256": "a49c1b8e6118ab3fb94513100f750c72061e91310e006b8a59820d35ecaa3ecb"
+    },
+    {
+      "source_path": "docs/WIFI_MQTT_GATEWAY_CONSTRUCTION.zh.md",
+      "path": "apps/live2d-agent-tools/docs/WIFI_MQTT_GATEWAY_CONSTRUCTION.zh.md",
+      "sha256": "5d74851fe01d6be0661036623fca85bdcfd07ff2ad10d2803a180db5dd418905"
+    },
+    {
+      "source_path": "docs/WIFI_MQTT_TO_ESP32.zh.md",
+      "path": "apps/live2d-agent-tools/docs/WIFI_MQTT_TO_ESP32.zh.md",
+      "sha256": "b29922735a67a801b5799531fc9cfe21af2d2d2d8e858a57309fa6d4f4a13d99"
+    },
+    {
+      "source_path": "docs/architecture.md",
+      "path": "apps/live2d-agent-tools/docs/architecture.md",
+      "sha256": "57c33509c7dee1481d2ff2c16ae0be4424d9286a666c8c2ea04164efd2e87835"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-comparison.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-comparison.json",
+      "sha256": "ac3b8d5b718d3fb98c660f791cda3b3f3e34dab24ae81de03df9f0536b1b849d"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-mqtt-pi-paced-full.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-mqtt-pi-paced-full.csv",
+      "sha256": "1054d952715aea0760961ab8de381753be35e723418b19e117ae6ba342c5daf1"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-mqtt-pi-paced-full.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-mqtt-pi-paced-full.json",
+      "sha256": "561d08c8d2f9b86fe5a1a67cd1c663d9ff23e7dfc39e4752886e035ad1497c6a"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-mqtt-watermark-paced-full6.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-mqtt-watermark-paced-full6.csv",
+      "sha256": "753b2cfc9bd1a7825a3c106dd12746801f9fec3bdaae29d44bd38d52e81808bb"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-mqtt-watermark-paced-full6.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-mqtt-watermark-paced-full6.json",
+      "sha256": "4cb5a9dd894580ee7811629ecd232c581f071d3bc398dae505e165158aa7f3d3"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-pi.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-pi.csv",
+      "sha256": "19afda59b6c425e82a3cf2c74a2ac21bc709f348a54d14b584aec151ca2e2174"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-pi.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-pi.json",
+      "sha256": "3947904cbaa23ffc8dde5fa4367b3e849533fde9de6ba8a8b0e06806b8704a41"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-watermark-vs-pi.svg",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-watermark-vs-pi.svg",
+      "sha256": "b73cb60488020c84b0dee3d5b7391fe84ae5cd5ead4590f3aa2a88a90ada3141"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-watermark.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-watermark.csv",
+      "sha256": "9725ace5d8b109ae20c15c17cacf7b29213f7b0d40cbad2cb405cfadb226eefb"
+    },
+    {
+      "source_path": "experiments/audio-flow/03-watermark.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/03-watermark.json",
+      "sha256": "1fe402359284cf38ac604a52e3ad780d8e124a2d2b69b224dd0589e8fa50cc9b"
+    },
+    {
+      "source_path": "experiments/audio-flow/smoke-mqtt-watermark-startack.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/smoke-mqtt-watermark-startack.csv",
+      "sha256": "6f9c8cf21df81b59ac02a162db29a5b9f5c4a9bc65357592baa53e2fc6f7b367"
+    },
+    {
+      "source_path": "experiments/audio-flow/smoke-mqtt-watermark-startack.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/smoke-mqtt-watermark-startack.json",
+      "sha256": "4a00be060edf7c862d8f251b47518e976a5ee89cac59617375a41de4a8903abd"
+    },
+    {
+      "source_path": "experiments/audio-flow/smoke-pi.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/smoke-pi.csv",
+      "sha256": "fb05b5933307dd446d0c9f9fc741d0e1a75b5115cd551ab257c93521ee32d789"
+    },
+    {
+      "source_path": "experiments/audio-flow/smoke-pi.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/smoke-pi.json",
+      "sha256": "648878d005be9d2541de543f90610784ce5a6eae5385c407f99447f4f806ce95"
+    },
+    {
+      "source_path": "experiments/audio-flow/smoke-watermark.csv",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/smoke-watermark.csv",
+      "sha256": "35b232a40db047c144d663e0b0cf9b1e937cd55b27e752d097e2caf54247c97e"
+    },
+    {
+      "source_path": "experiments/audio-flow/smoke-watermark.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/smoke-watermark.json",
+      "sha256": "480a308d44e0d782d075f1063dfc4c132cf7a04ab92fabeddeee219d5f1d35d0"
+    },
+    {
+      "source_path": "experiments/audio-flow/v1.4.2-v2/batch-ble-wavs.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/v1.4.2-v2/batch-ble-wavs.json",
+      "sha256": "a1105cd3676598d83f1fa1b62f44d4672f0006da324fd69f6e660d3a4669e41b"
+    },
+    {
+      "source_path": "experiments/audio-flow/v1.4.2-v2/batch-mqtt-wavs.json",
+      "path": ".local/imported-assets/live2d-agent-tools/experiments/audio-flow/v1.4.2-v2/batch-mqtt-wavs.json",
+      "sha256": "a176a588b9df6e65d14e22518e26c478ad741f96b0be8796af7bacb6309fb74d"
+    },
+    {
+      "source_path": "package-lock.json",
+      "path": "apps/live2d-agent-tools/package-lock.json",
+      "sha256": "ee04f3855ce7f2ac03dc9a9abb29772f9146eacb91ab7e91bb9ed438ee9e6c21"
+    },
+    {
+      "source_path": "package.json",
+      "path": "apps/live2d-agent-tools/package.json",
+      "sha256": "b74311e5711a9bc18b6acd8e7e987eacf357524314cdc2e013d20fa29c82bdd6"
+    },
+    {
+      "source_path": "packages/interaction-core/package.json",
+      "path": "apps/live2d-agent-tools/packages/interaction-core/package.json",
+      "sha256": "3191aaf09022274b91faecd4734a3dd1f64d36fb38cd733d90dc37df523232c5"
+    },
+    {
+      "source_path": "packages/interaction-core/src/agent-transport.ts",
+      "path": "apps/live2d-agent-tools/packages/interaction-core/src/agent-transport.ts",
+      "sha256": "76c346d9f50466ddda57b2c626cf32ce03212aaa6a6d0cd55e5cebec1af4ad97"
+    },
+    {
+      "source_path": "packages/interaction-core/src/index.ts",
+      "path": "apps/live2d-agent-tools/packages/interaction-core/src/index.ts",
+      "sha256": "edefa991818edc45f0fd75a64386101065d78ce977e5acf2a1f6693797fb03e5"
+    },
+    {
+      "source_path": "packages/interaction-core/src/live2d-agent-client.ts",
+      "path": "apps/live2d-agent-tools/packages/interaction-core/src/live2d-agent-client.ts",
+      "sha256": "f6efa466d84d97f438320ad360b921a9f071f5ec3d39d8dbabaa22cb0bbf0e93"
+    },
+    {
+      "source_path": "packages/interaction-core/tsconfig.json",
+      "path": "apps/live2d-agent-tools/packages/interaction-core/tsconfig.json",
+      "sha256": "8459bfd80ea6fdf439f11690df0623efdf5c2e3ce7adb211901b3f3af638ec2b"
+    },
+    {
+      "source_path": "packages/protocol/package.json",
+      "path": "apps/live2d-agent-tools/packages/protocol/package.json",
+      "sha256": "18f4186724a57a03aaeb0893735079b2685f4134c30396af406cfda22ce85758"
+    },
+    {
+      "source_path": "packages/protocol/src/index.ts",
+      "path": "apps/live2d-agent-tools/packages/protocol/src/index.ts",
+      "sha256": "4e2ab2dc20923e92f708203c43d767714e2435db975fe4d59df0960d353abab6"
+    },
+    {
+      "source_path": "packages/protocol/src/live2d-command.ts",
+      "path": "apps/live2d-agent-tools/packages/protocol/src/live2d-command.ts",
+      "sha256": "7a31b308a9c5be8a178548a505f0f144f488fb42a34d8fa7a94e15910dca6680"
+    },
+    {
+      "source_path": "packages/protocol/src/text-codec.ts",
+      "path": "apps/live2d-agent-tools/packages/protocol/src/text-codec.ts",
+      "sha256": "92e7edd22f180876646f740d45bc5bcb41ac48a7e9c8ccac35def3e7647cd39e"
+    },
+    {
+      "source_path": "packages/protocol/tsconfig.json",
+      "path": "apps/live2d-agent-tools/packages/protocol/tsconfig.json",
+      "sha256": "8459bfd80ea6fdf439f11690df0623efdf5c2e3ce7adb211901b3f3af638ec2b"
+    },
+    {
+      "source_path": "packages/transport-bluez/package.json",
+      "path": "apps/live2d-agent-tools/packages/transport-bluez/package.json",
+      "sha256": "0bff0dd6419dde446fa3d1384bc1c26b37af33b1f51dc7c59c7cbf1a6cf883b8"
+    },
+    {
+      "source_path": "packages/transport-bluez/src/index.ts",
+      "path": "apps/live2d-agent-tools/packages/transport-bluez/src/index.ts",
+      "sha256": "5988b952be0db101d9194f0e412fdade566bbb30641fdf2f4b742bc6741b4575"
+    },
+    {
+      "source_path": "packages/transport-bluez/tsconfig.json",
+      "path": "apps/live2d-agent-tools/packages/transport-bluez/tsconfig.json",
+      "sha256": "2a173ebc32f14d33afd62404ea107c295ae5cdc4e0168b0c520ad5675e87f41c"
+    },
+    {
+      "source_path": "packages/transport-mock/package.json",
+      "path": "apps/live2d-agent-tools/packages/transport-mock/package.json",
+      "sha256": "0cde2c86ea8eb3c2c4d87d78147100daead8d4827eb21499f0a8610f9e09c8c7"
+    },
+    {
+      "source_path": "packages/transport-mock/src/index.ts",
+      "path": "apps/live2d-agent-tools/packages/transport-mock/src/index.ts",
+      "sha256": "21198826fcaf2eda9cdc0e36531b71f247ae1358bb360cb7979ccd8853fd3842"
+    },
+    {
+      "source_path": "packages/transport-mock/tsconfig.json",
+      "path": "apps/live2d-agent-tools/packages/transport-mock/tsconfig.json",
+      "sha256": "8459bfd80ea6fdf439f11690df0623efdf5c2e3ce7adb211901b3f3af638ec2b"
+    },
+    {
+      "source_path": "scripts/audio_batch_stream.py",
+      "path": "apps/live2d-agent-tools/scripts/audio_batch_stream.py",
+      "sha256": "36f60b662122cd71abb979172d4513c60bebfb204528f84434700de18432c450"
+    },
+    {
+      "source_path": "scripts/ble_audio_stream.py",
+      "path": "apps/live2d-agent-tools/scripts/ble_audio_stream.py",
+      "sha256": "0b36f4bdb7de1ce854305fce5b4550beebc5ee7f2cd09092195a8ae38e471da3"
+    },
+    {
+      "source_path": "scripts/mqtt_audio_stream.py",
+      "path": "apps/live2d-agent-tools/scripts/mqtt_audio_stream.py",
+      "sha256": "4b97b30f55f35171f561e121417d2fc6c31ed1621bfc9a8c0ace6584e5c4265f"
+    },
+    {
+      "source_path": "scripts/plot_audio_metrics.py",
+      "path": "apps/live2d-agent-tools/scripts/plot_audio_metrics.py",
+      "sha256": "b389de7856cf6d063e518f1ddad824d12bf08578fac51446767651dbca0aea53"
+    },
+    {
+      "source_path": "tsconfig.base.json",
+      "path": "apps/live2d-agent-tools/tsconfig.base.json",
+      "sha256": "c10586cc2a1a9f2744903fd91c37897f126a042e40703fcda80b1f2ba91ad89e"
+    },
+    {
+      "source_path": "tsconfig.json",
+      "path": "apps/live2d-agent-tools/tsconfig.json",
+      "sha256": "f39b82a5265af12306ad882ab901fc72faa189a4e901df82e6e32a29207c8139"
+    }
+  ]
+}

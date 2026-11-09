@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/xorigin/aipi-lite/power_manager.h

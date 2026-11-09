@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/sensecap-watcher/config.h

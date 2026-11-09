@@ -1,0 +1,275 @@
+{
+  "project_id": "esp32-spine",
+  "files": [
+    {
+      "source_path": "CMakeLists.txt",
+      "path": "projects/esp32/spine/CMakeLists.txt",
+      "sha256": "ccca3b5cfe42782b148f35ae68690a9e108b894fe3d20642e9b35f47f6e18162"
+    },
+    {
+      "source_path": "SDK_VERSION",
+      "path": "projects/esp32/spine/SDK_VERSION",
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    {
+      "source_path": "README.md",
+      "path": "projects/esp32/spine/README.md",
+      "sha256": "e56c6573df416b0cd876ed43be0fc123afe34f1ae234e0b6070752067003ad6a"
+    },
+    {
+      "source_path": "MANIFEST.md",
+      "path": "projects/esp32/spine/MANIFEST.md",
+      "sha256": "6cf61375404c906f95877712db057ed6b9c74d411868972c3f0d5445444a7db0"
+    },
+    {
+      "source_path": "PROJECT_STATUS.md",
+      "path": "projects/esp32/spine/PROJECT_STATUS.md",
+      "sha256": "d143deb906da62abc299951950d8d68e45c8b72154faaacfbb6df29c6cc4fc1d"
+    },
+    {
+      "source_path": "CHANGELOG.md",
+      "path": "projects/esp32/spine/CHANGELOG.md",
+      "sha256": "3ad73854c447e07464e0e6a18ecd1f2faf9a6f68ac41c150d135e9883d464f8a"
+    },
+    {
+      "source_path": "VALIDATION.md",
+      "path": "projects/esp32/spine/VALIDATION.md",
+      "sha256": "b71aa386eefa37d18af2df7d21baf564864682a1a22b2b6d2ab88feb39d96d87"
+    },
+    {
+      "source_path": "THIRD_PARTY_NOTICES.md",
+      "path": "projects/esp32/spine/THIRD_PARTY_NOTICES.md",
+      "sha256": "85670da501c71095987ab53aa4c311e8f98f7ea6468212b69ec74b7bbd9532a6"
+    },
+    {
+      "source_path": "idf.sh",
+      "path": "projects/esp32/spine/idf.sh",
+      "sha256": "aa3460e303d4da832c6b081d4b939144c6584e025069eb6b0d8b1c5859da5beb"
+    },
+    {
+      "source_path": "sdkconfig.defaults",
+      "path": "projects/esp32/spine/sdkconfig.defaults",
+      "sha256": "fbe716313733ffbcdf917ef21da482c267b1534a927152e068fa5d0740d1968c"
+    },
+    {
+      "source_path": "partitions.csv",
+      "path": "projects/esp32/spine/partitions.csv",
+      "sha256": "ff8371a57e7bcda6f8336e68db7ea5cfb86c1bd4c4d93736e8d408b2d3e397c3"
+    },
+    {
+      "source_path": "dependencies.lock",
+      "path": "projects/esp32/spine/dependencies.lock",
+      "sha256": "f3504715322575102a450c144b561a9c6fafee049845664a8d1a4fc62f8a5b33"
+    },
+    {
+      "source_path": "include/openspine/openspine.h",
+      "path": "projects/esp32/spine/include/openspine/openspine.h",
+      "sha256": "7a740d24279fe45327f1d2d920a91631f70ad65a605c8cd90dce3f0555d9af35"
+    },
+    {
+      "source_path": "common/renderers/software/raster.h",
+      "path": "projects/esp32/spine/common/renderers/software/raster.h",
+      "sha256": "14c380385dde2ef7a95f21dc6d9eb2ffc2f5b6d02e9efb927a33589021c2a79e"
+    },
+    {
+      "source_path": "common/renderers/software/raster.c",
+      "path": "projects/esp32/spine/common/renderers/software/raster.c",
+      "sha256": "c6c5e3b3df453ffc8a1ca3fbbca6d256e2b85de510f5ce254a5f16ae593b6cf7"
+    },
+    {
+      "source_path": "common/runtime/draw.inc",
+      "path": "projects/esp32/spine/common/runtime/draw.inc",
+      "sha256": "c8eb1730b31196b00357f892594fc91b82ea3a2315d66f3166291176eca62b1a"
+    },
+    {
+      "source_path": "common/runtime/SkeletonBinary.c",
+      "path": "projects/esp32/spine/common/runtime/SkeletonBinary.c",
+      "sha256": "dba7707b4b0c9ea7a7a975dbb911bf6d07a1a3ac3b2a01f6e0cf1d96a3cdb2bf"
+    },
+    {
+      "source_path": "common/runtime/SkeletonBinary.h",
+      "path": "projects/esp32/spine/common/runtime/SkeletonBinary.h",
+      "sha256": "ac93dbc542e22211da021d7a99451f44a8fc123163fff80f1356d0ceb250e40c"
+    },
+    {
+      "source_path": "common/runtime/player.c",
+      "path": "projects/esp32/spine/common/runtime/player.c",
+      "sha256": "3e73a24d64f32a842bedcbb0cb804b58635cd93b630ed72a56fe788b97d894b5"
+    },
+    {
+      "source_path": "ports/esp-idf/components/openspine/CMakeLists.txt",
+      "path": "projects/esp32/spine/ports/esp-idf/components/openspine/CMakeLists.txt",
+      "sha256": "0a07c657540fbbd785438c9939bb6ff9ad47845b901ee7a6a56c54acf57c96cf"
+    },
+    {
+      "source_path": "boards/waveshare_s3_amoled_1_8_v2/board.c",
+      "path": "projects/esp32/spine/boards/waveshare_s3_amoled_1_8_v2/board.c",
+      "sha256": "e34a34cb42d12f921bc5410f22a519cf3b6ce95ed847137d3f5b1155ea15bf99"
+    },
+    {
+      "source_path": "boards/waveshare_s3_amoled_1_8_v2/board.h",
+      "path": "projects/esp32/spine/boards/waveshare_s3_amoled_1_8_v2/board.h",
+      "sha256": "e043224e12f0fd834305e6a59268b77e19ecc873abef38d5b072dc04e52506a1"
+    },
+    {
+      "source_path": "main/CMakeLists.txt",
+      "path": "projects/esp32/spine/main/CMakeLists.txt",
+      "sha256": "a21f00af8d6be9e3a93b7534b1761a762c00c933222bf4de1735d9253d787450"
+    },
+    {
+      "source_path": "main/idf_component.yml",
+      "path": "projects/esp32/spine/main/idf_component.yml",
+      "sha256": "ec2c9e5b8fc20b821f9a0cf9f270a7a7e40fe15fefe6c454bf5bf831e3fbe771"
+    },
+    {
+      "source_path": "main/main.c",
+      "path": "projects/esp32/spine/main/main.c",
+      "sha256": "a5dae1b8c05b7bbb5e015a4383c5016a4589ef71a90ad62c4d9ac712a46d2573"
+    },
+    {
+      "source_path": "main/model_config.h.in",
+      "path": "projects/esp32/spine/main/model_config.h.in",
+      "sha256": "71e4202b7667f043db1c5f49aa4bedfdb0ad36d154e29d9ca907f76b37d64e62"
+    },
+    {
+      "source_path": "examples/portable/player_loop.c",
+      "path": "projects/esp32/spine/examples/portable/player_loop.c",
+      "sha256": "b389a859f92153daefb839dba2cc88d5db13286de021443791c1e260e92550fa"
+    },
+    {
+      "source_path": "examples/desktop/main.c",
+      "path": "projects/esp32/spine/examples/desktop/main.c",
+      "sha256": "72f18f513da022710629b167f948973a7df4314b448e7e3cd00f49ef2dc48545"
+    },
+    {
+      "source_path": "cmake/OpenSpineSDKConfig.cmake.in",
+      "path": "projects/esp32/spine/cmake/OpenSpineSDKConfig.cmake.in",
+      "sha256": "62aba0f6119862016dfd7aba91002142566e0a9eedbecca0f26fc8c623ac1469"
+    },
+    {
+      "source_path": "cmake/openspine-sources.cmake",
+      "path": "projects/esp32/spine/cmake/openspine-sources.cmake",
+      "sha256": "a0b1f87bb8707a683750650716d1759bc3c9acd8bad87d3f4140e276b355beb9"
+    },
+    {
+      "source_path": "cmake/toolchains/generic-gcc.cmake",
+      "path": "projects/esp32/spine/cmake/toolchains/generic-gcc.cmake",
+      "sha256": "09f9540ba35fac4e1c5743cc70db2916e2ef994796182750a1b796a535257676"
+    },
+    {
+      "source_path": "docs/API.md",
+      "path": "projects/esp32/spine/docs/API.md",
+      "sha256": "d9c052c85e78298788dc6eb80ad23294a9de60a3ad88cf4898cc74603f167cd7"
+    },
+    {
+      "source_path": "docs/README.md",
+      "path": "projects/esp32/spine/docs/README.md",
+      "sha256": "369c7503e418eabe4f07cc9eff0a2a36261ad315688b1be7627a7e420e3d5cf0"
+    },
+    {
+      "source_path": "docs/BUILDING.md",
+      "path": "projects/esp32/spine/docs/BUILDING.md",
+      "sha256": "b6c6c40d6c7b1270e1d617a7a4bffb3114da4e4b429a48e5d0586c2a7141a22f"
+    },
+    {
+      "source_path": "docs/renderers/display.md",
+      "path": "projects/esp32/spine/docs/renderers/display.md",
+      "sha256": "16f62154858822a71e417e223018208cb14aad0bdbf3f44382b61f8fce602563"
+    },
+    {
+      "source_path": "docs/architecture/overview.md",
+      "path": "projects/esp32/spine/docs/architecture/overview.md",
+      "sha256": "8db93695fcc07f16236f5f4f6afb46c75777a16ffa60a8cddbdf2d4ec7d2c447"
+    },
+    {
+      "source_path": "docs/boards/waveshare-s3-v2.md",
+      "path": "projects/esp32/spine/docs/boards/waveshare-s3-v2.md",
+      "sha256": "9e16eb4679cbe2d96b74848c7ef4fb6bdfe95ce17201c34b69d331de59c805c6"
+    },
+    {
+      "source_path": "docs/assets/pipeline.md",
+      "path": "projects/esp32/spine/docs/assets/pipeline.md",
+      "sha256": "0e677ddf5fb22aa2cb85064ceb1144d8d668f606ba20028396d81f73a686414d"
+    },
+    {
+      "source_path": "docs/porting/porting-guide.md",
+      "path": "projects/esp32/spine/docs/porting/porting-guide.md",
+      "sha256": "91c6ce6869801a37d95da3557f6ea9ac6a259df1e93a69390d5a100b29c3c95f"
+    },
+    {
+      "source_path": "scripts/package_sdk.py",
+      "path": "projects/esp32/spine/scripts/package_sdk.py",
+      "sha256": "4c627db579512ec553d9fd3f8a3b5224a0fdee8daac3588016f2df2b5ec68dbe"
+    },
+    {
+      "source_path": "tools/apply_cute_head.py",
+      "path": "projects/esp32/spine/tools/apply_cute_head.py",
+      "sha256": "b49620763568faa9f6fb7814939a8663b18d4fc1c049dca2c14a1347d879bbe6"
+    },
+    {
+      "source_path": "tools/apply_anime_head.py",
+      "path": "projects/esp32/spine/tools/apply_anime_head.py",
+      "sha256": "525e065d39070cf7a49704982894ca375048211175e93befa7e909167ea38152"
+    },
+    {
+      "source_path": "tools/build_rikka_reskin.py",
+      "path": "projects/esp32/spine/tools/build_rikka_reskin.py",
+      "sha256": "2a208b12de46a26fddf95c3073664f4260955e6410d3b9579202c30d0f9a8e8c"
+    },
+    {
+      "source_path": "tools/apply_body_derived_face.py",
+      "path": "projects/esp32/spine/tools/apply_body_derived_face.py",
+      "sha256": "a95c7101870c1e3e11ae972d74a33b402cec0aa03c8e08d63be108bfb9399155"
+    },
+    {
+      "source_path": "tools/pack_yurine.py",
+      "path": "projects/esp32/spine/tools/pack_yurine.py",
+      "sha256": "f527133826d9e6dd7eb7ce225faa03f7df43a1749316c79125fe2e38a23d798d"
+    },
+    {
+      "source_path": "tools/prepare_reskin.py",
+      "path": "projects/esp32/spine/tools/prepare_reskin.py",
+      "sha256": "047cb1cd307a5654da14d7d2b52567a514d5e1b643eb5b0cf1acd6a7e6e9e869"
+    },
+    {
+      "source_path": "tools/preview_gif.py",
+      "path": "projects/esp32/spine/tools/preview_gif.py",
+      "sha256": "fa926c8e4f929851e42bc6cb44338859bf96e1f16a5016279db8f078dc025f8b"
+    },
+    {
+      "source_path": "tools/inspect_rig.c",
+      "path": "projects/esp32/spine/tools/inspect_rig.c",
+      "sha256": "1fe9bef0563449d48a29e52eb2f977def03d5170ac8805547bad2588f6e27d17"
+    },
+    {
+      "source_path": "tools/spine21_to_json.py",
+      "path": "projects/esp32/spine/tools/spine21_to_json.py",
+      "sha256": "08041f94d16eeccbe17f3e92a6088cb0f943b13135a643d6bdb67dad756200da"
+    },
+    {
+      "source_path": "tools/build_rikka.py",
+      "path": "projects/esp32/spine/tools/build_rikka.py",
+      "sha256": "680861f7f8efd195eee2ec3b2e8f109b15ef9c87705ed49689e69fab9d2eee72"
+    },
+    {
+      "source_path": "tools/apply_mesh_face.py",
+      "path": "projects/esp32/spine/tools/apply_mesh_face.py",
+      "sha256": "4954000231dd04a16538e33522a3b5b7a015635b49086e2fc09a0207992874ba"
+    },
+    {
+      "source_path": "README.md",
+      "path": "projects/esp32/spine/docs/history/README.original.md",
+      "sha256": "e56c6573df416b0cd876ed43be0fc123afe34f1ae234e0b6070752067003ad6a"
+    },
+    {
+      "source_path": "VALIDATION.md",
+      "path": "projects/esp32/spine/docs/history/VALIDATION.original.md",
+      "sha256": "b71aa386eefa37d18af2df7d21baf564864682a1a22b2b6d2ab88feb39d96d87"
+    },
+    {
+      "source_path": "PROJECT_STATUS.md",
+      "path": "projects/esp32/spine/docs/history/PROJECT_STATUS.original.md",
+      "sha256": "d143deb906da62abc299951950d8d68e45c8b72154faaacfbb6df29c6cc4fc1d"
+    }
+  ]
+}

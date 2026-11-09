@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/xorigin/aipi-lite/README_en.md

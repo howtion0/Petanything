@@ -1,0 +1,77 @@
+{
+  "observed_date": "2026-10-28",
+  "scope": "Source research and isolated host component tests; no PetAnything firmware integration",
+  "research_root": ".local/research/tinyrt-upstream-2026-10-28",
+  "core_revision": "350787e0f2367352f9bd974e1875860afe48a6a2",
+  "sdk_revision": "e8467e53f4961e9f18f0142d67043cb2be335aed",
+  "host": "macOS ARM64; Apple Clang 21; Python 3.12 with cryptography and Pillow",
+  "checks": [
+    {
+      "name": "git-connectivity-and-clean-checkouts",
+      "result": "passed",
+      "repositories": 2,
+      "evidence": "research-provenance.json under research_root",
+      "limitations": "Dependencies such as WAMR and LLVM were not built"
+    },
+    {
+      "name": "core-store",
+      "result": "passed",
+      "ctest_passed": 1,
+      "ctest_total": 1,
+      "seconds": 2.22,
+      "evidence": "validation/store/Testing/Temporary/LastTest.log under research_root",
+      "limitations": "Fake NOR and test package verifier; no physical Flash or power-loss test"
+    },
+    {
+      "name": "core-manager",
+      "result": "passed",
+      "ctest_passed": 1,
+      "ctest_total": 1,
+      "seconds": 1.65,
+      "evidence": "validation/manager/Testing/Temporary/LastTest.log under research_root",
+      "limitations": "Runtime and crypto boundaries mocked; no actual WAMR guest execution"
+    },
+    {
+      "name": "core-transport",
+      "result": "passed",
+      "ctest_passed": 1,
+      "ctest_total": 1,
+      "seconds": 1.11,
+      "evidence": "validation/transport/Testing/Temporary/LastTest.log under research_root",
+      "limitations": "C framing tests; no device transport"
+    },
+    {
+      "name": "sdk-transport",
+      "result": "passed",
+      "unittest_passed": 50,
+      "seconds": 0.120,
+      "command": "python3 -B -m unittest discover -s tests/transport -v",
+      "cwd": "tinyrt-sdk under research_root",
+      "evidence": "Tool execution output in this research session; this file is a result summary, not a raw log",
+      "limitations": "Mock BLE peers and pairing; no radio connection"
+    },
+    {
+      "name": "sdk-package-sections",
+      "result": "passed",
+      "unittest_passed": 3,
+      "seconds": 0.033,
+      "command": "python3 -B -m unittest discover -s tests/package -p test_package_sections.py -v",
+      "cwd": "tinyrt-sdk under research_root",
+      "evidence": "Tool execution output in this research session; this file is a result summary, not a raw log",
+      "limitations": "Python cryptographic package checks; not real Wasm/AOT execution validation"
+    }
+  ],
+  "not_performed": [
+    "Complete upstream host suite or Windows runner",
+    "WAMR/LLVM build",
+    "Reduced 384KiB store configuration build/test",
+    "ESP32 cross-compilation",
+    "Firmware flashing or partition changes",
+    "Device game installation or physical BLE test",
+    "PetAnything game runtime integration"
+  ],
+  "reference_revisions": {
+    "espressif/esp-wasmachine": "a07f7c29205a8d668b84163baa4d8ebda2d768b0",
+    "espressif/esp-wdf": "7925a6c4e5c0a308c8e7c6dafd5b67b4550b7819"
+  }
+}

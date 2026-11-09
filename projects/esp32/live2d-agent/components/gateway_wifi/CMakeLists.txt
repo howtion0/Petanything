@@ -1,0 +1,16 @@
+idf_component_register(
+  SRCS
+    "gateway_wifi.c"
+  INCLUDE_DIRS
+    "include"
+  REQUIRES
+    esp_event
+    esp_netif
+    esp_wifi
+    mqtt
+    nvs_flash
+    remote_dispatch
+    remote_gateway
+    remote_protocol
+    remote_wireless
+)

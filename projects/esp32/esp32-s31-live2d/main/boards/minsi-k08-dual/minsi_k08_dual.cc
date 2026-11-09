@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/minsi-k08-dual/minsi_k08_dual.cc

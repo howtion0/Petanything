@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/atommatrix-echo-base/config.h

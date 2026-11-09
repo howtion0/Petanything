@@ -1,0 +1,146 @@
+--- sdk-2.0/common/renderers/lvgl/src/lvgl_renderer.c
+
++++ rk-workspace/common/renderers/lvgl/src/lvgl_renderer.c
+
+@@ -398,8 +398,21 @@
+
+     uint16_t* canvas_rgb565,
+     uint16_t* scratch_rgb565)
+ {
+-    if (!openlive2d_lvgl_renderer_draw_model_rgb565_rows(
+-            model, texture, options, canvas_rgb565, 0, options ? options->canvas_height : 0))
++    return openlive2d_lvgl_renderer_draw_model_rgb565_multi(
++        model, texture, 1, options, canvas_rgb565, scratch_rgb565);
++}
++
++int openlive2d_lvgl_renderer_draw_model_rgb565_multi(
++    csmModel* model,
++    const OpenLive2DLVGLTexture* textures,
++    int texture_count,
++    const OpenLive2DLVGLDrawOptions* options,
++    uint16_t* canvas_rgb565,
++    uint16_t* scratch_rgb565)
++{
++    if (!openlive2d_lvgl_renderer_draw_model_rgb565_rows_multi(
++            model, textures, texture_count, options, canvas_rgb565, 0,
++            options ? options->canvas_height : 0))
+     {
+         return 0;
+     }
+@@ -414,9 +427,23 @@
+
+     int row_start,
+     int row_end)
+ {
+-    return openlive2d_lvgl_renderer_draw_model_rgb565_rect(
++    return openlive2d_lvgl_renderer_draw_model_rgb565_rows_multi(
++        model, texture, 1, options, canvas_rgb565, row_start, row_end);
++}
++
++int openlive2d_lvgl_renderer_draw_model_rgb565_rows_multi(
++    csmModel* model,
++    const OpenLive2DLVGLTexture* textures,
++    int texture_count,
++    const OpenLive2DLVGLDrawOptions* options,
++    uint16_t* canvas_rgb565,
++    int row_start,
++    int row_end)
++{
++    return openlive2d_lvgl_renderer_draw_model_rgb565_rect_multi(
+         model,
+-        texture,
++        textures,
++        texture_count,
+         options,
+         canvas_rgb565,
+         0,
+@@ -435,25 +462,48 @@
+
+     int x_end,
+     int y_end)
+ {
+-    if (!model || !texture || !options || !canvas_rgb565)
+-    {
+-        return 0;
+-    }
+-    if (options->canvas_width <= 0 || options->canvas_height <= 0 ||
+-        texture->width <= 0 || texture->height <= 0)
+-    {
+-        return 0;
+-    }
+-    if (texture->format == OPENLIVE2D_LVGL_TEXTURE_RGB565_A8)
+-    {
+-        if (!texture->rgb565 || !texture->a8)
++    return openlive2d_lvgl_renderer_draw_model_rgb565_rect_multi(
++        model, texture, 1, options, canvas_rgb565,
++        x_start, y_start, x_end, y_end);
++}
++
++int openlive2d_lvgl_renderer_draw_model_rgb565_rect_multi(
++    csmModel* model,
++    const OpenLive2DLVGLTexture* textures,
++    int texture_count,
++    const OpenLive2DLVGLDrawOptions* options,
++    uint16_t* canvas_rgb565,
++    int x_start,
++    int y_start,
++    int x_end,
++    int y_end)
++{
++    if (!model || !textures || texture_count <= 0 || !options || !canvas_rgb565)
++    {
++        return 0;
++    }
++    if (options->canvas_width <= 0 || options->canvas_height <= 0)
++    {
++        return 0;
++    }
++    for (int texture_index = 0; texture_index < texture_count; ++texture_index)
++    {
++        const OpenLive2DLVGLTexture* texture = &textures[texture_index];
++        if (texture->width <= 0 || texture->height <= 0)
+         {
+             return 0;
+         }
+-    }
+-    else if (!texture->rgba8888)
+-    {
+-        return 0;
++        if (texture->format == OPENLIVE2D_LVGL_TEXTURE_RGB565_A8)
++        {
++            if (!texture->rgb565 || !texture->a8)
++            {
++                return 0;
++            }
++        }
++        else if (!texture->rgba8888)
++        {
++            return 0;
++        }
+     }
+     if (x_start < 0)
+     {
+@@ -517,7 +567,7 @@
+
+     float max_y = -FLT_MAX;
+     for (int d = 0; d < drawable_count; ++d)
+     {
+-        if (opacities[d] <= 0.01f || texture_indices[d] < 0)
++        if (opacities[d] <= 0.01f || texture_indices[d] < 0 || texture_indices[d] >= texture_count)
+         {
+             continue;
+         }
+@@ -579,10 +629,11 @@
+
+     for (int item_index = 0; item_index < draw_item_count; ++item_index)
+     {
+         int d = draw_items[item_index].drawable_index;
+-        if (opacities[d] <= 0.01f || texture_indices[d] < 0)
++        if (opacities[d] <= 0.01f || texture_indices[d] < 0 || texture_indices[d] >= texture_count)
+         {
+             continue;
+         }
++        const OpenLive2DLVGLTexture* texture = &textures[texture_indices[d]];
+         for (int i = 0; i + 2 < index_counts[d]; i += 3)
+         {
+             unsigned short ia = indices[d][i];

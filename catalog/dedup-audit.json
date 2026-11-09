@@ -1,0 +1,511 @@
+{
+  "scope": "导入清单中的C/C++/Python/JS/TS/shell源码；按解析后的实际文件路径统计；不遍历构建缓存、模型或依赖缓存。",
+  "groups": [
+    {
+      "sha256": "4b745af45f23d06282bdd75b07964b735993b5b32d75be07b480a349d4453a25",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/docker/firmware-builder/entrypoint.sh",
+        "projects/esp32/xiaozhi-live2d/docker/firmware-builder/entrypoint.sh"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "176925109efc8aafb7b034c0f7a0ca396c557ab4c9d107493a2aee1f27d8a03f",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/docker/firmware-builder/firmware_builder.py",
+        "projects/esp32/xiaozhi-live2d/docker/firmware-builder/firmware_builder.py"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "4db73b640d9b2ed4334e669ec17afeb862c778de950027f3bde36441e34b1998",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/docker/firmware-builder/test_firmware_builder.py",
+        "projects/esp32/xiaozhi-live2d/docker/firmware-builder/test_firmware_builder.py"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "8b5efedc4b59ac3d250634524f04641e886fb0f378fc3d6325cb26897c81a54b",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/tests/model_preview.c",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/tests/model_preview.c"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "afa8a8eb027b211ea26418ed00e1f9bd672600914444b05ce9bd0d58b0f31d71",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/tests/stubs/esp_heap_caps.h",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/tests/stubs/esp_heap_caps.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "d88ff752b0760447a22c1ab69a3f56752c4737c2dfcb49b7a7b9fff796afe63f",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/tests/stubs/esp_log.h",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/tests/stubs/esp_log.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "816bd89d53bb114c9b2abe9d7699ac05bccfe6aa44a92a609aa8f51fb9d9f2af",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/live2d_components/atri_runtime/tests/stubs/esp_timer.h",
+        "projects/esp32/xiaozhi-live2d/live2d_components/atri_runtime/tests/stubs/esp_timer.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "8a7f00c821bc9f8efd28b212060f64cb6012c9802340f50212ea76232d8e73a7",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/audio_debug_server.py",
+        "projects/esp32/xiaozhi-live2d/scripts/audio_debug_server.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "80f51aeeb9f45a02d9890cd942916d15729c398e9997dc9316bfef53961c3798",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/build.py",
+        "projects/esp32/xiaozhi-live2d/scripts/build.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "d2fbb8f9fee99758c16f9c6f168dec2ebaa9225d5c2a86de946ea4ff12597a82",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/build_default_assets.py",
+        "projects/esp32/xiaozhi-live2d/scripts/build_default_assets.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "072a5eccda8edaca73d4a57dc5e1b0556b302e612d89489a491d34f2eada8c08",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/download_github_runs.py",
+        "projects/esp32/xiaozhi-live2d/scripts/download_github_runs.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "f205cefcaf38d06d392ddb38bc6149102526b3ee8be6b06214c573ac43385787",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/gen_lang.py",
+        "projects/esp32/xiaozhi-live2d/scripts/gen_lang.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "363528fab8f5152753228fff2403b3127fc95e51b35904923f3dcf426f16e439",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/mp3_to_ogg.sh",
+        "projects/esp32/xiaozhi-live2d/scripts/mp3_to_ogg.sh"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "5f6ad7509e55749e0f54d54309413a2d1d28825351adcd22235d3b43504ecee4",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/prepare_klee.py",
+        "projects/esp32/xiaozhi-live2d/scripts/prepare_klee.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "31c053f64a184ac4d6b067233f2edfa4aeb6f2af8ab3088abddf4a9ffb232a4a",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/prepare_klee_motions.py",
+        "projects/esp32/xiaozhi-live2d/scripts/prepare_klee_motions.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "4b3feb5c31b87609249a5c92f5de300eaa2375dbf57ec2c82cd2a53c62308cb0",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/versions.py",
+        "projects/esp32/xiaozhi-live2d/scripts/versions.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "407fab3b4640c9e28f79f73c2fd1d5e101a74086df322440c4070c056c682fed",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/ogg_converter/xiaozhi_ogg_converter.py",
+        "projects/esp32/xiaozhi-live2d/scripts/ogg_converter/xiaozhi_ogg_converter.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "87c7ddbbf3670dd7fe0646f30e3d17dea5edf283a77cca25d36daf957c6e8f6f",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/Image_Converter/LVGLImage.py",
+        "projects/esp32/xiaozhi-live2d/scripts/Image_Converter/LVGLImage.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "d7efeff09b30a68eb736031a8968de440d4be54591d01e2ce27d95b6dc3ede86",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/Image_Converter/lvgl_tools_gui.py",
+        "projects/esp32/xiaozhi-live2d/scripts/Image_Converter/lvgl_tools_gui.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "a6d6ef41d32731a9b67127f86357a5a74a0a9b6506a27460e16407ba56adc9a6",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/p3_tools/batch_convert_gui.py",
+        "projects/esp32/xiaozhi-live2d/scripts/p3_tools/batch_convert_gui.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "6edaf53ebc8ac42f50813ede5c8f0d8a4b53070884aa704d23426f9016c9f6a3",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/p3_tools/convert_audio_to_p3.py",
+        "projects/esp32/xiaozhi-live2d/scripts/p3_tools/convert_audio_to_p3.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "11e4e51b3dd13e632de3cb4732618304d435920e59bb1a4023a21c80849a0b56",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/p3_tools/convert_p3_to_audio.py",
+        "projects/esp32/xiaozhi-live2d/scripts/p3_tools/convert_p3_to_audio.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "f2f57e1a264470d54f32366456ca0650431d91f64f8cdb9ff80005e15287b83a",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/p3_tools/p3_gui_player.py",
+        "projects/esp32/xiaozhi-live2d/scripts/p3_tools/p3_gui_player.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "57ffd1de52a657868bec74a4803a2a8d5cb8bef245d620a22fae2e952431ae3c",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/p3_tools/play_p3.py",
+        "projects/esp32/xiaozhi-live2d/scripts/p3_tools/play_p3.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "763bfd85673398c8cfecb142054a69dee6c90f665c2421c36ddcc293301e825a",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/tests/live2d_runtime_test.cc",
+        "projects/esp32/xiaozhi-live2d/scripts/tests/live2d_runtime_test.cc"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "f85b1386cb1180d85315c79cd52f3083306e2c3637b7146e05937be7186d2b9b",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/tests/test_build.py",
+        "projects/esp32/xiaozhi-live2d/scripts/tests/test_build.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "7a1c4f1e992d24acbeddcdfb0f5bcc33b2ccdce0a57a0e9aab75507c8f146982",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/tests/test_build_default_assets.py",
+        "projects/esp32/xiaozhi-live2d/scripts/tests/test_build_default_assets.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "469b50dc22363ad127d44a5fa496510e7efe8d77612afd31fe1f0d8554fa1161",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/tests/test_deferred_mqtt_close.py",
+        "projects/esp32/xiaozhi-live2d/scripts/tests/test_deferred_mqtt_close.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "0557335fa512967c858b3221fc166fdefc4d2e5ef75aa3c629a6d7ac5e77a8d4",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/tests/test_live2d_runtime.py",
+        "projects/esp32/xiaozhi-live2d/scripts/tests/test_live2d_runtime.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "24785c3ea453722b8d3d06492d3d7441f65bc3b905948daa20ca3503658b4f15",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/spiffs_assets/build.py",
+        "projects/esp32/xiaozhi-live2d/scripts/spiffs_assets/build.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "6e9efa59fb98e33aff076f3068d334cd375e3c09140a562687dea4baaaed4011",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/spiffs_assets/build_all.py",
+        "projects/esp32/xiaozhi-live2d/scripts/spiffs_assets/build_all.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "2b61699f08e97a53d5c3406d8be9d962042877b674ebc28c3d5b324ee13d389c",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/spiffs_assets/pack_model.py",
+        "projects/esp32/xiaozhi-live2d/scripts/spiffs_assets/pack_model.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "4447159c543d4c726e8a73d65c82e745706a4145bb751b51c7e332993bd9b574",
+      "paths": [
+        "projects/esp32/esp32-s31-live2d/scripts/spiffs_assets/spiffs_assets_gen.py",
+        "projects/esp32/xiaozhi-live2d/scripts/spiffs_assets/spiffs_assets_gen.py"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "93ce5e3c3db248a6533c5018bb0c1a13b31225e42106bb40c015b1d62860decf",
+      "paths": [
+        "link/xiaozhi/boards/zhengchen/cam-ml307/mcp_controller.cc",
+        "link/xiaozhi/boards/zhengchen/cam/mcp_controller.cc"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "c2003d172999faa762b7f3688a35864d673ce606efe6eb1ff2994b79130f738d",
+      "paths": [
+        "link/xiaozhi/boards/zhengchen/cam-ml307/power_manager.h",
+        "link/xiaozhi/boards/zhengchen/cam/power_manager.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "4a5da31c3a7ffdf4654654ce082080420e521da3a833918a3d58896e230c4f23",
+      "paths": [
+        "link/xiaozhi/boards/alientek/atk-dnesp32s3-box2-4g/power_manager.h",
+        "link/xiaozhi/boards/alientek/atk-dnesp32s3-box2-wifi/power_manager.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "5a05beef6cd6d35ff34a79bb7fbbd94d94a47931ba18c1c5caba375f19685b21",
+      "paths": [
+        "link/xiaozhi/boards/lceda-course-examples/eda-super-bear/oscillator.cc",
+        "link/xiaozhi/boards/otto-robot/oscillator.cc"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "603e6f6a0187c87b7ef504af392c0a695b86b9fc6104a51d1bc5487ba93931a6",
+      "paths": [
+        "link/xiaozhi/boards/lceda-course-examples/eda-super-bear/oscillator.h",
+        "link/xiaozhi/boards/otto-robot/oscillator.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "319ae54e5b2dd5481af696d5fff785721ce3e40ef31691d2264474bf04752b80",
+      "paths": [
+        "link/xiaozhi/boards/kevin/c3/led_strip_control.h",
+        "link/xiaozhi/boards/waveshare/esp32-c6-lcd-0.85/led_strip_control.h",
+        "link/xiaozhi/boards/waveshare/esp32-s3-lcd-0.85/led_strip_control.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "91df35d1e2aa4b639465936f580524df3fecde2b7551416b301d5c54bd90c7f9",
+      "paths": [
+        "link/xiaozhi/boards/waveshare/esp32-c6-touch-lcd-1.54/power_manager.h",
+        "link/xiaozhi/boards/waveshare/esp32-s3-lcd-0.85/power_manager.h",
+        "link/xiaozhi/boards/waveshare/esp32-s3-touch-lcd-1.54/power_manager.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "80b51cfe2f4dcee4fa7df8ef5856469a36786ff85678e1f86871953fb5f628f8",
+      "paths": [
+        "link/xiaozhi/boards/waveshare/esp32-c6-lcd-0.85/power_manager.h",
+        "link/xiaozhi/boards/waveshare/esp32-c6-lcd-1.69/power_manager.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "b0c78f07af7401d427e04f575f4732bd84ee1966becfff4c35fbb458dc577fcc",
+      "paths": [
+        "link/xiaozhi/boards/electron-bot/otto_icon_font.c",
+        "link/xiaozhi/boards/otto-robot/otto_icon_font.c"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "fae1ab605b79ba8957310facc93d069eee506c7bcd4f7dac3fdb104c66f5b6e7",
+      "paths": [
+        "link/xiaozhi/boards/espressif/esp-hi/adc_pdm_audio_codec.h",
+        "link/xiaozhi/boards/espressif/esp-sensairshuttle/adc_pdm_audio_codec.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "350471ee917d64460cdbcf1698d6861113bd43c9d17a0fc3cbffa83864f42df2",
+      "paths": [
+        "link/xiaozhi/boards/espressif/esp32-s3-korvo-2-v3.0-rndis/config.h",
+        "link/xiaozhi/boards/espressif/esp32-s3-korvo-2-v3.0/config.h"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "ee49492b30297ae1824b3b12b5992985f8de32e3cc3967dc006cece7dcdb6d02",
+      "paths": [
+        "link/xiaozhi/boards/espressif/esp32-s3-lcd-ev-board-2/esp_lcd_gc9503.c",
+        "link/xiaozhi/boards/espressif/esp32-s3-lcd-ev-board/esp_lcd_gc9503.c"
+      ],
+      "decision": "retain",
+      "reason": "不同上游板型身份保留；当前同字节不意味着应绑定未来修改。"
+    },
+    {
+      "sha256": "ca5dd04085fe795e3b33c9e61803f753e41fa6e697d6f079c95dc6be43638595",
+      "paths": [
+        "link/xiaozhi/display/lvgl_display/gif/gifdec_mve.h",
+        "projects/linux/rk3506-live2d/lib/vendor/lvgl/lvgl/src/libs/gif/gifdec_mve.h"
+      ],
+      "decision": "retain",
+      "reason": "第三方发行包或版本边界保留；不拆散独立依赖。"
+    },
+    {
+      "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3",
+      "paths": [
+        "projects/linux/rk3506-live2d/third_party/opengl/stb/stb_image.h",
+        "vision/openmv/stb_image.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "788ed025536431f7197efa9f8d3c2b98f83e94da7d00c9b68180f403a4eac29f",
+      "paths": [
+        "projects/esp32/live2d-agent/components/esp_lcd_sh8601/esp_lcd_sh8601.c",
+        "projects/linux/rk3506-live2d/boards/esp32s3-touch-amoled-1-8/esp-idf/components/esp_lcd_sh8601/esp_lcd_sh8601.c"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "ee2ab49b18205f7badd5986ed134e39aec42ec849efb0b57acf5fe11ed5ea67b",
+      "paths": [
+        "projects/esp32/live2d-agent/components/esp_lcd_sh8601/include/esp_lcd_sh8601.h",
+        "projects/linux/rk3506-live2d/boards/esp32s3-touch-amoled-1-8/esp-idf/components/esp_lcd_sh8601/include/esp_lcd_sh8601.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "efc74a68271e1332e7047e5860c87fe67665b50952e0cb72282c951082c76099",
+      "paths": [
+        "projects/esp32/live2d-agent/common/core/include/Live2DCubismCore.h",
+        "projects/linux/rk3506-live2d/common/core/include/Live2DCubismCore.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "ac37a1813344dcb5ab43d63990b9d8689a5cfbc60ed283d7de29681579aba7b4",
+      "paths": [
+        "projects/esp32/live2d-agent/common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h",
+        "versions/openlive2d-sdk-2.0/original/common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h"
+      ],
+      "decision": "retain",
+      "reason": "重要历史基线原文保留供对照。"
+    },
+    {
+      "sha256": "75831940cd7f5f51defbb5db1ff84b0a783e90084f8314875e32eaa26e2db8ac",
+      "paths": [
+        "projects/esp32/live2d-agent/common/renderers/lvgl/src/lvgl_renderer.c",
+        "versions/openlive2d-sdk-2.0/original/common/renderers/lvgl/src/lvgl_renderer.c"
+      ],
+      "decision": "retain",
+      "reason": "重要历史基线原文保留供对照。"
+    },
+    {
+      "sha256": "35bbfb7323e2d028eaff6a00b3f9de07a359e3e66aab205aeff3fdaaf1fb9084",
+      "paths": [
+        "projects/linux/rk3506-live2d/examples/linux_lvgl_x11/config/lv_conf.h",
+        "projects/linux/rk3506-live2d/examples/linux_lvgl_x11_esp32_sim/config/lv_conf.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "b61cc6d9fd803eeaa267e32710233ab74217f567c55111e804dcdd96b3a4836d",
+      "paths": [
+        "projects/esp32/live2d-agent/scripts/esp-idf/export.sh",
+        "versions/openlive2d-sdk-2.0/original/scripts/esp-idf/export.sh"
+      ],
+      "decision": "retain",
+      "reason": "保留各工程脚本／测试上下文；含按__file__定位工程的入口，未做无依据参数化。"
+    },
+    {
+      "sha256": "dba7707b4b0c9ea7a7a975dbb911bf6d07a1a3ac3b2a01f6e0cf1d96a3cdb2bf",
+      "paths": [
+        "core/spine/common/runtime/SkeletonBinary.c",
+        "experiments/desktop-spine-lvgl/src/spine21/SkeletonBinary.c"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    },
+    {
+      "sha256": "ac93dbc542e22211da021d7a99451f44a8fc123163fff80f1356d0ceb250e40c",
+      "paths": [
+        "core/spine/common/runtime/SkeletonBinary.h",
+        "experiments/desktop-spine-lvgl/src/spine21/SkeletonBinary.h"
+      ],
+      "decision": "retain",
+      "reason": "不同应用、适配或历史上下文保留；不凭哈希相同改变调用路径和依赖边界。"
+    }
+  ]
+}

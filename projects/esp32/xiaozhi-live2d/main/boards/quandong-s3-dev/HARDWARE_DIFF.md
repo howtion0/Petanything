@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/quandong-s3-dev/HARDWARE_DIFF.md

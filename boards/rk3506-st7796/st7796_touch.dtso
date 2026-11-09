@@ -1,0 +1,46 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+	fragment@0 {
+		target-path = "/pinctrl/gpio@ff940000";
+		__overlay__ {
+			phandle = <0x500>;
+			#gpio-cells = <2>;
+			#interrupt-cells = <2>;
+			interrupt-controller;
+			gpio-controller;
+			ctp_rst_release: ctp-rst-release {
+				gpio-hog;
+				gpios = <6 0>; /* RM_IO6, GPIO_ACTIVE_HIGH */
+				output-high;
+				line-name = "ctp-rst-release";
+			};
+		};
+	};
+
+	fragment@1 {
+		target-path = "/i2c@ff060000/ft5406@38";
+		__overlay__ {
+			status = "okay";
+			reset-gpios = <0x500 6 1>; /* RM_IO6, active low */
+			interrupts-extended = <0x500 5 8>; /* RM_IO5, level low */
+			touchscreen-size-x = <320>;
+			touchscreen-size-y = <480>;
+		};
+	};
+
+	fragment@2 {
+		target-path = "/i2c@ff060000/gt911@14";
+		__overlay__ {
+			status = "disabled";
+		};
+	};
+
+	fragment@3 {
+		target-path = "/i2c@ff060000/gt9271@5d";
+		__overlay__ {
+			status = "disabled";
+		};
+	};
+};

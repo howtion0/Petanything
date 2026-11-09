@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/atoms3r-cam-m12-echo-base/atoms3r_cam_m12_echo_base.cc

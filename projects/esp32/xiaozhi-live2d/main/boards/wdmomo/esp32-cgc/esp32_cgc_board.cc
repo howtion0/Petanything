@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/wdmomo/esp32-cgc/esp32_cgc_board.cc

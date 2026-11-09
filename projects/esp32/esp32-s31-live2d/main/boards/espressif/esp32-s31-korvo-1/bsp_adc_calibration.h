@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/espressif/esp32-s31-korvo-1/bsp_adc_calibration.h

@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/du-chatx/power_manager.h

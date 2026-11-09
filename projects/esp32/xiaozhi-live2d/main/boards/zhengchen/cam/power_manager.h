@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/zhengchen/cam/power_manager.h

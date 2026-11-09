@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/labplus/ledong-v2/labplus_ledong_v2.cc

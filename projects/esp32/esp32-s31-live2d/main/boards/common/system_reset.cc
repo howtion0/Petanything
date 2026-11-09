@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/common/system_reset.cc

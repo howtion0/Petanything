@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/wdmomo/esp32-cgc-144/power_manager_lite.h

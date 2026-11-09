@@ -1,0 +1,568 @@
+{
+  "id": "esp32-live2d-agent",
+  "archive": "live2desp32agent-main.zip",
+  "archive_sha256": "74542b2557e69234a1a6bf71016242ed14d25bc46caf934c56654514ee6e6804",
+  "user_context": "用户注明的英特尔杯国一代码基线",
+  "files": [
+    {
+      "source_path": ".gitattributes",
+      "path": "projects/esp32/live2d-agent/.gitattributes",
+      "sha256": "ffb96674191f4bd91b90cb2454d534ce467fc4126f23da189e34b812fdea0362"
+    },
+    {
+      "source_path": ".gitignore",
+      "path": "projects/esp32/live2d-agent/.gitignore",
+      "sha256": "9c19991bb9c919e12a73691d3ec7bde67ef1a04737e604ee92a1b5694f5f3356"
+    },
+    {
+      "source_path": "CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/CMakeLists.txt",
+      "sha256": "41418d9ae2bfa098224787e8e74d0b52d4ddee4c69d139e4d6425c51c54bf847"
+    },
+    {
+      "source_path": "README.md",
+      "path": "projects/esp32/live2d-agent/README.md",
+      "sha256": "d06524dc4b9e8b1971478c052739cea992fceb3fd1f5f8b583f56a28ac63f126"
+    },
+    {
+      "source_path": "VERSION",
+      "path": "projects/esp32/live2d-agent/VERSION",
+      "sha256": "51ff0d2f0d3a5d61edec31785532ea0d570f8c348d58b15b94ff9c2ca6e926a4"
+    },
+    {
+      "source_path": "common/core/include/Live2DCubismCore.h",
+      "path": "projects/esp32/live2d-agent/common/core/include/Live2DCubismCore.h",
+      "sha256": "efc74a68271e1332e7047e5860c87fe67665b50952e0cb72282c951082c76099"
+    },
+    {
+      "source_path": "common/core/include/PurismCore.h",
+      "path": "projects/esp32/live2d-agent/common/core/include/PurismCore.h",
+      "sha256": "5dbd05fb1a8a08293595e740e0803ee028f42bcd07f7ca6e6774aba6ef4e309e"
+    },
+    {
+      "source_path": "common/core/purism/.gitignore",
+      "path": "projects/esp32/live2d-agent/common/core/purism/.gitignore",
+      "sha256": "08833a0655361a2262f0dccbbb255d4817b13adc839983a973e9214edcc90317"
+    },
+    {
+      "source_path": "common/core/purism/LICENSE",
+      "path": "projects/esp32/live2d-agent/common/core/purism/LICENSE",
+      "sha256": "eea3f770bbf2cdfc783796ef9b1895953d4c97e50af57fafbb6504db12bcd7e8"
+    },
+    {
+      "source_path": "common/core/purism/README.md",
+      "path": "projects/esp32/live2d-agent/common/core/purism/README.md",
+      "sha256": "dd539a59e3c21efcb2779199573981047b2e950c4143fa23004451d5db41d58e"
+    },
+    {
+      "source_path": "common/core/purism/include/Live2DCubismCore.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/include/Live2DCubismCore.h",
+      "sha256": "47956823261c2ba99b407a9ee8f470d6a5ca126ba1e853dbb67b978f614d6432"
+    },
+    {
+      "source_path": "common/core/purism/include/PurismCore.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/include/PurismCore.h",
+      "sha256": "5dbd05fb1a8a08293595e740e0803ee028f42bcd07f7ca6e6774aba6ef4e309e"
+    },
+    {
+      "source_path": "common/core/purism/src/arena.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/arena.c",
+      "sha256": "f04d9821c2adcafa828a7db2a2ae2ab02ff49b19e60cf8bb178dc553caa4e8db"
+    },
+    {
+      "source_path": "common/core/purism/src/arena.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/arena.h",
+      "sha256": "ddda23ac63726bf14388bf5ee48882cfe86b929bfa6d8c648322b766e72fecfb"
+    },
+    {
+      "source_path": "common/core/purism/src/array.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/array.h",
+      "sha256": "c4c29b51b65e1cdfea2f58b02952c3342913709f7aa29b65486fc61b4a2b1a31"
+    },
+    {
+      "source_path": "common/core/purism/src/artmesh.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/artmesh.c",
+      "sha256": "31e71c46fb812b94db7da3e978530c01591ac06752d25145547fdc69ac56c86d"
+    },
+    {
+      "source_path": "common/core/purism/src/artmesh.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/artmesh.h",
+      "sha256": "6202d1e8330a75f6640fde377ac969bd16be0340c39a37f3ab2ba2dcadd825bc"
+    },
+    {
+      "source_path": "common/core/purism/src/blendshape.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/blendshape.c",
+      "sha256": "917f8e79af91ac12507d4d485434015128a1fe7565dbd1ff83fd10c7247101b5"
+    },
+    {
+      "source_path": "common/core/purism/src/blendshape.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/blendshape.h",
+      "sha256": "dbad7b0d1154015bffd84f0598ac4d032437326564e4ddfdd92a336c317a71c3"
+    },
+    {
+      "source_path": "common/core/purism/src/core.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/core.c",
+      "sha256": "3586eb93715c55723d4eeed0d621394a5faa8bb4cf2d7cf0e3b96de68ae6f53f"
+    },
+    {
+      "source_path": "common/core/purism/src/debug.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/debug.c",
+      "sha256": "75dcb2967580c0888dc489bbf6eec0c0c7816feb372a1060550b2f4d244f66af"
+    },
+    {
+      "source_path": "common/core/purism/src/debug.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/debug.h",
+      "sha256": "989f3c33e7baf09db153a956ace4a4a1b1b46f3ba8186afedf1472e3c0adbb37"
+    },
+    {
+      "source_path": "common/core/purism/src/deformer.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/deformer.c",
+      "sha256": "42a7db3a995b8b52835ddfe14940bfadbaa7843c60dfac725be10d2920d4fb3b"
+    },
+    {
+      "source_path": "common/core/purism/src/deformer.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/deformer.h",
+      "sha256": "9866abe27d2f60cf1d73fee636302b39b664432d3ad76a4acddc337cab9c5d26"
+    },
+    {
+      "source_path": "common/core/purism/src/error.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/error.h",
+      "sha256": "ca7890946148f2acd05d25589ab5044f4e84bb4a74304704eb441dc1ce0211f2"
+    },
+    {
+      "source_path": "common/core/purism/src/gather.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/gather.h",
+      "sha256": "92a2bff8ea148f5bf247da527088b6f1e068fbfe7b60f657fd235fc4fd0306f4"
+    },
+    {
+      "source_path": "common/core/purism/src/glue.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/glue.c",
+      "sha256": "f826a329bd26c4dc9be8ef63c2e95ae9e1e8ac62abb7db431c13bc8abef1e032"
+    },
+    {
+      "source_path": "common/core/purism/src/glue.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/glue.h",
+      "sha256": "f47ad0767efb4e6dd93209e78594a9be8f49ce1ceb9ad6c33a3ca657c4b66a96"
+    },
+    {
+      "source_path": "common/core/purism/src/interpolate.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/interpolate.c",
+      "sha256": "a8b723c4b592149eccca46fc01cb9d51de6842a8e7efcc784783adc036556dd5"
+    },
+    {
+      "source_path": "common/core/purism/src/interpolate.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/interpolate.h",
+      "sha256": "e6a213f0c349401ea509ce0af014525950b640464465cb12f7517340e5c9cc6b"
+    },
+    {
+      "source_path": "common/core/purism/src/math2.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/math2.c",
+      "sha256": "7a0fa33113fe3c4808bc4bd9e20b4be2725cabfee942ac03666c33397a20ffc2"
+    },
+    {
+      "source_path": "common/core/purism/src/math2.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/math2.h",
+      "sha256": "a69f384d47ea25bcbf1d11a5cb497ebd0784848df4973e2d58513e4099d0782d"
+    },
+    {
+      "source_path": "common/core/purism/src/moc3.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/moc3.c",
+      "sha256": "dd048e6e720be5d0e899637d6e04b48bbf16ed630368d3d354d6b98ee38d588e"
+    },
+    {
+      "source_path": "common/core/purism/src/moc3.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/moc3.h",
+      "sha256": "b16fc2f98c8c9527d06565948e17346d715b89c653679337c2fb7120cfa67a5f"
+    },
+    {
+      "source_path": "common/core/purism/src/model.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/model.c",
+      "sha256": "d6ed973d5e803fd9e88c74509e376addd5dff466b0bee498f18dd632e667be28"
+    },
+    {
+      "source_path": "common/core/purism/src/model.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/model.h",
+      "sha256": "3179ea3c5e5c027d336a98b134d27d47717a9abf0bfda75c1c4e9c32a83d9ec2"
+    },
+    {
+      "source_path": "common/core/purism/src/offscreen.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/offscreen.c",
+      "sha256": "66784430041529a16a274d6c7fb11e242209f4237222b9811f88fea4c456c62d"
+    },
+    {
+      "source_path": "common/core/purism/src/offscreen.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/offscreen.h",
+      "sha256": "0831729be831a59f6272f1952acf251c41dd448c062783922a213e35969c5ef0"
+    },
+    {
+      "source_path": "common/core/purism/src/param.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/param.c",
+      "sha256": "2ed4a2ce48712f7323a93204ae44de5418089b6b479c10d3fc118a5bd83bc584"
+    },
+    {
+      "source_path": "common/core/purism/src/param.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/param.h",
+      "sha256": "bfe63b287747b394493d2e89def3b3d726d0b7a458ac3065fecb8af298493d87"
+    },
+    {
+      "source_path": "common/core/purism/src/part.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/part.c",
+      "sha256": "33c9a118dbd1049f90f845134527389d84fef3d3364926b421c9f6fad0059de6"
+    },
+    {
+      "source_path": "common/core/purism/src/part.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/part.h",
+      "sha256": "f7acd1dd3e4468d2e8784bee72229aaf9708ba9876bf8b7a5b096bd37b917721"
+    },
+    {
+      "source_path": "common/core/purism/src/private.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/private.h",
+      "sha256": "2aa775a135ccd105a7f32ca48e3ec8e761a233012b1fd419b8f0473bb67d8208"
+    },
+    {
+      "source_path": "common/core/purism/src/render.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/render.c",
+      "sha256": "dd72e3ebc99fca7e1dc31b944439ac585d327be50c09ffaaa189d21ca399c2f0"
+    },
+    {
+      "source_path": "common/core/purism/src/render.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/render.h",
+      "sha256": "b9bb0d34b4ff2716d8ae0e54b6662ea84349c8638679cf5a3ee33a64ee7784e5"
+    },
+    {
+      "source_path": "common/core/purism/src/update.c",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/update.c",
+      "sha256": "a7549c9d2075ec91e5333dca24997cab94b91c45b959b40059400133eda5254a"
+    },
+    {
+      "source_path": "common/core/purism/src/update.h",
+      "path": "projects/esp32/live2d-agent/common/core/purism/src/update.h",
+      "sha256": "77c37e355083e47eaaa0753dc4e9076e5cb7988d572e8dbf58a4f7dc946053c3"
+    },
+    {
+      "source_path": "common/renderers/lvgl/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/common/renderers/lvgl/CMakeLists.txt",
+      "sha256": "251c021d41301b72b63d3df5e64e2b932e4938a18e21ca629269c5734d6633a6"
+    },
+    {
+      "source_path": "common/renderers/lvgl/README.md",
+      "path": "projects/esp32/live2d-agent/common/renderers/lvgl/README.md",
+      "sha256": "e4b456278ec06486d5a2990c1534e9486abe14329ceed403829634657f4af003"
+    },
+    {
+      "source_path": "common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h",
+      "path": "projects/esp32/live2d-agent/common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h",
+      "sha256": "ac37a1813344dcb5ab43d63990b9d8689a5cfbc60ed283d7de29681579aba7b4"
+    },
+    {
+      "source_path": "common/renderers/lvgl/src/lvgl_renderer.c",
+      "path": "projects/esp32/live2d-agent/common/renderers/lvgl/src/lvgl_renderer.c",
+      "sha256": "75831940cd7f5f51defbb5db1ff84b0a783e90084f8314875e32eaa26e2db8ac"
+    },
+    {
+      "source_path": "components/audio_tone/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/audio_tone/CMakeLists.txt",
+      "sha256": "5fb5784ec09542e4367f99007ffaf87ee8be63a2ba3086021fb8b36c43b47781"
+    },
+    {
+      "source_path": "components/audio_tone/audio_tone.c",
+      "path": "projects/esp32/live2d-agent/components/audio_tone/audio_tone.c",
+      "sha256": "aea34eeffc13a021683ab78965f3fe3fbc10b6564b0bad0e733a9570df88fde3"
+    },
+    {
+      "source_path": "components/audio_tone/include/audio_tone.h",
+      "path": "projects/esp32/live2d-agent/components/audio_tone/include/audio_tone.h",
+      "sha256": "6c71cfb4c02088f54fb45b96bfa26dcd4240f86a14099dd56406768d47a90c2a"
+    },
+    {
+      "source_path": "components/es8311/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/es8311/CMakeLists.txt",
+      "sha256": "8df143fc93dc2115e3e32da3336ab7efc2f61f815343dff69029d90abbf12f64"
+    },
+    {
+      "source_path": "components/es8311/es8311.c",
+      "path": "projects/esp32/live2d-agent/components/es8311/es8311.c",
+      "sha256": "74aa6b58be33961ab6586c442fa78ad5474b659dd3cafd08d3ac012adcf8b715"
+    },
+    {
+      "source_path": "components/es8311/es8311.h",
+      "path": "projects/esp32/live2d-agent/components/es8311/es8311.h",
+      "sha256": "177e921744756f32e3cc84a3b62542f8dbf0bb38566132727acfec6dfc730ef8"
+    },
+    {
+      "source_path": "components/es8311/es8311_reg.h",
+      "path": "projects/esp32/live2d-agent/components/es8311/es8311_reg.h",
+      "sha256": "fa76f643f51eb6d6a2079a669d3b9048a4456adf4cc7d9e8f52b80d7ee55d813"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/CHANGELOG.md",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/CHANGELOG.md",
+      "sha256": "87bcca4897699484a92eec0d8045b34d2ef932017399291a6da608af6a843d60"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/CMakeLists.txt",
+      "sha256": "85097afb006b714897d8b382c3a504fd363a6bcd5aa6127f2a13ad103dec3f4f"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/README.md",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/README.md",
+      "sha256": "cfde42800b7602b406ffb0c9be7644b920f0181a16fb0f500e572ee3f605ed16"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/esp_lcd_sh8601.c",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/esp_lcd_sh8601.c",
+      "sha256": "788ed025536431f7197efa9f8d3c2b98f83e94da7d00c9b68180f403a4eac29f"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/idf_component.yml",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/idf_component.yml",
+      "sha256": "bf094b80fbef278508cc5495cf91b0ce0631274966d64ebb3d96b6986568f2a3"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/include/esp_lcd_sh8601.h",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/include/esp_lcd_sh8601.h",
+      "sha256": "ee2ab49b18205f7badd5986ed134e39aec42ec849efb0b57acf5fe11ed5ea67b"
+    },
+    {
+      "source_path": "components/esp_lcd_sh8601/license.txt",
+      "path": "projects/esp32/live2d-agent/components/esp_lcd_sh8601/license.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "source_path": "components/gateway_wifi/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/gateway_wifi/CMakeLists.txt",
+      "sha256": "251aed9672c72ccc2c6628a3778a0c7cd5a49760338d52eca979202e665fba51"
+    },
+    {
+      "source_path": "components/gateway_wifi/Kconfig",
+      "path": "projects/esp32/live2d-agent/components/gateway_wifi/Kconfig",
+      "sha256": "054617bbfe71a40c5abecffec95a755c2adaf2e0a32b4967a6cab632fcd9bd4e"
+    },
+    {
+      "source_path": "components/gateway_wifi/gateway_wifi.c",
+      "path": "projects/esp32/live2d-agent/components/gateway_wifi/gateway_wifi.c",
+      "sha256": "65ba4477aae7b9c9e08f2c1fa278495d7f0793619c754c72c4bd9218fc319e30"
+    },
+    {
+      "source_path": "components/gateway_wifi/include/gateway_wifi.h",
+      "path": "projects/esp32/live2d-agent/components/gateway_wifi/include/gateway_wifi.h",
+      "sha256": "4c79132703e69718e27ab4294683a580d7d990c4f8d87aa3846a09dc10bd5596"
+    },
+    {
+      "source_path": "components/openlive2d_board_touch_amoled_1_8/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/openlive2d_board_touch_amoled_1_8/CMakeLists.txt",
+      "sha256": "1df65bbbdd01b7091d1514f55771d9306e1a4bceed021161f40f7e306b609ee1"
+    },
+    {
+      "source_path": "components/openlive2d_board_touch_amoled_1_8/README.md",
+      "path": "projects/esp32/live2d-agent/components/openlive2d_board_touch_amoled_1_8/README.md",
+      "sha256": "06de0ea3d354bc38529d78c81b3b2034e4b989d291fabee27f4839d7ab277a2d"
+    },
+    {
+      "source_path": "components/openlive2d_board_touch_amoled_1_8/include/openlive2d_board_touch_amoled_1_8.h",
+      "path": "projects/esp32/live2d-agent/components/openlive2d_board_touch_amoled_1_8/include/openlive2d_board_touch_amoled_1_8.h",
+      "sha256": "2cf76b764ca37ce48f42973860dafeebac8979c6b4161170fb7847240d4c4b6d"
+    },
+    {
+      "source_path": "components/openlive2d_board_touch_amoled_1_8/src/openlive2d_board_touch_amoled_1_8.c",
+      "path": "projects/esp32/live2d-agent/components/openlive2d_board_touch_amoled_1_8/src/openlive2d_board_touch_amoled_1_8.c",
+      "sha256": "15ee1850b96f98467456695c8a0afbb706766ae79f5ae35e47ed8349dec52103"
+    },
+    {
+      "source_path": "components/openlive2d_core/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/openlive2d_core/CMakeLists.txt",
+      "sha256": "077edd08795fe2e0c0c79f2b009a9431f1aea295631484401f877cd520ddf0df"
+    },
+    {
+      "source_path": "components/openlive2d_renderer_lvgl/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/openlive2d_renderer_lvgl/CMakeLists.txt",
+      "sha256": "c7d01a7a7a10f1ca297608c173c0271b999205227838e5ab2f9890f667c6c6ea"
+    },
+    {
+      "source_path": "components/remote_dispatch/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/remote_dispatch/CMakeLists.txt",
+      "sha256": "9ee39b9d48ea18ea4db3caf387dd3c70c4ec273f67cd9102400aca9df38eb086"
+    },
+    {
+      "source_path": "components/remote_dispatch/include/remote_dispatch.h",
+      "path": "projects/esp32/live2d-agent/components/remote_dispatch/include/remote_dispatch.h",
+      "sha256": "abfa6b08f0b1ee0d21ff7add866add2c7745a26297964be27e6a74096ab1b80b"
+    },
+    {
+      "source_path": "components/remote_dispatch/remote_dispatch.c",
+      "path": "projects/esp32/live2d-agent/components/remote_dispatch/remote_dispatch.c",
+      "sha256": "43814e0359800304ed1e981536553675ea57e16961f7e355d0aa638b955f400e"
+    },
+    {
+      "source_path": "components/remote_gateway/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/remote_gateway/CMakeLists.txt",
+      "sha256": "b1e23eb982877e77bcc5bddec9c35460d3e9d648eb1d6cb91c840970ca62f9f0"
+    },
+    {
+      "source_path": "components/remote_gateway/include/remote_gateway.h",
+      "path": "projects/esp32/live2d-agent/components/remote_gateway/include/remote_gateway.h",
+      "sha256": "72cc026d0e0c02f548e6693d42cb6cf5487d5b744ec7fa5faf29f613e02482cc"
+    },
+    {
+      "source_path": "components/remote_gateway/remote_gateway.c",
+      "path": "projects/esp32/live2d-agent/components/remote_gateway/remote_gateway.c",
+      "sha256": "68e64f756a7a2da8eb85883459755806395a08dc8e0df82fd1a2eebac24973b7"
+    },
+    {
+      "source_path": "components/remote_protocol/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/remote_protocol/CMakeLists.txt",
+      "sha256": "b31358a8ea4360ecbf3306980e5b4f9c1ba9f91348b19493364b4969d2f82481"
+    },
+    {
+      "source_path": "components/remote_protocol/include/remote_protocol.h",
+      "path": "projects/esp32/live2d-agent/components/remote_protocol/include/remote_protocol.h",
+      "sha256": "991d997f2614ae016aabbac6505673c6ce8cca81a4a20954b1c4e7d7a3e6b410"
+    },
+    {
+      "source_path": "components/remote_protocol/remote_protocol.c",
+      "path": "projects/esp32/live2d-agent/components/remote_protocol/remote_protocol.c",
+      "sha256": "87db94d9e64882ec5bb816f8f05c88bee7ed39a21228540eedb3f0e676866739"
+    },
+    {
+      "source_path": "components/remote_wireless/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/components/remote_wireless/CMakeLists.txt",
+      "sha256": "c4c50ff98f5225bb9a6d4499f6a304b7389e74a41acb577610606a0349c43b10"
+    },
+    {
+      "source_path": "components/remote_wireless/include/remote_wireless.h",
+      "path": "projects/esp32/live2d-agent/components/remote_wireless/include/remote_wireless.h",
+      "sha256": "ebadd0803bd219cd82425d471a789a8ed4c6cb95618054582c182ce7d24d0f7e"
+    },
+    {
+      "source_path": "components/remote_wireless/remote_wireless.c",
+      "path": "projects/esp32/live2d-agent/components/remote_wireless/remote_wireless.c",
+      "sha256": "a4b978ac1c5a4f30da887b0ddc269325fb6adbcd2203b67ca52eb9a9162b96d3"
+    },
+    {
+      "source_path": "dependencies.lock",
+      "path": "projects/esp32/live2d-agent/dependencies.source.lock",
+      "sha256": "05ccad6226ac619b5cc0bdcc785d8b63a819506913d9991b3c7f5f2794749ab5"
+    },
+    {
+      "source_path": "docs/AUDIO_STREAM_PROTOCOL.zh.md",
+      "path": "projects/esp32/live2d-agent/docs/AUDIO_STREAM_PROTOCOL.zh.md",
+      "sha256": "82cabb87ad4ea0520c4d99738e8aa7f402017c2b3527fe753e4b8821faa2bf14"
+    },
+    {
+      "source_path": "docs/HANDOFF.zh.md",
+      "path": "projects/esp32/live2d-agent/docs/HANDOFF.zh.md",
+      "sha256": "53431aa0a77589586b1f3e88a059eedc36997e096d414fd7d248aeeea097b39f"
+    },
+    {
+      "source_path": "docs/WIFI_MQTT_GATEWAY_CONSTRUCTION.zh.md",
+      "path": "projects/esp32/live2d-agent/docs/WIFI_MQTT_GATEWAY_CONSTRUCTION.zh.md",
+      "sha256": "6dd64e1580f4fc3c8513caed90caad76f77f274d1b24866bb941716d6a968b77"
+    },
+    {
+      "source_path": "docs/WIFI_MQTT_TO_ESP32.zh.md",
+      "path": "projects/esp32/live2d-agent/docs/WIFI_MQTT_TO_ESP32.zh.md",
+      "sha256": "33eba426b96f114c2338984bacaf755102cd82ea189d0be120a1ad7d77aa9cfb"
+    },
+    {
+      "source_path": "docs/board-esp32s3-touch-amoled-1-8.md",
+      "path": "projects/esp32/live2d-agent/docs/board-esp32s3-touch-amoled-1-8.md",
+      "sha256": "7e6b791bbb2e8b4faa4de806f1e191e70ae48a27060c719fe2e9136f9d4e0b5b"
+    },
+    {
+      "source_path": "docs/board.config.md",
+      "path": "projects/esp32/live2d-agent/docs/board.config.md",
+      "sha256": "517f24647555cbd9f52bac3ec3ff26b8e9e6e032459224dac88b5adb09155117"
+    },
+    {
+      "source_path": "docs/porting/esp32s3-board-porting-reference.zh.md",
+      "path": "projects/esp32/live2d-agent/docs/porting/esp32s3-board-porting-reference.zh.md",
+      "sha256": "873961922dcdb05008defc6c68d8fb13deb54a5ae2316ddea91f9f92443fe1f0"
+    },
+    {
+      "source_path": "main/CMakeLists.txt",
+      "path": "projects/esp32/live2d-agent/main/CMakeLists.txt",
+      "sha256": "b2cd8e23212efe2097b4a6a4f1a28c544c317ce94f500ca7cc22ae21a8ba77e5"
+    },
+    {
+      "source_path": "main/assets/ATRI.moc3",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/ATRI.moc3",
+      "sha256": "e7dc746db2d196ec6042d5a20e8efc9b072e4ac60d6938c907758237a1fa52cf"
+    },
+    {
+      "source_path": "main/assets/atri_voice_015_16k_s16le_stereo.raw",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/atri_voice_015_16k_s16le_stereo.raw",
+      "sha256": "3744c990e0d4c34deb4efc80211a655637ec6f0edc4825f045dc488af1feb281"
+    },
+    {
+      "source_path": "main/assets/atri_voice_016_16k_s16le_stereo.raw",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/atri_voice_016_16k_s16le_stereo.raw",
+      "sha256": "77fdf3d9e9256a1b295557f399f0ca793f71a03be183e0f18c14b903e0ddfc2d"
+    },
+    {
+      "source_path": "main/assets/atri_voice_017_16k_s16le_stereo.raw",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/atri_voice_017_16k_s16le_stereo.raw",
+      "sha256": "dc2d80086bd6ebaae3fc9f413c7d561344b30d4922d5a0deca32fd4482bd08f2"
+    },
+    {
+      "source_path": "main/assets/atri_voice_018_16k_s16le_stereo.raw",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/atri_voice_018_16k_s16le_stereo.raw",
+      "sha256": "a3fb61bdf7f53f8997b55bd99146fd5b911ece975338d3f8773516f3e4388e6c"
+    },
+    {
+      "source_path": "main/assets/room_window_240x320.png",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/room_window_240x320.png",
+      "sha256": "a6f0f755c2fec5c105fea87b05128175f3a4fc7b9a58f9dcda896f4165970b2c"
+    },
+    {
+      "source_path": "main/assets/room_window_240x320.rgb565",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/room_window_240x320.rgb565",
+      "sha256": "9e86d70634f173c4d1e4398e899a5dae09072f806730330a7c6230ac602161c2"
+    },
+    {
+      "source_path": "main/assets/texture_00.a8",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/texture_00.a8",
+      "sha256": "85d5452263ab2791d4f1502c65791317bd71e141f6579479a109d9fd00d44382"
+    },
+    {
+      "source_path": "main/assets/texture_00.rgb565",
+      "path": ".local/imported-assets/esp32-live2d-agent/main/assets/texture_00.rgb565",
+      "sha256": "e357ee8d2d12af02a96ea58698f1f3247c18130b30d44bcffde02585cab58bf0"
+    },
+    {
+      "source_path": "main/idf_component.yml",
+      "path": "projects/esp32/live2d-agent/main/idf_component.yml",
+      "sha256": "cc7916f2780c0daa9a582837519b0fa87b38884501eb0fec6df8e00a1f180583"
+    },
+    {
+      "source_path": "main/main.c",
+      "path": "projects/esp32/live2d-agent/main/main.c",
+      "sha256": "7d98ed0320f1bfddf330ef2c2f5efc637a8aac0b803e802bd9f0d6ff4e9c69e4"
+    },
+    {
+      "source_path": "partitions.csv",
+      "path": "projects/esp32/live2d-agent/partitions.csv",
+      "sha256": "059cb4006a55bb709041ed7abfb6372effc43b00f906c013892dd79fe483befa"
+    },
+    {
+      "source_path": "scripts/esp-idf/README.md",
+      "path": "projects/esp32/live2d-agent/scripts/esp-idf/README.md",
+      "sha256": "a4fd1321fb61b71d14621e795fb1d0d1df6591784238d4a70e2d8cea6ccd9459"
+    },
+    {
+      "source_path": "scripts/esp-idf/export.sh",
+      "path": "projects/esp32/live2d-agent/scripts/esp-idf/export.sh",
+      "sha256": "b61cc6d9fd803eeaa267e32710233ab74217f567c55111e804dcdd96b3a4836d"
+    },
+    {
+      "source_path": "sdkconfig",
+      "path": ".local/imported-assets/esp32-live2d-agent/sdkconfig",
+      "sha256": "edd4bced81752894825b0404f20901f52bd5484f5ab06bacce9a41ea0cdfedb5"
+    },
+    {
+      "source_path": "sdkconfig.defaults",
+      "path": "projects/esp32/live2d-agent/sdkconfig.defaults",
+      "sha256": "caf2b63c1fd3520cac645675c686a5ad085758e0999213b923515ed440e5e51e"
+    }
+  ]
+}

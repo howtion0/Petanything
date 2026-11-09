@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/rymcu/bigsmart/rymcu_bigsmart_board.cc

@@ -1,0 +1,550 @@
+{
+  "date": "2026-10-23",
+  "scope": "bounded samples; null means unavailable, not zero",
+  "repositories": [
+    {
+      "repository": "78/xiaozhi-esp32",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-10-23T05:45:31Z",
+      "latest_sampled_commit_sha": "b3ff05c030923ebf44f494ea1cba54752d638803",
+      "latest_sampled_commit_date": "2026-10-23T05:45:31Z",
+      "oldest_sampled_commit_date": "2026-10-21T06:15:04Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 5,
+      "releases_sample": null,
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 1,
+      "entries_with_comments_in_issue_sample": 3,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/78/xiaozhi-esp32",
+        "commits": "https://api.github.com/repos/78/xiaozhi-esp32/commits?per_page=30",
+        "releases": "https://api.github.com/repos/78/xiaozhi-esp32/releases?per_page=3",
+        "issues": "https://api.github.com/repos/78/xiaozhi-esp32/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "espressif/esp-brookesia",
+      "default_branch": "master",
+      "archived": false,
+      "pushed_at": "2026-10-15T06:14:12Z",
+      "latest_sampled_commit_sha": "68ac00e7aa9012cd8cbf0cbf6bee155801db0e8c",
+      "latest_sampled_commit_date": "2026-10-15T02:29:43Z",
+      "oldest_sampled_commit_date": "2026-09-11T05:23:42Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 3,
+      "releases_sample": [
+        {
+          "tag": "v0.4.2",
+          "published_at": "2024-12-23T10:56:49Z",
+          "prerelease_flag": false,
+          "assets": []
+        },
+        {
+          "tag": "v0.4.1",
+          "published_at": "2024-10-25T11:28:23Z",
+          "prerelease_flag": false,
+          "assets": []
+        },
+        {
+          "tag": "v0.4.0",
+          "published_at": "2024-10-24T02:38:50Z",
+          "prerelease_flag": false,
+          "assets": []
+        }
+      ],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 4,
+      "entries_with_comments_in_issue_sample": 9,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/espressif/esp-brookesia",
+        "commits": "https://api.github.com/repos/espressif/esp-brookesia/commits?per_page=30",
+        "releases": "https://api.github.com/repos/espressif/esp-brookesia/releases?per_page=3",
+        "issues": "https://api.github.com/repos/espressif/esp-brookesia/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "stack-chan/stack-chan",
+      "default_branch": "develop",
+      "archived": false,
+      "pushed_at": "2026-10-20T14:59:35Z",
+      "latest_sampled_commit_sha": null,
+      "latest_sampled_commit_date": null,
+      "oldest_sampled_commit_date": null,
+      "commit_sample_size": null,
+      "distinct_non_bot_github_authors_in_commit_sample": null,
+      "releases_sample": [
+        {
+          "tag": "v2.0.1",
+          "published_at": "2026-10-20T08:45:18Z",
+          "prerelease_flag": false,
+          "assets": [
+            "stack-chan-firmware-v2.0.1.zip",
+            "stack-chan-firmware-v2.0.1.zip.sha256"
+          ]
+        },
+        {
+          "tag": "v2.0.0",
+          "published_at": "2026-10-20T01:06:13Z",
+          "prerelease_flag": false,
+          "assets": [
+            "stack-chan-firmware-v2.0.0.zip",
+            "stack-chan-firmware-v2.0.0.zip.sha256"
+          ]
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2026-08-25T10:44:24Z",
+          "prerelease_flag": false,
+          "assets": [
+            "stack-chan-firmware-v1.1.0.zip",
+            "stack-chan-firmware-v1.1.0.zip.sha256"
+          ]
+        }
+      ],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 8,
+      "entries_with_comments_in_issue_sample": 10,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/stack-chan/stack-chan",
+        "commits": "https://api.github.com/repos/stack-chan/stack-chan/commits?per_page=30",
+        "releases": "https://api.github.com/repos/stack-chan/stack-chan/releases?per_page=3",
+        "issues": "https://api.github.com/repos/stack-chan/stack-chan/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "m5stack/StackChan",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-10-22T01:45:30Z",
+      "latest_sampled_commit_sha": null,
+      "latest_sampled_commit_date": null,
+      "oldest_sampled_commit_date": null,
+      "commit_sample_size": null,
+      "distinct_non_bot_github_authors_in_commit_sample": null,
+      "releases_sample": [],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 9,
+      "entries_with_comments_in_issue_sample": 6,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/m5stack/StackChan",
+        "commits": "https://api.github.com/repos/m5stack/StackChan/commits?per_page=30",
+        "releases": "https://api.github.com/repos/m5stack/StackChan/releases?per_page=3",
+        "issues": "https://api.github.com/repos/m5stack/StackChan/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-09-08T04:54:40Z",
+      "latest_sampled_commit_sha": "84dd6eff307eb2f4af6f9cbdf72f04e7d71beecf",
+      "latest_sampled_commit_date": "2026-09-08T04:54:40Z",
+      "oldest_sampled_commit_date": "2026-02-04T07:34:19Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 3,
+      "releases_sample": [],
+      "issue_sample_size": null,
+      "closed_entries_in_issue_sample": null,
+      "entries_with_comments_in_issue_sample": null,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+        "commits": "https://api.github.com/repos/PetoiCamp/OpenCatEsp32-Quadruped-Robot/commits?per_page=30",
+        "releases": "https://api.github.com/repos/PetoiCamp/OpenCatEsp32-Quadruped-Robot/releases?per_page=3",
+        "issues": "https://api.github.com/repos/PetoiCamp/OpenCatEsp32-Quadruped-Robot/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "moonbench/catode32",
+      "default_branch": "master",
+      "archived": false,
+      "pushed_at": "2026-10-23T03:04:41Z",
+      "latest_sampled_commit_sha": "e8ff8896363e9adf878818592aa1d1874b91c73f",
+      "latest_sampled_commit_date": "2026-10-23T03:04:41Z",
+      "oldest_sampled_commit_date": "2026-10-07T06:45:13Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 1,
+      "releases_sample": [
+        {
+          "tag": "v0.10.0",
+          "published_at": "2026-09-13T23:49:38Z",
+          "prerelease_flag": true,
+          "assets": []
+        },
+        {
+          "tag": "v0.9.0",
+          "published_at": "2026-06-16T17:33:08Z",
+          "prerelease_flag": true,
+          "assets": []
+        }
+      ],
+      "issue_sample_size": null,
+      "closed_entries_in_issue_sample": null,
+      "entries_with_comments_in_issue_sample": null,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/moonbench/catode32",
+        "commits": "https://api.github.com/repos/moonbench/catode32/commits?per_page=30",
+        "releases": "https://api.github.com/repos/moonbench/catode32/releases?per_page=3",
+        "issues": "https://api.github.com/repos/moonbench/catode32/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "benda95280/TamaBouchi",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2025-07-08T21:46:28Z",
+      "latest_sampled_commit_sha": "7debd1417729f1aec83d425a31c6a0e58ff83480",
+      "latest_sampled_commit_date": "2025-07-08T21:46:24Z",
+      "oldest_sampled_commit_date": "2025-06-25T21:06:03Z",
+      "commit_sample_size": 24,
+      "distinct_non_bot_github_authors_in_commit_sample": 1,
+      "releases_sample": [],
+      "issue_sample_size": 0,
+      "closed_entries_in_issue_sample": 0,
+      "entries_with_comments_in_issue_sample": 0,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/benda95280/TamaBouchi",
+        "commits": "https://api.github.com/repos/benda95280/TamaBouchi/commits?per_page=30",
+        "releases": "https://api.github.com/repos/benda95280/TamaBouchi/releases?per_page=3",
+        "issues": "https://api.github.com/repos/benda95280/TamaBouchi/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "pollen-robotics/reachy_mini",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-10-23T07:45:57Z",
+      "latest_sampled_commit_sha": "6037158ef3fd794ac0e0a549647a337743880c42",
+      "latest_sampled_commit_date": "2026-10-22T18:23:01Z",
+      "oldest_sampled_commit_date": "2026-10-21T11:30:48Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 3,
+      "releases_sample": [
+        {
+          "tag": "v1.12.0",
+          "published_at": "2026-10-02T15:25:21Z",
+          "prerelease_flag": false,
+          "assets": []
+        },
+        {
+          "tag": "v1.11.0",
+          "published_at": "2026-09-11T15:45:42Z",
+          "prerelease_flag": false,
+          "assets": []
+        },
+        {
+          "tag": "v1.10.0",
+          "published_at": "2026-08-13T08:01:49Z",
+          "prerelease_flag": false,
+          "assets": []
+        }
+      ],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 8,
+      "entries_with_comments_in_issue_sample": 5,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/pollen-robotics/reachy_mini",
+        "commits": "https://api.github.com/repos/pollen-robotics/reachy_mini/commits?per_page=30",
+        "releases": "https://api.github.com/repos/pollen-robotics/reachy_mini/releases?per_page=3",
+        "issues": "https://api.github.com/repos/pollen-robotics/reachy_mini/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "moeru-ai/airi",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-10-23T11:42:41Z",
+      "latest_sampled_commit_sha": "3b0672e3668bd1ade1210e579818f379e4f8a224",
+      "latest_sampled_commit_date": "2026-10-23T10:58:29Z",
+      "oldest_sampled_commit_date": "2026-10-21T12:44:37Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 9,
+      "releases_sample": [
+        {
+          "tag": "v0.12.0-beta.6",
+          "published_at": "2026-10-23T06:32:36Z",
+          "prerelease_flag": true,
+          "assets": [
+            "AIRI-0.12.0-beta.6-android.apk",
+            "AIRI-0.12.0-beta.6-arm64-mac.zip",
+            "AIRI-0.12.0-beta.6-darwin-arm64.dmg",
+            "AIRI-0.12.0-beta.6-darwin-x64.dmg",
+            "AIRI-0.12.0-beta.6-linux-aarch64.rpm",
+            "AIRI-0.12.0-beta.6-linux-amd64.deb",
+            "AIRI-0.12.0-beta.6-linux-arm64.deb",
+            "AIRI-0.12.0-beta.6-linux-arm64.flatpak",
+            "AIRI-0.12.0-beta.6-linux-x64.flatpak",
+            "AIRI-0.12.0-beta.6-linux-x86_64.rpm",
+            "AIRI-0.12.0-beta.6-mac.zip",
+            "AIRI-0.12.0-beta.6-windows-x64-setup.exe",
+            "AIRI-0.12.0_.26.-ios.ipa",
+            "latest-arm64-linux-arm64.yml",
+            "latest-arm64-mac.yml",
+            "latest-x64-linux.yml",
+            "latest-x64-mac.yml",
+            "latest-x64.yml"
+          ]
+        },
+        {
+          "tag": "v0.12.0",
+          "published_at": "2026-10-23T11:52:29Z",
+          "prerelease_flag": true,
+          "assets": []
+        },
+        {
+          "tag": "v0.12.0-beta.5",
+          "published_at": "2026-08-29T18:40:52Z",
+          "prerelease_flag": false,
+          "assets": [
+            "AIRI-0.12.0-beta.5-android.apk",
+            "AIRI-0.12.0-beta.5-arm64-mac.zip",
+            "AIRI-0.12.0-beta.5-darwin-arm64.dmg",
+            "AIRI-0.12.0-beta.5-darwin-x64.dmg",
+            "AIRI-0.12.0-beta.5-linux-aarch64.rpm",
+            "AIRI-0.12.0-beta.5-linux-amd64.deb",
+            "AIRI-0.12.0-beta.5-linux-arm64.deb",
+            "AIRI-0.12.0-beta.5-linux-arm64.flatpak",
+            "AIRI-0.12.0-beta.5-linux-x64.flatpak",
+            "AIRI-0.12.0-beta.5-linux-x86_64.rpm",
+            "AIRI-0.12.0-beta.5-mac.zip",
+            "AIRI-0.12.0-beta.5-windows-x64-setup.exe",
+            "AIRI-0.12.0_.25.-ios.ipa",
+            "latest-arm64-linux-arm64.yml",
+            "latest-arm64-mac.yml",
+            "latest-x64-linux.yml",
+            "latest-x64-mac.yml",
+            "latest-x64.yml"
+          ]
+        }
+      ],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 5,
+      "entries_with_comments_in_issue_sample": 9,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/moeru-ai/airi",
+        "commits": "https://api.github.com/repos/moeru-ai/airi/commits?per_page=30",
+        "releases": "https://api.github.com/repos/moeru-ai/airi/releases?per_page=3",
+        "issues": "https://api.github.com/repos/moeru-ai/airi/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "Open-LLM-VTuber/Open-LLM-VTuber",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-05-15T07:18:04Z",
+      "latest_sampled_commit_sha": "992309c0aa19845960228f880013d4685fde93b5",
+      "latest_sampled_commit_date": "2026-05-15T07:18:03Z",
+      "oldest_sampled_commit_date": "2025-11-21T08:58:11Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 5,
+      "releases_sample": [
+        {
+          "tag": "v1.2.1",
+          "published_at": "2025-08-26T08:47:08Z",
+          "prerelease_flag": false,
+          "assets": [
+            "open-llm-vtuber-1.2.1-setup.exe",
+            "open-llm-vtuber-1.2.1.dmg",
+            "v1.2.1_Open-LLM-VTuber-v1.2.1-en.zip",
+            "v1.2.1_Open-LLM-VTuber-v1.2.1-zh.zip"
+          ]
+        },
+        {
+          "tag": "1.2.0",
+          "published_at": "2025-08-03T13:43:12Z",
+          "prerelease_flag": false,
+          "assets": [
+            "open-llm-vtuber-1.2.0-setup.exe",
+            "open-llm-vtuber-1.2.0.dmg",
+            "Open-LLM-VTuber-v1.2.0-en.zip",
+            "Open-LLM-VTuber-v1.2.0-zh.zip"
+          ]
+        },
+        {
+          "tag": "v1.1.0",
+          "published_at": "2025-02-19T18:12:05Z",
+          "prerelease_flag": false,
+          "assets": [
+            "open-llm-vtuber-electron-1.1.0-setup.exe",
+            "open-llm-vtuber-electron-1.1.0.dmg",
+            "Open-LLM-VTuber-v1.1.0-en.zip",
+            "Open-LLM-VTuber-v1.1.0-zh.zip"
+          ]
+        }
+      ],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 1,
+      "entries_with_comments_in_issue_sample": 8,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/Open-LLM-VTuber/Open-LLM-VTuber",
+        "commits": "https://api.github.com/repos/Open-LLM-VTuber/Open-LLM-VTuber/commits?per_page=30",
+        "releases": "https://api.github.com/repos/Open-LLM-VTuber/Open-LLM-VTuber/releases?per_page=3",
+        "issues": "https://api.github.com/repos/Open-LLM-VTuber/Open-LLM-VTuber/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "Project-N-E-K-O/N.E.K.O",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-10-23T11:53:02Z",
+      "latest_sampled_commit_sha": null,
+      "latest_sampled_commit_date": null,
+      "oldest_sampled_commit_date": null,
+      "commit_sample_size": null,
+      "distinct_non_bot_github_authors_in_commit_sample": null,
+      "releases_sample": [
+        {
+          "tag": "nightly",
+          "published_at": "2026-10-02T08:55:52Z",
+          "prerelease_flag": true,
+          "assets": [
+            "latest-linux.yml",
+            "latest-mac.yml",
+            "N.E.K.O-0.0.0-20261002-55be86ea-arm64-mac.zip",
+            "N.E.K.O-0.0.0-20261002-55be86ea-arm64.dmg",
+            "N.E.K.O-0.0.0-20261002-55be86ea-mac.zip",
+            "N.E.K.O-0.0.0-20261002-55be86ea.AppImage",
+            "N.E.K.O-0.0.0-20261002-55be86ea.dmg",
+            "N.E.K.O-0.0.0-20261002-55be86ea.tar.gz",
+            "N.E.K.O_0.0.0-20261002-55be86ea_amd64.deb",
+            "N.E.K.O_0.0.0-20261002-55be86ea_linux_x64.tar.gz",
+            "N.E.K.O_0.0.0-20261002-55be86ea_linux_x64_appimage.AppImage",
+            "N.E.K.O_0.0.0-20261002-55be86ea_linux_x64_appimage_manifest.json",
+            "N.E.K.O_0.0.0-20261002-55be86ea_linux_x64_appimage_manifest.json.sig",
+            "N.E.K.O_0.0.0-20261002-55be86ea_linux_x64_manifest.json",
+            "N.E.K.O_0.0.0-20261002-55be86ea_linux_x64_manifest.json.sig",
+            "N.E.K.O_0.0.0-20261002-55be86ea_mac_arm64.tar.gz",
+            "N.E.K.O_0.0.0-20261002-55be86ea_mac_arm64_manifest.json",
+            "N.E.K.O_0.0.0-20261002-55be86ea_mac_arm64_manifest.json.sig",
+            "N.E.K.O_0.0.0-20261002-55be86ea_mac_x64.tar.gz",
+            "N.E.K.O_0.0.0-20261002-55be86ea_mac_x64_manifest.json",
+            "N.E.K.O_0.0.0-20261002-55be86ea_mac_x64_manifest.json.sig",
+            "N.E.K.O_0.0.0-20261002-55be86ea_win.zip",
+            "N.E.K.O_0.0.0-20261002-55be86ea_win_manifest.json",
+            "N.E.K.O_0.0.0-20261002-55be86ea_win_manifest.json.sig",
+            "python-backend-linux-20261002-55be86ea.zip",
+            "python-backend-linux-arm64-20261002-55be86ea.zip",
+            "python-backend-mac-arm64-20261002-55be86ea.zip",
+            "python-backend-mac-x64-20261002-55be86ea.zip",
+            "python-backend-win-20261002-55be86ea.zip"
+          ]
+        },
+        {
+          "tag": "v0.9.0",
+          "published_at": "2026-08-20T17:39:03Z",
+          "prerelease_flag": false,
+          "assets": [
+            "N.E.K.O_v0.9.0.1_arm64_mac.zip",
+            "N.E.K.O_v0.9.0.1_win.zip",
+            "N.E.K.O_v0.9.0.1_x86_linux.AppImage"
+          ]
+        },
+        {
+          "tag": "v0.8.3",
+          "published_at": "2026-06-27T08:17:57Z",
+          "prerelease_flag": false,
+          "assets": [
+            "N.E.K.O_0.8.3.1_win.zip",
+            "N.E.K.O_0.8.3_linux.AppImage",
+            "N.E.K.O_0.8.3_linux.tar.gz",
+            "N.E.K.O_0.8.3_mac_arm64.zip",
+            "N.E.K.O_0.8.3_win.zip"
+          ]
+        }
+      ],
+      "issue_sample_size": null,
+      "closed_entries_in_issue_sample": null,
+      "entries_with_comments_in_issue_sample": null,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/Project-N-E-K-O/N.E.K.O",
+        "commits": "https://api.github.com/repos/Project-N-E-K-O/N.E.K.O/commits?per_page=30",
+        "releases": "https://api.github.com/repos/Project-N-E-K-O/N.E.K.O/releases?per_page=3",
+        "issues": "https://api.github.com/repos/Project-N-E-K-O/N.E.K.O/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "LorisYounger/VPet",
+      "default_branch": "main",
+      "archived": false,
+      "pushed_at": "2026-10-22T13:25:26Z",
+      "latest_sampled_commit_sha": null,
+      "latest_sampled_commit_date": null,
+      "oldest_sampled_commit_date": null,
+      "commit_sample_size": null,
+      "distinct_non_bot_github_authors_in_commit_sample": null,
+      "releases_sample": [],
+      "issue_sample_size": 10,
+      "closed_entries_in_issue_sample": 5,
+      "entries_with_comments_in_issue_sample": 7,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/LorisYounger/VPet",
+        "commits": "https://api.github.com/repos/LorisYounger/VPet/commits?per_page=30",
+        "releases": "https://api.github.com/repos/LorisYounger/VPet/releases?per_page=3",
+        "issues": "https://api.github.com/repos/LorisYounger/VPet/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "ayangweb/BongoCat",
+      "default_branch": null,
+      "archived": null,
+      "pushed_at": null,
+      "latest_sampled_commit_sha": "e8459fd75906cd615795bdf123d1a07c5002971c",
+      "latest_sampled_commit_date": "2026-10-22T23:35:45Z",
+      "oldest_sampled_commit_date": "2026-10-05T07:25:27Z",
+      "commit_sample_size": 30,
+      "distinct_non_bot_github_authors_in_commit_sample": 4,
+      "releases_sample": null,
+      "issue_sample_size": null,
+      "closed_entries_in_issue_sample": null,
+      "entries_with_comments_in_issue_sample": null,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/ayangweb/BongoCat",
+        "commits": "https://api.github.com/repos/ayangweb/BongoCat/commits?per_page=30",
+        "releases": "https://api.github.com/repos/ayangweb/BongoCat/releases?per_page=3",
+        "issues": "https://api.github.com/repos/ayangweb/BongoCat/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "zenghongtu/PPet",
+      "default_branch": null,
+      "archived": null,
+      "pushed_at": null,
+      "latest_sampled_commit_sha": null,
+      "latest_sampled_commit_date": null,
+      "oldest_sampled_commit_date": null,
+      "commit_sample_size": null,
+      "distinct_non_bot_github_authors_in_commit_sample": null,
+      "releases_sample": null,
+      "issue_sample_size": null,
+      "closed_entries_in_issue_sample": null,
+      "entries_with_comments_in_issue_sample": null,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/zenghongtu/PPet",
+        "commits": "https://api.github.com/repos/zenghongtu/PPet/commits?per_page=30",
+        "releases": "https://api.github.com/repos/zenghongtu/PPet/releases?per_page=3",
+        "issues": "https://api.github.com/repos/zenghongtu/PPet/issues?state=all&sort=updated&per_page=10"
+      }
+    },
+    {
+      "repository": "OpenPetsHQ/openpets",
+      "default_branch": null,
+      "archived": null,
+      "pushed_at": null,
+      "latest_sampled_commit_sha": null,
+      "latest_sampled_commit_date": null,
+      "oldest_sampled_commit_date": null,
+      "commit_sample_size": null,
+      "distinct_non_bot_github_authors_in_commit_sample": null,
+      "releases_sample": null,
+      "issue_sample_size": null,
+      "closed_entries_in_issue_sample": null,
+      "entries_with_comments_in_issue_sample": null,
+      "api_sources": {
+        "meta": "https://api.github.com/repos/OpenPetsHQ/openpets",
+        "commits": "https://api.github.com/repos/OpenPetsHQ/openpets/commits?per_page=30",
+        "releases": "https://api.github.com/repos/OpenPetsHQ/openpets/releases?per_page=3",
+        "issues": "https://api.github.com/repos/OpenPetsHQ/openpets/issues?state=all&sort=updated&per_page=10"
+      }
+    }
+  ]
+}

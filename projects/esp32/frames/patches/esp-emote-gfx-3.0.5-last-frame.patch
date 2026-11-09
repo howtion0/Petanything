@@ -1,0 +1,15 @@
+--- a/src/widget/anim/gfx_anim_decoder_eaf.c
++++ b/src/widget/anim/gfx_anim_decoder_eaf.c
+@@ -126,8 +126,11 @@
+         return -1;
+     }
+ 
++    /* eaf_dec_get_total_frames() already returns the frame count from the EAF
++     * header, not the maximum zero-based frame index.  Subtracting one here
++     * made the last valid frame inaccessible (frame 72 in a 73-frame file). */
+     total_frames = eaf_dec_get_total_frames(eaf_handle->eaf_handle);
+-    return total_frames > 0 ? (total_frames - 1) : 0;
++    return total_frames > 0 ? total_frames : 0;
+ }
+ 
+ static void gfx_anim_eaf_desc_from_header(gfx_anim_frame_desc_t *frame_desc, eaf_dec_header_t *header)

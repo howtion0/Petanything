@@ -1,0 +1,35 @@
+# Local models, source archives, toolchains, import paths and test evidence.
+/.local/
+**/.DS_Store
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/node_modules/
+**/managed_components/
+**/build/
+**/build-*/
+**/build_*/
+**/cmake-build-*/
+**/.cache/
+**/sdkconfig
+**/sdkconfig.old
+**/sdkconfig.box3
+**/sdkconfig.box3.old
+**/.env
+**/.env.*
+!**/.env.example
+**/*.dtbo
+**/compile_commands.json
+
+
+/core/live2d/purism/testdata
+
+**/sdkconfig.box3-pets
+**/sdkconfig.box3-pets.old
+**/sdkconfig.box3-pets4
+**/sdkconfig.box3-pets4.old
+**/sdkconfig.box3-trio
+**/sdkconfig.box3-trio.old
+
+# Generated local server manuals may contain deployment details.
+/output/

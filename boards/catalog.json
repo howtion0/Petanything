@@ -1,0 +1,47 @@
+{
+  "boards": [
+    {
+      "id": "waveshare-amoled-v2",
+      "backends": {
+        "frames": "esp32-frames",
+        "spine": "esp32-spine",
+        "live2d": "esp32-live2d-agent"
+      }
+    },
+    {
+      "id": "waveshare-amoled-v1",
+      "backends": {
+        "live2d": "esp32-live2d"
+      }
+    },
+    {
+      "id": "esp32-s31-st7796",
+      "backends": {
+        "live2d": "esp32-s31-live2d"
+      }
+    },
+    {
+      "id": "rk3506-st7796",
+      "backends": {
+        "display": "rk3506-st7796",
+        "live2d": "rk3506-live2d"
+      }
+    },
+    {
+      "id": "host",
+      "backends": {
+        "core": "core",
+        "spine": "desktop-spine-lvgl",
+        "live2d": "desktop-live2d"
+      }
+    },
+    {
+      "id": "alientek-box3",
+      "backends": {
+        "live2d": "esp32-box3-live2d",
+        "spine": "esp32-box3-pets",
+        "frames": "esp32-box3-pets"
+      }
+    }
+  ]
+}

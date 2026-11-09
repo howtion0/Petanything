@@ -1,0 +1,3 @@
+add_library(petanything_resources INTERFACE)
+target_include_directories(petanything_resources INTERFACE "${CMAKE_CURRENT_LIST_DIR}")
+target_compile_features(petanything_resources INTERFACE cxx_std_17)

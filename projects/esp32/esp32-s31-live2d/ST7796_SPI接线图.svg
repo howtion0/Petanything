@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+  <rect width="1500" height="900" fill="#f5f7fb"/>
+  <text x="750" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172033">ESP32-S31 CB V1.1 → ST7796U SPI 3.5寸屏接线图</text>
+  <text x="750" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#536176">按开发板丝印上的 GPIO 编号接线；不要再接原来的 LCD1 40P RGB 排线</text>
+
+  <rect x="70" y="130" width="530" height="650" rx="22" fill="#202936" stroke="#0d1117" stroke-width="4"/>
+  <text x="335" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="white">ESP32-S31 CB V1.1</text>
+  <rect x="120" y="210" width="430" height="500" rx="12" fill="#2f3b4b"/>
+  <text x="335" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#b9c7d9">从板上排针找到这些 GPIO 标签</text>
+  <g font-family="Arial, sans-serif" font-size="20" fill="white">
+    <rect x="160" y="285" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="313">GPIO40 ＝ SPI SCK</text>
+    <rect x="160" y="342" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="370">GPIO43 ＝ SPI MOSI</text>
+    <rect x="160" y="399" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="427">GPIO44 ＝ SPI MISO</text>
+    <rect x="160" y="456" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="484">GPIO35 ＝ LCD CS</text>
+    <rect x="160" y="513" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="541">GPIO36 ＝ LCD DC/RS</text>
+    <rect x="160" y="570" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="598">GPIO34 ＝ LCD RST</text>
+    <rect x="160" y="627" width="350" height="42" rx="6" fill="#37475a"/><text x="180" y="655">GPIO38 ＝ 背光 LED</text>
+  </g>
+  <text x="335" y="747" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#ffcf66">GPIO0/1：触摸 SDA/SCL；GPIO39/55：触摸 RST/INT</text>
+
+  <rect x="930" y="130" width="500" height="650" rx="22" fill="#e9edf4" stroke="#7d8ba1" stroke-width="4"/>
+  <text x="1180" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#172033">ST7796 模块 14P</text>
+  <text x="1180" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#536176">屏上丝印编号 1→14</text>
+  <g font-family="Arial, sans-serif" font-size="19">
+    <rect x="990" y="225" width="380" height="38" rx="5" fill="#ffd166"/><text x="1010" y="251" fill="#172033">1 VCC       → 5V / VSYS</text>
+    <rect x="990" y="273" width="380" height="38" rx="5" fill="#cbd5e1"/><text x="1010" y="299" fill="#172033">2 GND       → GND</text>
+    <rect x="990" y="321" width="380" height="38" rx="5" fill="#b9e6ff"/><text x="1010" y="347" fill="#172033">3 LCD_CS   → GPIO35</text>
+    <rect x="990" y="369" width="380" height="38" rx="5" fill="#b9e6ff"/><text x="1010" y="395" fill="#172033">4 LCD_RST  → GPIO34</text>
+    <rect x="990" y="417" width="380" height="38" rx="5" fill="#b9e6ff"/><text x="1010" y="443" fill="#172033">5 LCD_RS   → GPIO36</text>
+    <rect x="990" y="465" width="380" height="38" rx="5" fill="#b9e6ff"/><text x="1010" y="491" fill="#172033">6 SDI/MOSI  → GPIO43</text>
+    <rect x="990" y="513" width="380" height="38" rx="5" fill="#b9e6ff"/><text x="1010" y="539" fill="#172033">7 SCK       → GPIO40</text>
+    <rect x="990" y="561" width="380" height="38" rx="5" fill="#ff9f9f"/><text x="1010" y="587" fill="#172033">8 LED       → GPIO38</text>
+    <rect x="990" y="609" width="380" height="38" rx="5" fill="#b9e6ff"/><text x="1010" y="635" fill="#172033">9 SDO/MISO  → GPIO44（可选）</text>
+    <rect x="990" y="657" width="380" height="38" rx="5" fill="#b8f2c8"/><text x="1010" y="683" fill="#172033">10 CTP_SCL  → GPIO1</text>
+    <rect x="990" y="705" width="380" height="38" rx="5" fill="#b8f2c8"/><text x="1010" y="731" fill="#172033">11 CTP_RST  → GPIO39</text>
+    <rect x="990" y="753" width="380" height="38" rx="5" fill="#b8f2c8"/><text x="1010" y="779" fill="#172033">12 CTP_SDA  → GPIO0</text>
+  </g>
+  <text x="990" y="825" font-family="Arial, sans-serif" font-size="18" fill="#172033">13 CTP_INT → GPIO55　　14 SD_CS → 不接</text>
+
+  <g stroke="#4f86c6" stroke-width="3" fill="none" stroke-dasharray="8 6">
+    <path d="M600 306 C720 306 800 484 990 484"/>
+    <path d="M600 363 C730 363 820 532 990 532"/>
+    <path d="M600 420 C740 420 840 628 990 628"/>
+    <path d="M600 477 C730 477 800 340 990 340"/>
+    <path d="M600 534 C730 534 820 388 990 388"/>
+    <path d="M600 591 C730 591 850 436 990 436"/>
+    <path d="M600 648 C740 648 850 580 990 580"/>
+  </g>
+  <rect x="70" y="845" width="1360" height="45" rx="10" fill="#fff0f0" stroke="#e57373"/>
+  <text x="750" y="874" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#a33a3a">注意：VCC 接 5V，信号线是 3.3V；不要把这块 SPI 屏插回原 LCD1 的 40P RGB 排线。</text>
+</svg>

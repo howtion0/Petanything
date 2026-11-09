@@ -1,0 +1,1 @@
+../../../../../../../link/xiaozhi/boards/m5stack/core-s3/m5stack_core_s3.cc

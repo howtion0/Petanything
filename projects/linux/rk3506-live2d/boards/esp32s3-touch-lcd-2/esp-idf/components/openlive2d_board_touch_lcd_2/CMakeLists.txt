@@ -1,0 +1,13 @@
+idf_component_register(
+  SRCS
+    "src/openlive2d_board_touch_lcd_2.c"
+  INCLUDE_DIRS
+    "include"
+  REQUIRES
+    driver
+    esp_lcd
+    esp_timer
+    esp_lcd_touch_cst816s
+    freertos
+    lvgl
+)

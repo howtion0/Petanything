@@ -1,0 +1,4 @@
+interface:
+  display_name: "PetAnything · 宠物移植与资源集成"
+  short_description: "渐进式完成三类宠物移植、多角色与双槽资源集成，分别验收画质、交互和设备运行"
+  default_prompt: "使用 $petanything-board-port，依据我的最终角色与平台选择复用现有工程，按需检查容量、资源切换、画质或交互，并清楚区分已验证结果与待解决问题。"

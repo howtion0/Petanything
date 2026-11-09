@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/common/nt26_board.h

@@ -1,0 +1,48 @@
+--- sdk-2.0/common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h
+
++++ rk-workspace/common/renderers/lvgl/include/openlive2d/renderers/lvgl_renderer.h
+
+@@ -70,6 +70,13 @@
+
+     const OpenLive2DLVGLDrawOptions* options,
+     uint16_t* canvas_rgb565,
+     uint16_t* scratch_rgb565);
++int openlive2d_lvgl_renderer_draw_model_rgb565_multi(
++    csmModel* model,
++    const OpenLive2DLVGLTexture* textures,
++    int texture_count,
++    const OpenLive2DLVGLDrawOptions* options,
++    uint16_t* canvas_rgb565,
++    uint16_t* scratch_rgb565);
+ int openlive2d_lvgl_renderer_draw_model_rgb565_rows(
+     csmModel* model,
+     const OpenLive2DLVGLTexture* texture,
+@@ -77,9 +84,27 @@
+
+     uint16_t* canvas_rgb565,
+     int row_start,
+     int row_end);
++int openlive2d_lvgl_renderer_draw_model_rgb565_rows_multi(
++    csmModel* model,
++    const OpenLive2DLVGLTexture* textures,
++    int texture_count,
++    const OpenLive2DLVGLDrawOptions* options,
++    uint16_t* canvas_rgb565,
++    int row_start,
++    int row_end);
+ int openlive2d_lvgl_renderer_draw_model_rgb565_rect(
+     csmModel* model,
+     const OpenLive2DLVGLTexture* texture,
++    const OpenLive2DLVGLDrawOptions* options,
++    uint16_t* canvas_rgb565,
++    int x_start,
++    int y_start,
++    int x_end,
++    int y_end);
++int openlive2d_lvgl_renderer_draw_model_rgb565_rect_multi(
++    csmModel* model,
++    const OpenLive2DLVGLTexture* textures,
++    int texture_count,
+     const OpenLive2DLVGLDrawOptions* options,
+     uint16_t* canvas_rgb565,
+     int x_start,

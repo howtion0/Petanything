@@ -1,0 +1,1 @@
+../../../../../../link/xiaozhi/boards/doit-s3-aibox/config.h

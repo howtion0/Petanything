@@ -1,0 +1,26 @@
+{
+    "manufacturer": "waveshare",
+    "type": "esp32-s3-touch-amoled-1.8-live2d",
+    "target": "esp32s3",
+    "builds": [
+        {
+            "name": "esp32-s3-touch-amoled-1.8-live2d",
+            "sdkconfig_append": [
+                "CONFIG_BOARD_TYPE_WAVESHARE_ESP32_S3_TOUCH_AMOLED_1_8_LIVE2D=y",
+                "CONFIG_PARTITION_TABLE_CUSTOM_FILENAME=\"partitions/live2d-16m.csv\"",
+                "CONFIG_USE_DEFAULT_MESSAGE_STYLE=y",
+                "CONFIG_USE_AUDIO_PROCESSOR=y",
+                "CONFIG_USE_DEVICE_AEC=n",
+                "CONFIG_USE_SERVER_AEC=n",
+                "CONFIG_SPIRAM=y",
+                "CONFIG_SPIRAM_MODE_OCT=y",
+                "CONFIG_SPIRAM_SPEED_80M=y",
+                "CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y",
+                "CONFIG_LV_OS_NONE=y",
+                "CONFIG_LV_USE_DRAW_SW=y",
+                "CONFIG_LV_DRAW_SW_DRAW_UNIT_CNT=1"
+            ],
+            "idf_version": "==5.5.5"
+        }
+    ]
+}
